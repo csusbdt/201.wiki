@@ -2,25 +2,25 @@
 
 ## Labs
 
-|                  Lab               |   Notes    |
-|------------------------------------|------------|
-| [[201 L1 Command Line]]            |            |
-| [[201 L2 Basics]]                  |            |
-| [[201 L3 Algorithms]]              |            |
-| [[201 L4 Arrays]]                  |            |
-| [[201 L5 Searching]]               |            |
-| [[201 L6 Vectors]]                 |            |
-| [[201 L7 Sorting]]                 |            |
-| [[201 L8 Classes]]                 |            |
-| [[201 L9 Application Development]] |            |
+|                Lab             |   Notes    |
+|--------------------------------|------------|
+| [[L1 Command Line]]            |            |
+| [[L2 Basics]]                  |            |
+| [[L3 Algorithms]]              |            |
+| [[L4 Arrays]]                  |            |
+| [[L5 Searching]]               |            |
+| [[L6 Vectors]]                 |            |
+| [[L7 Sorting]]                 |            |
+| [[L8 Classes]]                 |            |
+| [[L9 Application Development]] |            |
 
 ## Exams
 
-|                  Lab               |   Notes    |
-|------------------------------------|------------|
-| [[201 E1 Exam 1]]                  |            |
-| [[201 E2 Exam 2]]                  |            |
-| [[201 FE Final Exam]]              |            |
+|                Lab             |   Notes    |
+|--------------------------------|------------|
+| [[E1 Exam 1]]                  |            |
+| [[E2 Exam 2]]                  |            |
+| [[FE Final Exam]]              |            |
 
 ## Lectures
 
