@@ -27,12 +27,12 @@
 |  Day  |   Notes   | Video |
 |-------|-----------|-------|
 |    1  | [[Compilers]]<br> [[Structure of a Program]] | [video](https://youtu.be/GRv5JZ-Luno) |
-|    2  | [[Variables and Types]]<br>[How to Hack an Election](http://www.bloomberg.com/features/2016-how-to-hack-an-election/) | [video](https://youtu.be/jl4gZn7QC20) |
+|    2  | [[Variables and Types]] | [video](https://youtu.be/jl4gZn7QC20) |
 |    3  | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 |    4  | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
 |    5  | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
 |    6  | Exam prep | [video](https://youtu.be/MxdIBIxQ9jg) |
-|    7  | <a href="https://www.youtube.com/watch?v=ModQ59muXmU">Mandelbrot Zoom, 750,000,000 iterations</a><br> [[Character Sequences]] <br> [[Pointers]] | [video](https://youtu.be/P1a8NdhiG9Q) |
+|    7  | [[Character Sequences]] <br> [[Pointers]] | [video](https://youtu.be/P1a8NdhiG9Q) |
 |    8  | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 |    9  | [[Exam 1]]: covers up to and including arrays   |
 |   10  | Exam 1 results |
