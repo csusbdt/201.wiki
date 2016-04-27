@@ -19,6 +19,8 @@ bool   | 4 bytes (because it's an int)
 
 See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/) for a way of determining minimum and maximum values the a C++ type can represent.  Note that these may change based on the target hardware.
 
+HERE 
+
 ~~~
 // initialization of variables
 
