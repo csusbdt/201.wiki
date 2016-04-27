@@ -1,0 +1,65 @@
+## Assignment Folder
+
+Place source code files for this assignment in a folder named _arrays_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
+
+## Exercise 1: Finding the maximum value (10 points)
+
+~~~
+int mymaximum(int a[], int numberOfElements);
+~~~
+
+Provide an implementation of the mymaximum function whose declaration is shown above. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+
+Write test code that thoroughly tests the function. The test code should use assertions.
+
+## Exercise 2: Counting occurrences (10 points)
+
+~~~
+int countOccurrences(int a[], int len, int k);
+~~~
+
+Implement the function countOccurrences whose declaration appears above. The first argument of the function is an array a of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer k. The function returns the number of times k occurs in a.
+
+Write test code that thoroughly tests the function. The test code should use assertions.
+
+## Exercise 3: Two-dimensional arrays (10 points)
+
+~~~
+bool isAllZeros(int a[50][100]);
+~~~
+
+Implement the function isAllZeros that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
+
+Write test code that thoroughly tests the function. The test code should use assertions.
+
+## Exercise 4: Identical Arrays (10 points)
+
+~~~
+bool areIdentical(int a[], int b[], int len);
+~~~
+
+Write a predicate function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown above. The function returns true if the two arrays are identical; otherwise it returns false.
+
+Write test code that tests every statement in the function. Use assertions in your test code.
+
+## Exercise 5: Unlucky Arrays (10 points)
+
+~~~
+bool isUnlucky(int a[], int len);
+~~~
+
+Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. Write test code that tests every statement in the function. Use assertions in your test code.
+
+## Exercise 6: Ordered Arrays (10 points)
+
+~~~
+bool isStrictlyIncreasing(int a[], int len);
+~~~
+
+Write a predicate function called isStrictlyIncreasing that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown above. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+
+Write test code that tests every statement in the function. Use assertions in your test code.
+
+## Submit Your Work
+
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Arrays_.
