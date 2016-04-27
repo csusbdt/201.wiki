@@ -1,7 +1,3 @@
-## Reading
-
-* [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)
-
 ## Computers
 
 Computers are comprised of three main components:
@@ -57,3 +53,7 @@ c++ main.cpp
 ## Console programs
 
 Programs that manipulate a window are window-based applications; programs that run inside terminal windows are called console programs. In this course, we will focus on console-based programs.
+
+## Additional Reading
+
+* [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)
