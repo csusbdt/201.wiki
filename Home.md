@@ -1,7 +1,5 @@
 ## CSE 201 Intro to Computer Science I
 
-## Labs
-
 |                Lab             |   Notes    |
 |--------------------------------|------------|
 | [[L1 Command Line]]            |            |
@@ -14,18 +12,16 @@
 | [[L8 Classes]]                 |            |
 | [[L9 Application Development]] |            |
 
-## Exams
 
-|                Lab             |   Notes    |
+|               Exam             |   Notes    |
 |--------------------------------|------------|
 | [[E1 Exam 1]]                  |            |
 | [[E2 Exam 2]]                  |            |
 | [[FE Final Exam]]              |            |
 
-## Lectures
 
-|  Day  |   Notes   | Video |
-|-------|-----------|-------|
+|  Day  |   Reading/Lectures   | Video |
+|-------|----------------------|-------|
 |    1  | [[Compilers]]<br> [[Structure of a Program]] | [video](https://youtu.be/GRv5JZ-Luno) |
 |    2  | [[Variables and Types]] | [video](https://youtu.be/jl4gZn7QC20) |
 |    3  | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
