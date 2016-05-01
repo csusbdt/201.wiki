@@ -103,24 +103,6 @@ cout << "This is "  "a single "
 
 ~~~
 
-## Multi-byte characters
-
-~~~
-#include <iostream>
-
-using namespace std;
-
-int main() {
-        cout << sizeof("hi")         << endl;  //  3 bytes; ascii characters
-        cout << sizeof(u8"hi")       << endl;  //  3 bytes; utf8 characters
-        cout << sizeof(u8"\xce\xa3") << endl;  //  3 bytes; utf8 characters
-        cout << u8"\xce\xa3"         << endl;  //  prints greek letter sigma
-        cout << sizeof(u"hi")        << endl;  //  6 bytes; char16_t characters
-        cout << sizeof(U"hi")        << endl;  // 12 bytes; char32_t characters
-        cout << sizeof(L"hi")        << endl;  // 12 bytes; wchar_t characters
-}
-~~~
-
 ## Constants
 
 The following illustrates different ways of using a constant value in a program.
@@ -135,12 +117,88 @@ cout << 2 * pi * r << endl;
 cout << 2 * PI * r << endl;
 ~~~
 
+## Assignment operator
+
+~~~
+int k;
+k = 3;  // Assigns the value of 3 to k.
+
+int n;
+n = k;  // Assigns to n the value represented by k.
+
+cout << 5 + (n = 6) << endl; // Prints 11 and n gets set to 6.
+
+int m;
+m = n = k = 13;  // They're all set to 13.
+~~~
+
+## Arithmetic operators
+
+~~~
+int k = 3;
+k = k + 1; // k becomes 4.
+k += 2;    // k becomes 6.
+++k;       // k becomes 7.
+k++;       // k becomes 8.
+--k;       // k becomes 7.
+
+cout << ++k;  // Prints 8 because increment is done before k is used.
+cout << k++;  // Prints 8 because increment is done after k is used.
+cout << k;    // Prints 9.
+
+int n = 2;
+n = n * 2;  // n becomes 4
+n *= 2;     // n becomes 8
+n /= 2;     // n becomes 4
+
+cout << 5 % 2;  // Prints 1 because 5 divided by 2 produces a remainder of 1.
+
+cout << 5 / 2;   // Prints 2 because numerator and denominator are both integers.
+cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating point numbers.
+~~~
+
+## Boolean operators
+
+ a | b | a &amp;&amp; b
+:-:|:-:|:-------------:
+ T | T | T
+ T | F | F
+ F | T | F
+ F | F | F
+
+ a | b | a &#124;&#124; b
+:-:|:-:|:---------------:
+ T | T | T
+ T | F | T
+ F | T | T
+ F | F | F
+
+ a | !a 
+:-:|:--:
+ T | F
+ F | T
+
+## Other operators
+
+* comma operator
+* bitwise operators &amp;, |, ~, ^, <<, >>
+* type cast
+* sizeof
+
+## Operator precedence
+
+* See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
+* left-to-right and right-to-left
+
 
 ## Additional Reading
 
 * [Variables and Types][1]
 * [Constants][2]
+* [Operators][3]
 
 [1]: http://www.cplusplus.com/doc/tutorial/variables/
 [2]: http://www.cplusplus.com/doc/tutorial/constants/
+[3]: http://www.cplusplus.com/doc/tutorial/operators/
+
 
