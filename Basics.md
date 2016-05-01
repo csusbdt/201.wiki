@@ -19,40 +19,42 @@ bool   | 4 bytes (because it's an int)
 
 See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/) for a way of determining minimum and maximum values the a C++ type can represent.  Note that these may change based on the target hardware.
 
-HERE 
-
+There are various ways to initialize variables; the following shows one way and contrasts with an unitialezed variable.
 ~~~
-// initialization of variables
+// Variable declaration.
 
 #include <iostream>
 
 using namespace std;
 
 int main () {
-  int a=5;               // initial value: 5
-  int b(3);              // initial value: 3
-  int c{2};              // initial value: 2
-  int result;            // initial value undetermined
+  int k = 3;  // Declares an integer k and initializes i to 3.
+  int n;      // Declares an integer n with an undetermined value.
 
-  a = a + b;
-  result = a - c;
-  cout << result;
-
-  return 0;
+  cout << k;  // prints 3
+  cout << n;  // output undetermined
 }
-~~~
-
-## auto and decltype
-
-~~~
-auto k = 3;     // k is of type int.
-decltype(k) p;  // p has the same type as k.
 ~~~
 
 ## Strings
 
-* Different ways to declare and initialize strings.
-* Difference between endl and \n.
+A string is not a primitive datatype; it is a complex datatype.  The dot operator is used with complex datatypes to access functionality of that datatype.
+
+~~~
+// Strings.
+
+#include <iostream>
+
+using namespace std;
+
+int main () {
+  string s = "hi;  // Declares a string s and initializes it to "hi".
+  string t;        // Declares a string t and initializes it to empty.
+
+  cout << s.size();  // Prints 2.
+  cout << t.size();  // Prints 0.
+}
+~~~
 
 ## Additional Reading
 
