@@ -185,9 +185,9 @@ cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating
 ## Streams
 
 identifier | description                                | redirect from/to file
------------|--------------------------------------------|-------------------------------------------
+-----------|--------------------------------------------|------------------------------------------------
     cin    | standard input stream; keyboard by default | `./a.out < file.txt`
-   cout    | standard output stream; console by default | `./a.out > file.txt (use >> to concatenate)`
+   cout    | standard output stream; console by default | `./a.out > file.txt`<br>(use >> to concatenate)
    cerr    | standard error stream; console by default  | `./a.out 2> file.txt`
 
 
