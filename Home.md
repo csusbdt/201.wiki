@@ -23,7 +23,7 @@
 |  Day  |   Reading/Lectures   | Video |
 |-------|----------------------|-------|
 |    1  | [[Overview]] | [video](https://youtu.be/GRv5JZ-Luno) |
-|    2  | [[Basics]] |  |
+|    2  | [[Basics]] | show cin, cout examples |
 |    3  | [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 |    4  | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
 |    5  | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
