@@ -39,11 +39,11 @@ symbol |       meaning     | example
 
 For this assignment, you should complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
 
-_command completion_
+__command completion__
 
 One helpful feature of the terminal window is called _command completion_. If you press tab in the command line, the system will try to complete what you are typing by looking for a matching filename.
 
-_command history_
+__command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
@@ -89,7 +89,7 @@ To complete this lab, send an email to the teaching assistant that includes a li
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
-_Submission Notes:_
+__Submission Notes:__
 
 To get the Codecademy profile link, after completing all the exercises, you can do the following.
 
