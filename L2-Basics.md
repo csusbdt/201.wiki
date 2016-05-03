@@ -4,19 +4,7 @@ The source code files for this assignment should be placed in a folder named _ba
 
 ## Exercise 1: Practice with mathematical expressions (10 points)
 
-Write a console program that prompts the user for 3 double precision floating point values x, y and z. Have the program compute and display the following values.
-
-* the sum of x, y and z
-* the sine of x
-* the cosine of x plus y divided by z
-* the average of x, y and z
-* the log base 2 of x
-
-To access the built-in functions sin, cos and log2, you need to include the cmath header at the top of your code.
-
-~~~
-#include <cmath>
-~~~
+Write a console program that prompts the user for 3 double precision floating point values x, y and z. Have the program compute and display the average of x, y and z.
 
 ## Exercise 2: The if Statement (10 points)
 
