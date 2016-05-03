@@ -13,23 +13,13 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 ## Learn the Command Line Interface (20 points)
 
+> A program that creates a window is said to have a graphical user interface (GUI). In the early days of computers, GUIs did not exist, so all interaction with the computer was through character-based interfaces.
+
 Complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
 
 One helpful feature of the terminal window is called _command completion_. If you press tab in the command line, the system will try to complete what you are typing by looking for a matching filename.
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
-
-## Learn How to Use a Text Editor
-
-Practice creating files with one of the text editors available on your system.
-
-If you are working directly on a lab computer (not through SSH), then you can run programs that create windows, 
-such as the text-editor called _gedit_. However, if you are working on a lab computer remotely (through SSH),
-then you can not run programs that create windows, because the ssh program only gives you a text-based interface to the remote system. In this case, you need to use a text editor that runs inside a console window, such as _vi_ or _nano_.
-
-> A program that creates a window is said to have a graphical user interface (GUI). In the early days of computers, GUIs did not exist, so all interaction with the computer was through character-based interfaces.
-
-Nano is easier to understand than vi, but vi is the traditional text editor that comes pre-installed on practically all UNIX-like operating systems. For this reason, vi is an important tool for system administrators.
 
 ### Experience Working with C++ (10 points)
 
