@@ -11,57 +11,6 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 * Create a Cloud9 workspace named cse201 using the C/C++ project type.
 * Share your cse201 workspace with the teaching assistant Juan Nevares and me. My Cloud9 id is _csusbdt_ and Juan's id is _jnevares_.
 
-Although you will submit your work using Cloud9, there are several other environments that you can work in, which are described as follows.
-
-__1) On a Lab Machine__
-
-The lab rooms (JB 358 and 359) contain computers that are running the Linux operating system.
-You can simply log into one of these computers and work in the lab.  You can also access Cloud9 from these computers.
-
-The lab instructor will give you a username and password for these computers, or will explain how to get one. 
-
-__2) On a Lab Machine but Remotely__
-
-You can also work on a lab computer from a remote computer. You have 2 choices for working on a lab machine remotely.
-
-* [How to work remotely using SSH](http://csusbdt.github.com/201b/ssh.html) Gives access to console interface only.
-* [How to use SSH X11 Forwarding](http://cse.csusb.edu/labs/#how-to-access-the-lab-computers-remotely) Gives access to GUI interface.
-
-__3) In OS X__
-
-You can easily use a Mac to do the assignments in this course. However, you will need to install Xcode to have access to a C++ compiler. You can get XCode for free from the App Store.
-
-On a Mac, I recommend that you use work from the command line in the way that I demonstrate in lecture
-rather than using the graphical user interface of XCode. However, it is good to learn the XCode graphical interface, so you have the time and interest, I encourage you to do this.
-
-__4) In Linux__
-
-If you have access to a computer that runs the Linux operating system, you will need to install the GNU C++ compiler if not already installed. Try the following command to find out.
-
-~~~~
-c++ -v
-~~~~
-
-If the above command is not found, then you need to install the GNU C++ compiler. How you do this depends on your system. If you have a GUI-based package manager, you can use that. If your system uses <code>yum</code>, then run the following.
-
-~~~~
-yum install gcc-c++
-~~~~
-
-If your system uses _apt-get_, then run the following.
-
-~~~~
-apt-get install gcc-c++
-~~~~
-
-There are also other possible ways to install the Gnu C++ compiler, which are not covered here.
-
-__5) In Windows__
-
-Doing the work in this course on a Windows computer is more complicated than the other options.  The simplest way to work from Windows is to use Cloud9 as described above.
-
-If you want to do the assignments in this course directly on a Windows computer, there are several free alternatives. One alternative is to use the student edition of Visual Studio called Visual Studio Express (for desktop development). Another alternative is to use an open source development system such as CodeBlocks or other IDE. You can also install MinGW and work in a UNIX-like environment from the command line.
-
 ## Learn the Command Line Interface (20 points)
 
 Complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
