@@ -193,7 +193,7 @@ identifier | description                                | redirect from/to file
 
 Use __getline__ to read in an entire line. 
 
-Use __stringstream__ to convert a string into a stream.
+Use __stringstream__ to convert a string into a stream.  See the following.
 
 ~~~
 #include <iostream>
@@ -204,12 +204,15 @@ using namespace std;
 
 int main() {
     stringstream ss("Amount: 4");
+
     string s;
-    int i;
     ss >> s;
     assert(s == "Amount:");
+
+    int i;
     ss >> i;
     assert(i == 4);
+
     cout << "All tests passed." << endl;
 }
 ~~~
@@ -225,4 +228,3 @@ int main() {
 [2]: http://www.cplusplus.com/doc/tutorial/constants/
 [3]: http://www.cplusplus.com/doc/tutorial/operators/
 [4]: http://www.cplusplus.com/doc/tutorial/basic_io/
-
