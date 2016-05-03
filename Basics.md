@@ -182,15 +182,47 @@ cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating
 
 * See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
 
+## Streams
+
+identifier | description                                | redirect from/to file
+-----------|--------------------------------------------|-------------------------------------------
+    cin    | standard input stream; keyboard by default | `./a.out < file.txt`
+   cout    | standard output stream; console by default | `./a.out > file.txt (use >> to concatenate)`
+   cerr    | standard error stream; console by default  | `./a.out 2> file.txt`
+
+
+Use __getline__ to read in an entire line. 
+
+Use __stringstream__ to convert a string into a stream.
+
+~~~
+#include <iostream>
+#include <sstream>
+#include <cassert>
+
+using namespace std;
+
+int main() {
+    stringstream ss("Amount: 4");
+    string s;
+    int i;
+    ss >> s;
+    assert(s == "Amount:");
+    ss >> i;
+    assert(i == 4);
+    cout << "All tests passed." << endl;
+}
+~~~
 
 ## Additional Reading
 
 * [Variables and Types][1]
 * [Constants][2]
 * [Operators][3]
+* [Basic Input/Output][4]
 
 [1]: http://www.cplusplus.com/doc/tutorial/variables/
 [2]: http://www.cplusplus.com/doc/tutorial/constants/
 [3]: http://www.cplusplus.com/doc/tutorial/operators/
-
+[4]: http://www.cplusplus.com/doc/tutorial/basic_io/
 
