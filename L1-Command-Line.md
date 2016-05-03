@@ -3,6 +3,10 @@
 * Learn how to work from the Linux command line.
 * Learn a simple approach to compile and run console programs written in C++.
 
+## Background
+
+When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters were displayed in the screen.  You can still interact with computers in this way; it is done using a program called a console or a terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux systems, which are the predominate operating system for distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
+
 ## Preparation
 
 You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To get set up, do the following.
@@ -12,8 +16,6 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 * Share your cse201 workspace with the teaching assistant Juan Nevares and me. My Cloud9 id is _csusbdt_ and Juan's id is _jnevares_.
 
 ## Learn the Command Line Interface (20 points)
-
-> A program that creates a window is said to have a graphical user interface (GUI). In the early days of computers, GUIs did not exist, so all interaction with the computer was through character-based interfaces.
 
 Complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
 
