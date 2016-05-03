@@ -178,17 +178,9 @@ cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating
  T | F
  F | T
 
-## Other operators
-
-* comma operator
-* bitwise operators &amp;, |, ~, ^, <<, >>
-* type cast
-* sizeof
-
 ## Operator precedence
 
 * See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
-* left-to-right and right-to-left
 
 
 ## Additional Reading
