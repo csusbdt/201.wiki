@@ -13,13 +13,37 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 * Create a free Cloud9 account.
 * Create a Cloud9 workspace named cse201 using the C/C++ project type.
-* Share your cse201 workspace with the teaching assistant Juan Nevares and me. My Cloud9 id is _csusbdt_ and Juan's id is _jnevares_.
+* Share your cse201 workspace with the teaching assistant and me. My Cloud9 id is _csusbdt_ and the teaching assistant's id is _TBA_.
 
 ## Learn the Command Line Interface (20 points)
 
-Complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
+At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
+
+command |        description       |  example
+--------|--------------------------|---------------------------
+pwd     | print working directory  | pwd
+cd      | change directory         | cd basics
+cp      | copy file or directory   | cp ex2.cpp ex3.cpp
+mv      | move file or directory   | mv hello.cpp bye.cpp
+rm      | remove file or directory | rm a.out
+mkdir   | make directory           | mkdir basics
+rmdir   | remove directory         | rmdir basics
+
+You also need to know how to use the following special symbols:
+
+symbol |       meaning     | example
+-------|-------------------|---------------
+   .   | current directory | ./a.out
+  ..   | parent directory  | cd ..
+   ~   | home directory    | rm ~/a.out
+
+For this assignment, you should complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
+
+_command completion_
 
 One helpful feature of the terminal window is called _command completion_. If you press tab in the command line, the system will try to complete what you are typing by looking for a matching filename.
+
+_command history_
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
@@ -65,13 +89,15 @@ To complete this lab, send an email to the teaching assistant that includes a li
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
-To get the Codecademy profile link, after completing all the exercises, you must:
+_Submission Notes:_
+
+To get the Codecademy profile link, after completing all the exercises, you can do the following.
 
 1. Log in to Codecademy.
 2. Move the mouse towards the upper-right hand corner of the screen. You should see a colorful, pixel icon that you can click on.
 3. It should contain options to "View Profile" or Logout. Click on "View Profile".
 4. After you are on your profile, copy the URL on top of the browser screen.
 
-To get your Cloud9 cse201 Environment link:
+To get your Cloud9 cse201 Environment link, you can do the following.
 
 After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: `https://ide.c9.io/[cloud9_id]/cse201`, where `[cloud9_id]` is represented as the username you chose when you made the account.
