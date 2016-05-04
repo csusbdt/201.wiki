@@ -1,5 +1,20 @@
 ## CSE 201 Intro to Computer Science I
 
+_Alternative sequence:_
+
+|                Lab             |   Notes    |
+|--------------------------------|------------|
+| [[A1 Command Line]]            |            |
+| [[A2 Conditions]]              |            |
+| [[A3 Loops]]                   |            |
+| [[A4 Algorithms]]              |            |
+| [[A5 Arrays]]                  |            |
+| [[A6 Sorting and Searching]]   |            |
+| [[A7 Vectors]]                 |            |
+| [[A8 Classes]]                 |            |
+| [[A9 Application Development]] |            |
+| [[A10 Final Exam]]             |            |
+
 |                Lab             |   Notes    |
 |--------------------------------|------------|
 | [[L1 Command Line]]            |            |
