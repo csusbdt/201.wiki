@@ -33,7 +33,7 @@ Write a program that prompts the user to enter in a number of cents less than 10
 
 cents | quarters | dimes | nickels | pennies
 :----:|:--------:|:-----:|:-------:|:------:
-  99  |     3    |   2   |    0    |    4
+__99__|     3    |   2   |    0    |    4
   17  |     0    |   1   |    1    |    2
   30  |     1    |   0   |    1    |    0
   12  |     0    |   1   |    0    |    2
