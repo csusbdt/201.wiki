@@ -114,3 +114,11 @@ Suppose that this folder is your current directory. Show the Unix command to cop
 your home directory.
 
 4) Show the Unix command to list the contents of a folder in your home directory named _lab1_.
+
+5) Suppose your home directory contains a folder named _temp_, and in this folder there is a file named _a.out_. Show the Unix command to delete (remove) the file _a.out_ in the _temp_ folder.  Make no assumptions about your current directory.
+
+6) Show the Unix command to list the contents of the parent folder of your current directory (i.e. the directory that contains your current directory).
+
+7) Suppose that you have a file named _main.cpp_ in your current directory.  Show the Unix command to create a copy of this file named _test.cpp_.  The copy should go into your current directory.
+
+8) Show the Unix command to move a file named _main.cpp_ from your home directory to a folder named _lab1_. Assume the _lab1_ folder is in your home directory.  Make no assumptions about your current directory.
