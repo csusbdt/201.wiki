@@ -7,8 +7,8 @@ _Alternative sequence:_
 | [[A1 Command Line]]            | copy from L1           |
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   |            |
-| [[A4 Algorithms]]              | add problems           |
-| [[A5 Functions]]               | add problems           |
+| [[A4 Algorithms]]              | add maybe one more problem, maybe not           |
+| [[A5 Functions]]               | add problems! Any simple functions, maybe to show pass-by-reference          |
 | [[A6 Arrays]]                  |            |
 | [[A7 Sorting and Searching]]   |            |
 | [[A8 Vectors]]                 |            |
