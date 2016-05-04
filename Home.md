@@ -4,15 +4,15 @@ _Alternative sequence:_
 
 |                Lab             |   Notes    |
 |--------------------------------|------------|
-| [[A1 Command Line]]            | copy from L1           |
+| [[A1 Command Line]]            | L1         |
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   |            |
-| [[A4 Algorithms]]              | add maybe one more problem, maybe not           |
+| [[A4 Algorithms]]              |            |
 | [[A5 Functions]]               |            |
-| [[A6 Arrays]]                  | copy from L4           |
+| [[A6 Arrays]]                  | L4         |
 | [[A7 Searching and Sorting]]   |            |
-| [[A8 Vectors]]                 | copy from L6           |
-| [[A9 Classes]]                 |  copy from L8          |
+| [[A8 Vectors]]                 | L6         |
+| [[A9 Classes]]                 | L8         |
 | [[A10 Final Exam]]             |            |
 
 |                Lab             |   Notes    |
