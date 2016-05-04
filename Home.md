@@ -6,8 +6,8 @@ _Alternative sequence:_
 |--------------------------------|------------|
 | [[A1 Command Line]]            | copy from L1           |
 | [[A2 Conditions]]              |            |
-| [[A3 Loops]]                   | add problems           |
-| [[A4 Algorithms]]              |            |
+| [[A3 Loops]]                   |            |
+| [[A4 Algorithms]]              | add problems           |
 | [[A5 Functions]]               | add problems           |
 | [[A6 Arrays]]                  |            |
 | [[A7 Sorting and Searching]]   |            |
