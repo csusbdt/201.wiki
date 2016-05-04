@@ -2,7 +2,27 @@
 
 Place source code files for this assignment in a folder named _functions_ within your Cloud9 workspace.
 
-## Exercise 1: Detecting prime numbers with functions (10 points)
+## Exercise 1: Pass by value (10 points)
+
+Implement a function that returns an integer that is one greater than the integer passed into it. The function has the following signature.
+
+~~~
+int increment(int k);
+~~~
+
+Write test code with assertions to verify that you function is correctly implemented.
+
+## Exercise 2: Pass by reference (10 points)
+
+Implement a function that increases the value of an integer passed into it by 1. The function has the following signature.
+
+~~~
+void increment(int & k);
+~~~
+
+Write test code with assertions to verify that you function is correctly implemented.
+
+## Exercise 3: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
@@ -24,7 +44,7 @@ You need to include the cassert header in your code in order to use the assert f
 #include <cassert>
 ~~~
 
-## Exercise 2: Listing prime numbers with functions (10 points)
+## Exercise 4: Listing prime numbers with functions (10 points)
 
 Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _is_prime_ function you developed in the previous problem in order to simplify the main function.
 
