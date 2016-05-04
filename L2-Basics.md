@@ -10,9 +10,13 @@ Write a console program that prompts the user for 3 double precision floating po
 
 Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
 
+Hint: use an _if_ statement.
+
 ## Exercise 3: Looping (10 points)
 
 Write a C++ program that prints every integer between 330 and 550, inclusive.
+
+Hint: use a _for_ loop.
 
 ## Exercise 4: Modulo operator (10 points)
 
@@ -24,29 +28,31 @@ Hint: use the modulo operator (%)
 
 Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
 
+Hint: use an _if-else_ statement
+
 ## Exercise 6: Random numbers (10 points)
 
 Write a program that generates a list of 100 random integers.
 
-The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function `rand` returns a pseudo random number. To use `rand` in your programs, you need to include the cstdlib header as follows.
+The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function _rand_ returns a pseudo random number. To use _rand_ in your programs, you need to include the cstdlib header as follows.
 
 ~~~
 #include <cstdlib>
 ~~~
 
-The function `rand` will return the same sequence of values for a given seed. You can change the sequence of values it returns by changing the seed as follows.
+The function _rand_ will return the same sequence of values for a given seed. You can change the sequence of values it returns by changing the seed as follows.
 
 ~~~
 srand(719);  // Seed the random number generator with 719.
 ~~~
 
-The following is an example of how you can use the return value of `rand`.
+The following is an example of how you can use the return value of _rand_.
 
 ~~~
 cout << rand();
 ~~~
 
-You can vary the seed passed into `srand` by calling the time function. Calling the time function with 0 as an argument produces the number of seconds from a given epoch (January 1, 1970 by convention). The following code shows how to seed `rand` with this time.
+You can vary the seed passed into _srand_ by calling the time function. Calling the time function with 0 as an argument produces the number of seconds from a given epoch (January 1, 1970 by convention). The following code shows how to seed _rand_ with this time.
 
 ~~~
 srand(time(0));
@@ -66,11 +72,13 @@ Open numbers.txt in a text editor to see the result.
 
 Write a C++ program that prints 100 random numbers between 75 and 125.
 
+Hint: compute 75 plus random number in [0, 50]
+
 ## Exercise 8: Random floating point numbers (10 points)
 
 Write a C++ program that prints a random floating point number between 0 and 1.
 
-Hint: divide the random integer returned by rand() by RAND_MAX, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast RAND_MAX to a double so that you get floating point division. RAND_MAX is defined in the climits header, so include it as follows.
+Hint: divide the random integer returned by _rand_ by _RAND_MAX_, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast _RAND_MAX_ to a double so that you get floating point division. _RAND_MAX_ is defined in the climits header, so include it as follows.
 
 ~~~
 #include <climits>
