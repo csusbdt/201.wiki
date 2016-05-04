@@ -68,6 +68,8 @@ DA192B
 
 Make sure you seed that random number generator using the time function so that you get a different output each time you run the program.
 
+Implement the function so that all color values are possible outputs.
+
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Functions_.
