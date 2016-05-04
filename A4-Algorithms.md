@@ -32,7 +32,7 @@ Include a description of your test cases in a multi-line comment near the top of
 Write a program that prompts the user to enter in a number of cents less than 100 and prints out the equivalent in quarters, dimes, nickels and pennies.  Verify the correctness of your code with the following test cases.
 
 cents | quarters | dimes | nickels | pennies
-!----!|----------|-------|---------|--------
+:----:|:--------:|:-----:|:-------:|:------:
   99  |     3    |   2   |    0    |    4
   17  |     0    |   1   |    1    |    2
   30  |     1    |   0   |    1    |    0
