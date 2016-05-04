@@ -1,0 +1,58 @@
+## Assignment Folder
+
+The source code files for this assignment should be placed in a folder named _loops_ in your Cloud9 workspace.  The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
+
+## Exercise 1: 'For' Loops (10 points)
+
+Write a C++ program that prints every integer between 330 and 550, inclusive.
+
+Hint: use a _for_ loop.
+
+## Exercise 2: Random numbers (10 points)
+
+Write a program that generates a list of 100 random integers.
+
+The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function _rand_ returns a pseudo random number. To use _rand_ in your programs, you need to include the cstdlib header as follows.
+
+~~~
+#include <cstdlib>
+~~~
+
+The function _rand_ will return the same sequence of values for a given seed. You can change the sequence of values it returns by changing the seed as follows.
+
+~~~
+srand(719);  // Seed the random number generator with 719.
+~~~
+
+The following is an example of how you can use the return value of _rand_.
+
+~~~
+cout << rand();
+~~~
+
+You can vary the seed passed into _srand_ by calling the time function. Calling the time function with 0 as an argument produces the number of seconds from a given epoch (January 1, 1970 by convention). The following code shows how to seed _rand_ with this time.
+
+~~~
+srand(time(0));
+~~~
+
+Use a for loop to generate the 100 numbers required by this problem.
+
+You can save the program output by redirecting standard out to a file. To do this, run the program as follows.
+
+~~~
+./a.out > numbers.txt
+~~~
+
+Open numbers.txt in a text editor to see the result.
+
+## Exercise 3: More random numbers (10 points)
+
+Write a C++ program that prints 100 random numbers between 75 and 125.
+
+Hint: compute 75 plus random number in [0, 50]
+
+
+## Submit Your Work
+
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Loops_.
