@@ -1,5 +1,8 @@
+## Assignment Folder
 
-## Exercise 5: Detecting prime numbers with functions (10 points)
+Place source code files for this assignment in a folder named _functions_ within your Cloud9 workspace.
+
+## Exercise 1: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
@@ -21,6 +24,6 @@ You need to include the cassert header in your code in order to use the assert f
 #include <cassert>
 ~~~
 
-## Exercise 6: Listing prime numbers with functions (10 points)
+## Exercise 2: Listing prime numbers with functions (10 points)
 
-In Exercise 3, you wrote a console application that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Write a program that has the same inputs and outputs as this previous exercise, but this time use the is_prime function you developed in the previous problem to simplify your code. Specifically, replace the inner loop by a call to is_prime so that your new program uses a single loop inside the main function rather than a loop nested within another loop.
+Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _is_prime_ function you developed in the previous problem in order to simplify the main function.
