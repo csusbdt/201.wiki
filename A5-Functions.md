@@ -27,3 +27,7 @@ You need to include the cassert header in your code in order to use the assert f
 ## Exercise 2: Listing prime numbers with functions (10 points)
 
 Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _is_prime_ function you developed in the previous problem in order to simplify the main function.
+
+## Submit Your Work
+
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Functions_.
