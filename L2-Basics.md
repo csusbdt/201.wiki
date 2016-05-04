@@ -28,13 +28,13 @@ Write a C++ program that prompts the user for a temperature value. The program s
 
 Write a program that generates a list of 100 random integers.
 
-The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function rand returns a pseudo random number. To use rand in your programs, you need to include the cstdlib header as follows.
+The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function `rand` returns a pseudo random number. To use `rand` in your programs, you need to include the cstdlib header as follows.
 
 ~~~
 #include <cstdlib>
 ~~~
 
-The function rand will return the same sequence of values for a given seed. You can change the sequence of values it returns by changing the seed as follows.
+The function `rand` will return the same sequence of values for a given seed. You can change the sequence of values it returns by changing the seed as follows.
 
 ~~~
 srand(719);  // Seed the random number generator with 719.
