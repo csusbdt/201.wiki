@@ -8,11 +8,11 @@ _Alternative sequence:_
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   |            |
 | [[A4 Algorithms]]              |            |
-| [[A5 Arrays]]                  |            |
-| [[A6 Sorting and Searching]]   |            |
-| [[A7 Vectors]]                 |            |
-| [[A8 Classes]]                 |            |
-| [[A9 Application Development]] |            |
+| [[A5 ]]                  |            |
+| [[A6 Arrays]]                  |            |
+| [[A7 Sorting and Searching]]   |            |
+| [[A8 Vectors]]                 |            |
+| [[A9 Classes]]                 |            |
 | [[A10 Final Exam]]             |            |
 
 |                Lab             |   Notes    |
