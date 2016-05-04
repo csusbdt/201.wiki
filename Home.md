@@ -4,7 +4,7 @@ _Alternative sequence:_
 
 |                Lab             |   Notes    |
 |--------------------------------|------------|
-| [[A1 Command Line]]            |            |
+| [[A1 Command Line]]            | copy from L1           |
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   |            |
 | [[A4 Algorithms]]              |            |
@@ -12,7 +12,7 @@ _Alternative sequence:_
 | [[A6 Arrays]]                  |            |
 | [[A7 Sorting and Searching]]   |            |
 | [[A8 Vectors]]                 |            |
-| [[A9 Classes]]                 |            |
+| [[A9 Classes]]                 |  copy from L8          |
 | [[A10 Final Exam]]             |            |
 
 |                Lab             |   Notes    |
