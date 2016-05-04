@@ -88,6 +88,8 @@ Hint: divide the random integer returned by _rand_ by _RAND_MAX_, Which is the m
 
 Write a program that prompts the user for a floating point number that will serve as a lower bound and a floating point number that will serve as an upper bound. Print a random floating point number that falls between the lower and upper bounds. All points in this range should be possible (and equally likely).
 
+Hint: this problem is similar to exercise 7.
+
 ## Exercise 10: Unit conversion (10 points)
 
 Write a console program that converts meters into feet and inches. The program starts by asking the user for a measurement in meters. The program should accept a floating point number. After getting the number, the program computes the number of feet and inches equal to the specified number of meters. The program outputs feet and inches as whole numbers. The program should round the number of inches correctly. Test that your program produces the following outputs for the given inputs.
@@ -106,5 +108,5 @@ Hint: Read meters into a double. Convert to integer inches, adding .5 to round r
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Basics_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Basics_.
 
