@@ -12,27 +12,21 @@ Write a C++ program that prompts the user to enter a number between 3 and 12, in
 
 Hint: use an _if_ statement.
 
-## Exercise 3: Looping (10 points)
-
-Write a C++ program that prints every integer between 330 and 550, inclusive.
-
-Hint: use a _for_ loop.
-
-## Exercise 4: Modulo operator (10 points)
+## Exercise 3: Modulo operator (10 points)
 
 Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
 
 Hint: use the modulo operator (%)
 
-## Exercise 5: The if-else statement (10 points)
+## Exercise 4: The if-else statement (10 points)
 
 Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
 
 Hint: use an _if-else_ statement
 
-## Exercise 6: Random numbers (10 points)
+## Exercise 5: Random integers (10 points)
 
-Write a program that generates a list of 100 random integers.
+Write a program that prints a random integer.
 
 The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function _rand_ returns a pseudo random number. To use _rand_ in your programs, you need to include the cstdlib header as follows.
 
@@ -58,23 +52,15 @@ You can vary the seed passed into _srand_ by calling the time function. Calling 
 srand(time(0));
 ~~~
 
-Use a for loop to generate the 100 numbers required by this problem.
+You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-You can save the program output by redirecting standard out to a file. To do this, run the program as follows.
+## Exercise 6: More random numbers (10 points)
 
-~~~
-./a.out > numbers.txt
-~~~
-
-Open numbers.txt in a text editor to see the result.
-
-## Exercise 7: More random numbers (10 points)
-
-Write a C++ program that prints 100 random numbers between 75 and 125.
+Write a C++ program that prints a random number between 75 and 125.
 
 Hint: compute 75 plus random number in [0, 50]
 
-## Exercise 8: Random floating point numbers (10 points)
+## Exercise 7: Random floating point numbers (10 points)
 
 Write a C++ program that prints a random floating point number between 0 and 1.
 
@@ -84,27 +70,11 @@ Hint: divide the random integer returned by _rand_ by _RAND_MAX_, Which is the m
 #include <climits>
 ~~~
 
-## Exercise 9: Random float in a range (10 points)
+## Exercise 8: Random float in a range (10 points)
 
 Write a program that prompts the user for a floating point number that will serve as a lower bound and a floating point number that will serve as an upper bound. Print a random floating point number that falls between the lower and upper bounds. All points in this range should be possible (and equally likely).
 
-Hint: this problem is similar to exercise 7.
-
-## Exercise 10: Unit conversion (10 points)
-
-Write a console program that converts meters into feet and inches. The program starts by asking the user for a measurement in meters. The program should accept a floating point number. After getting the number, the program computes the number of feet and inches equal to the specified number of meters. The program outputs feet and inches as whole numbers. The program should round the number of inches correctly. Test that your program produces the following outputs for the given inputs.
-
- Input |  Output
--------|----------
-   1   | 3 ft 3 in
-   2   | 6 ft 7 in
-0.3049 | 1 ft 0 in
-0.3048 | 1 ft 0 in
-0.3047 | 1 ft 0 in
-
-Note: There are 39.3700787 inches in a meter.
-
-Hint: Read meters into a double. Convert to integer inches, adding .5 to round result to nearest whole inches.
+Hint: this problem is similar to exercise 6.
 
 ## Submit Your Work
 
