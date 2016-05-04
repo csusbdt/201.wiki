@@ -48,6 +48,26 @@ You need to include the cassert header in your code in order to use the assert f
 
 Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _is_prime_ function you developed in the previous problem.
 
+## Exercise 5: Random color values (10 points)
+
+Implement a function that generates a random color value in hexadecimal notation.  The function should have the following signature.
+
+~~~
+string randomColor()
+~~~
+
+Write test code in the main function that calls the randomColor function 5 times and prints the results.  For example, the program will print something like the following.
+
+~~~
+0DE234
+DA192B
+43098A
+11C956
+0F0915
+~~~
+
+Make sure you seed that random number generator using the time function so that you get a different output each time you run the program.
+
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Functions_.
