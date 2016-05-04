@@ -43,6 +43,14 @@ Include the 8 test cases within a multi-line comment near the top of your source
 */
 ~~~
 
+## Exercise 4: Listing prime numbers (10 points)
+
+Write a console program that reads a positive integer entered by the user. The program computes and displays all the prime numbers between 2 and the number entered.
+
+To solve this problem, you need to nest an inner loop within an outer loop.
+
+Develop test cases and include them in a multi-line comment.
+
 
 ## Submit Your Work
 
