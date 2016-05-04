@@ -27,6 +27,17 @@ Develop 8 test cases and verify that your program runs correctly for them. The t
 
 Include a description of your test cases in a multi-line comment near the top of your source code. Make sure the comment is nicely organized and easy to read and understand.
 
+## Exercise 3: Computing change (10 points)
+
+Write a program that prompts the user to enter in a number of cents less than 100 and prints out the equivalent in quarters, dimes, nickels and pennies.  Verify the correctness of your code with the following test cases.
+
+cents | quarters | dimes | nickels | pennies
+------|----------|-------|---------|--------
+  99  |     3    |   2   |    0    |    4
+  17  |     0    |   1   |    1    |    2
+  30  |     1    |   0   |    1    |    0
+  12  |     0    |   1   |    0    |    2
+
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Algorithms_.
