@@ -101,3 +101,16 @@ To get the Codecademy profile link, after completing all the exercises, you can 
 To get your Cloud9 cse201 Environment link, you can do the following.
 
 After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: `https://ide.c9.io/[cloud9_id]/cse201`, where `[cloud9_id]` is represented as the username you chose when you made the account.
+
+## Quiz questions
+
+1) Show the Unix command to display your current location in the file system.
+
+2) Show the Unix command to change the current directory to a folder named _sam_ located in
+your home directory.  Make no assumptions about your current location in the file system.
+
+3) Suppose that you have a file named main.cpp that is in a folder in your home directory.
+Suppose that this folder is your current directory. Show the Unix command to copy main.cpp to
+your home directory.
+
+4) Show the Unix command to list the contents of a folder in your home directory named _lab1_.
