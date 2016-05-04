@@ -40,19 +40,19 @@ The function rand will return the same sequence of values for a given seed. You 
 srand(719);  // Seed the random number generator with 719.
 ~~~
 
-The following is an example of how you can use the return value of rand.
+The following is an example of how you can use the return value of `rand`.
 
 ~~~
 cout << rand();
 ~~~
 
-You can vary the seed passed into srand by calling the time function. Calling the time function with 0 as an argument produces the number of seconds from a given epoch (January 1, 1970 by convention). The following code shows how to seed rand with this time.
+You can vary the seed passed into `srand` by calling the time function. Calling the time function with 0 as an argument produces the number of seconds from a given epoch (January 1, 1970 by convention). The following code shows how to seed `rand` with this time.
 
 ~~~
 srand(time(0));
 ~~~
 
-Use a for loop to generate the 100 list item entries required by this problem.
+Use a for loop to generate the 100 numbers required by this problem.
 
 You can save the program output by redirecting standard out to a file. To do this, run the program as follows.
 
