@@ -13,26 +13,14 @@ Implement a function that searches for a given value k in an array of integers. 
 ## Exercise 2: Binary search (20 points)
 
 ~~~
-bool binarySearch(int a[], int size, int k);
-~~~
-
-Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search. The function signature is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
-
-Binary search assumes that the sequence of values (stored in a vector in our case) is either non-decreasing or non-increasing. Assume that the vector passed into binarySearch is non-decreasing, which means that each value beyond the first is either equal to or greater than the previous value.
-
-Binary search is a natural search technique when the collection of items is stored in order. It is roughly the technique you would use to look up the meaning of a word in a dictionary or find a phone number in a telephone book.
-
-Write test code that thoroughly tests your function. Express your tests using assertions.
-
-## Exercise 3: More Binary Search (20 points)
-
-~~~
 int binarySearch(int a[], int size, int k);
 ~~~
 
-Implement a function that uses binary search to find the index position of a given value k in an array of integers whose elements are in strictly increasing order. searches for a given value k in an array of integers. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 5, 6, 8) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code with assertions.
+Implement a function that uses binary search to find a given value _k_ in an array of integers _a_ whose elements are in increasing order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for _a_ = (-2, 4, 5, 6, 8) and _k_ = 1, the function returns -1. For _k_ = 5 it returns 2. A declaration of the function is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
 
-## Exercise 4: Sorting (20 points)
+Write test code that thoroughly tests your function. Express your tests using assertions.
+
+## Exercise 3: Sorting (20 points)
 
 ~~~
 void mysort(vector<int> & v);
@@ -46,7 +34,7 @@ Implement a simple sorting algorithm rather than an efficient algorithm.
 
 Write code that thoroughly tests your function. Express your tests using assertions.
 
-## Exercise 5: Comparison (20 points)
+## Exercise 4: Comparison (20 points)
 
 For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
