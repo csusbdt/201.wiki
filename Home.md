@@ -5,7 +5,7 @@
 | [[A1 Command Line]]            |            |
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   |            |
-| [[A4 Algorithms]]              |            |
+| [[A4 Algorithms]]              | quiz questions needed from here down           |
 | [[A5 Functions]]               |            |
 | [[A6 Arrays]]                  |            |
 | [[A7 Searching and Sorting]]   |            |
@@ -13,6 +13,7 @@
 | [[A9 Classes]]                 |            |
 | [[A10 Final Exam]]             |            |
 
+Will omit exams, hold final on last lab day.
 
 |               Exam             |   Notes    |
 |--------------------------------|------------|
