@@ -3,7 +3,7 @@
 Place source code files for this assignment in a folder named _algorithms_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
 
 
-## Exercise 9: Unit conversion (10 points)
+## Exercise 1: Unit conversion (10 points)
 
 Write a console program that converts meters into feet and inches. The program starts by asking the user for a measurement in meters. The program should accept a floating point number. After getting the number, the program computes the number of feet and inches equal to the specified number of meters. The program outputs feet and inches as whole numbers. The program should round the number of inches correctly. Test that your program produces the following outputs for the given inputs.
 
@@ -19,7 +19,7 @@ Note: There are 39.3700787 inches in a meter.
 
 Hint: Read meters into a double. Convert to integer inches, adding .5 to round result to nearest whole inches.
 
-## Exercise 3: Factoring numbers (10 points)
+## Exercise 2: Factoring numbers (10 points)
 
 Write a console program that asks the user to enter a positive integer greater than 1. The program computes the prime factors of the number and prints them. For example, if the user enters 100, the program displays 2 2 5 5.
 
