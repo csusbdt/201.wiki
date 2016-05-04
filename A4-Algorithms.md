@@ -19,15 +19,7 @@ Note: There are 39.3700787 inches in a meter.
 
 Hint: Read meters into a double. Convert to integer inches, adding .5 to round result to nearest whole inches.
 
-## Exercise 3: Listing prime numbers (10 points)
-
-Write a console program that reads a positive integer entered by the user. The program computes and displays all the prime numbers between 2 and the number entered.
-
-To solve this problem, you need to nest an inner loop within an outer loop.
-
-Develop test cases and include them in a multi-line comment.
-
-## Exercise 4: Factoring numbers (10 points)
+## Exercise 3: Factoring numbers (10 points)
 
 Write a console program that asks the user to enter a positive integer greater than 1. The program computes the prime factors of the number and prints them. For example, if the user enters 100, the program displays 2 2 5 5.
 
