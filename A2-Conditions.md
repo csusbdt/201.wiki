@@ -79,3 +79,8 @@ Hint: this problem is similar to exercise 6.
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Basics_.
+
+## Quiz questions
+
+1) Write code that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
+
