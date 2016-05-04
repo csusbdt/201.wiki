@@ -8,7 +8,7 @@ _Alternative sequence:_
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   | add problems           |
 | [[A4 Algorithms]]              |            |
-| [[A5 Functions]]               |            |
+| [[A5 Functions]]               | add problems           |
 | [[A6 Arrays]]                  |            |
 | [[A7 Sorting and Searching]]   |            |
 | [[A8 Vectors]]                 |            |
