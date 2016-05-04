@@ -84,3 +84,5 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 1) Write code that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
 
+2) Suppose that t is an integer variable. Write code that prints "cool" when t is greater than 40
+and less than or equal to 60, and prints "warm" when t is greater than 60 and less than or equal to 85. For all other values for t, print "don't go outside".
