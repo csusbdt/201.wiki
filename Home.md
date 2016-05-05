@@ -1,22 +1,22 @@
 ## CSE 201 Intro to Computer Science I
 
-|                Lab             |   Notes    |
-|--------------------------------|------------|
-| [[A1 Command Line]]            |            |
-| [[A2 Conditions]]              |            |
-| [[A3 Loops]]                   |            |
-| [[A4 Algorithms]]              |            |
-| [[A5 Functions]]               |            |
-| [[A6 Arrays]]                  |            |
-| [[A7 Searching and Sorting]]   |            |
-| [[A8 Vectors]]                 |            |
-| [[A9 Classes]]                 |            |
-| [[A10 Final Exam]]             |            |
+    Reading   |                Lab             |   Notes    |
+--------------|--------------------------------|------------|
+ [[Overview]] | [[A1 Command Line]]            |            |
+              | [[A2 Conditions]]              |            |
+              | [[A3 Loops]]                   |            |
+              | [[A4 Algorithms]]              |            |
+              | [[A5 Functions]]               |            |
+              | [[A6 Arrays]]                  |            |
+              | [[A7 Searching and Sorting]]   |            |
+              | [[A8 Vectors]]                 |            |
+              | [[A9 Classes]]                 |            |
+              | [[A10 Final Exam]]             |            |
 
 
 |  Day  |   Reading/Lectures   | Video |
 |-------|----------------------|-------|
-|    1  | [[Overview]] | [video](https://youtu.be/GRv5JZ-Luno) |
+|    1  |  | [video](https://youtu.be/GRv5JZ-Luno) |
 |    2  | [[Basics]] | Re-organize and maybe break into smaller pieces. |
 |    3  | [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 |    4  | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
