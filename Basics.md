@@ -44,40 +44,6 @@ int main () {
 }
 ~~~
 
-## Constants
-
-The number 16 in the following code is called a literal constant.
-
-~~~
-k = 16;
-~~~
-
-The following illustrates how to represent the number 16 using three different bases.
-
-~~~
-16        // decimal      -- base 10
-020       // octal        -- base 8
-0x10      // hexadecimal  -- base 16
-
-cout << 16;   // Prints "16".
-cout << 020;  // Prints "16".
-cout << 0x10; // Prints "16".
-~~~
-
-WARNING: if you precede an integer literal with a zero, the compiler assumes it's an octal value.  This could lead to bugs.
-
-The following illustrates different ways of defining and using constant values in a program.
-
-~~~
-cout << 2 * 3.1415926 * r << endl;
-
-const double pi = 3.1415926;
-cout << 2 * pi * r << endl;
-
-#define PI 3.1415926
-cout << 2 * PI * r << endl;
-~~~
-
 ## Strings
 
 A string is not a primitive datatype; it is a complex datatype.  The dot operator is used with complex datatypes to access functionality of that datatype. The code below illustrates how to declare strings and work with them.
