@@ -3,7 +3,7 @@
     Reading   |                Lab             |   Notes    |
 --------------|--------------------------------|------------|
  [[Overview]] | [[A1 Command Line]]            |            |
- [[Basics]] to break up<br>[[Conditions]]  | [[A2 Conditions]]              |            |
+ [[Basics]]<br>[[Conditions]]  | [[A2 Conditions]]              |            |
  [[Loops]]    | [[A3 Loops]]                   |            |
               | [[A4 Algorithms]]              |            |
               | [[A5 Functions]]               |            |
