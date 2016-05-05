@@ -4,7 +4,7 @@ The source code files for this assignment should be placed in a folder named _co
 
 ## Exercise 1: Practice with mathematical expressions (10 points)
 
-Write a console program that prompts the user for 3 double precision floating point values x, y and z. Have the program compute and display the average of x, y and z.
+Write a console program that prompts the user for 2 double precision floating point values x and y. Have the program compute and display the sine of the average of x and y.
 
 ## Exercise 2: The _if_ Statement (10 points)
 
