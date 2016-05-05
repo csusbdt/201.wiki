@@ -1,8 +1,34 @@
 ## Assignment Folder
 
-Place source code files for this assignment in a folder named _classes_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1 and ex2.cpp, _Number.cpp_, and _Number.h_ for exercise 2.
+Place source code files for this assignment in a folder named _classes_ within your Cloud9 workspace. 
 
-## Exercise 1: A rectangle class (20 points)
+## Exercise 1: Number class (20 points)
+
+Implement a number class in accordance with the following UML class diagram.
+
+~~~
++---------------------------------------------------+
+|                                                   |
+|                      Number                       |
+|                                                   |
++---------------------------------------------------+
+|                                                   |
+| - n : int                                         |
+|                                                   |
++---------------------------------------------------+
+|                                                   |
+| + Number(n : int)                                 |
+| + setValue(n : int)                               |
+| + isPrime() : bool                                |
+|                                                   |
++---------------------------------------------------+
+~~~
+
+The number class represents integers. The integer value it represents is passed into the constructor and stored in member variable _n_. The _setValue_ function takes an integer argument, which it copies into it's private member variable _n_. The _isPrime_ function returns _true_ if member variable _n_ is prime and _false_ if not prime.
+
+In the main function of your program, provide test code for the isPrime function. Use assert statements for this purpose. Make sure that your test code executes every line of code in the function.
+
+## Exercise 2: A rectangle class (20 points)
 
 Provide an implementation of a rectangle class.  The class should be useable in the following program.  Include this program in your submitted work.  The rectangle class definition and main function should be in a single file named _ex1.cpp._
 
@@ -14,6 +40,7 @@ main() {
     cout << "The area of rectangle bar is: " << bar.area() << endl;
 }
 ~~~
+
 
 ## Exercise 2: A number class (20 points)
 
@@ -79,3 +106,35 @@ Include a UML class diagram within a multi-line comment in Number.h.
 ## Submit your work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Classes_.
+
+## Quiz questions
+
+Instances of the Number class represent integers. The integer value they represent is passed into the constructor and stored in member variable n. The setValue function takes an integer argument, which it copies into it's private member variable n. The isPrime function returns true if member variable n is prime and false if not prime.  The UML class diagram for the number class is as follows.
+
+~~~
++---------------------------------------------------+
+|                                                   |
+|                      Number                       |
+|                                                   |
++---------------------------------------------------+
+|                                                   |
+| - n : int                                         |
+|                                                   |
++---------------------------------------------------+
+|                                                   |
+| + Number(n : int)                                 |
+| + setValue(n : int)                               |
+| + isPrime() : bool                                |
+|                                                   |
++---------------------------------------------------+
+~~~
+
+1) Provide an implementation of the constructor for the Number class.
+
+2) Provide an implementation of the setValue function in the Number class.
+
+3) Provide an implementation of the isPrime function for the Number class.
+
+4) Provide test code for the isPrime function. Use assert statements for this purpose. Make sure
+that your test code executes every line of code in the function.
+
