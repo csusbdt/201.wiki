@@ -46,7 +46,7 @@ int main () {
 
 ## Constants
 
-The number 75 in the following code is called a literal constant.
+The number 16 in the following code is called a literal constant.
 
 ~~~
 k = 16;
@@ -58,9 +58,7 @@ The following illustrates how to represent the number 16 using three different b
 16        // decimal      -- base 10
 020       // octal        -- base 8
 0x10      // hexadecimal  -- base 16
-~~~
 
-~~~
 cout << 16;   // Prints "16".
 cout << 020;  // Prints "16".
 cout << 0x10; // Prints "16".
