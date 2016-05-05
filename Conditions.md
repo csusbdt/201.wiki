@@ -1,32 +1,50 @@
-## Reading
+## _If_ statement
 
-[Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
-
-## Branches
-
-* if-else statements
-* Braces can be used to define sub-statements.
-* switch statements
-
-## Loops
-
-* while loop
-* do while loop
-* for loop
-
-Example of a range-based for loop:
 ~~~
-#include <iostream>
+cout << "What is the temperature? ";
+int temperature;
+cin >> temperature;
 
-using namespace std;
+if (temperature <= 32) {
+    cout << "Water will freeze." << endl;
+}
 
-int main() {
-    string s = "This is it.";
-    for (char c : s) {
-        cout << c << endl;
-    }
+if (temperature > 32) {
+    cout << "Ice will melt." << endl;
 }
 ~~~
 
-* continue statements
-* break statements inside loops
+## _If-else_ statement
+
+~~~
+cout << "What is the temperature? ";
+int temperature;
+cin >> temperature;
+
+if (temperature <= 32) {
+    cout << "Water will freeze." << endl;
+} else {
+    cout << "Ice will melt." << endl;
+}
+~~~
+
+
+~~~
+cout << "What is the temperature? ";
+int temperature;
+cin >> temperature;
+
+if (temperature <= 32) {
+    cout << "It's freezing." << endl;
+else if (temperature <= 60) {
+    cout << "It's cool." << endl;
+} else {
+    cout << "It's warm." << endl;
+}
+~~~
+
+
+## Additional reading
+
+* [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
+
