@@ -1,10 +1,14 @@
-## _If_ statement
+## Data input and output
 
 ~~~
 cout << "What is the temperature? ";
 int temperature;
 cin >> temperature;
+~~~
 
+## _If_ statement
+
+~~~
 if (temperature <= 32) {
     cout << "Water will freeze." << endl;
 }
