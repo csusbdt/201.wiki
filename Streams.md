@@ -52,6 +52,6 @@ int main() {
 
 ## Additional Reading
 
-* [Basic Input/Output][4]
+* [Basic Input/Output][1]
 
 [1]: http://www.cplusplus.com/doc/tutorial/basic_io/
