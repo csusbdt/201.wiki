@@ -46,7 +46,7 @@ int main () {
 }
 ~~~
 
-## Literal constants
+## Constants
 
 The number 75 in the following code is called a literal constant.
 
@@ -69,6 +69,18 @@ cout << 0x10; // Prints "16".
 ~~~
 
 WARNING: if you precede an integer literal with a zero, the compiler assumes it's an octal value.  This could lead to bugs.
+
+The following illustrates different ways of defining and using constant values in a program.
+
+~~~
+cout << 2 * 3.1415926 * r << endl;
+
+const double pi = 3.1415926;
+cout << 2 * pi * r << endl;
+
+#define PI 3.1415926
+cout << 2 * PI * r << endl;
+~~~
 
 ## Strings
 
@@ -114,20 +126,6 @@ cout << "\""; // prints a single quote character
 // String literals can be spread out into multiple chunks across multiple lines.
 cout << "This is "  "a single "
         "line of characters\n";
-~~~
-
-## Constants
-
-The following illustrates different ways of defining and using constant values in a program.
-
-~~~
-cout << 2 * 3.1415926 * r << endl;
-
-const double pi = 3.1415926;
-cout << 2 * pi * r << endl;
-
-#define PI 3.1415926
-cout << 2 * PI * r << endl;
 ~~~
 
 ## Assignment operator
