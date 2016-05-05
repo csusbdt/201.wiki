@@ -214,9 +214,7 @@ See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/) for o
 * [Variables and Types][1]
 * [Constants][2]
 * [Operators][3]
-* [Basic Input/Output][4]
 
 [1]: http://www.cplusplus.com/doc/tutorial/variables/
 [2]: http://www.cplusplus.com/doc/tutorial/constants/
 [3]: http://www.cplusplus.com/doc/tutorial/operators/
-[4]: http://www.cplusplus.com/doc/tutorial/basic_io/
