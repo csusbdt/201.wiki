@@ -108,40 +108,62 @@ int main () {
 
 The type _char_ is a primitive type; it represents a single byte that can be treated as a character (letter, number, punctuation).  Strings are made up of sequences of chars.
 
+Character literals are demarcated with apostrophes.
+
 ~~~
-char c = 'x';  // Character literals are demarcated with apostrophes.
+char c = 'x';
+~~~
 
-const char * s = "xyz";  // String literals are demarcated with quotes.
+String literals are demarcated with quotes.
 
-// Special characters -- such as the new line character -- start with 
-// a backslash and are followed by one or more other characters.
+~~~
+const char * s = "xyz";  
+~~~
+
+Special characters -- such as the new line character -- start with a backslash and are followed by one or more other characters.
+
+~~~
 const char * t = "Dear John,\nHow are you?\n"; // '\n' is a newline character.
+~~~
 
-// To include a backslash in a string you need to escape it with a backslash.
+To include a backslash in a string you need to escape it with a backslash.
+
+~~~
 cout << "\\"; // prints a single backslash
+~~~
 
-// To include a quote in a string you need to escape it with a backslash.
+To include a quote in a string you need to escape it with a backslash.
+
+~~~
 cout << "\""; // prints a single quote character
+~~~
 
-// String literals can be spread out into multiple chunks across multiple lines.
+String literals can be spread out into multiple chunks across multiple lines.
+
+~~~
 cout << "This is "  "a single "
         "line of characters\n";
 ~~~
 
 ## Assignment operator
 
+Declare an integer k and assign a value of 3 to it.
+
 ~~~
 int k;
-k = 3;  // Assigns the value of 3 to k.
+k = 3;
+~~~
 
+Declare an integer n and assign the value represented by k to it.
+
+~~~
 int n;
-n = k;  // Assigns to n the value represented by k.
-
-int m;
-m = n = k = 3;  // They're all set to 3.
+n = k;
 ~~~
 
 ## Arithmetic operators
+
+The following are examples of the arithmetic operators.
 
 ~~~
 int k = 3;
@@ -166,9 +188,7 @@ cout << 5 / 2;   // Prints 2 because numerator and denominator are both integers
 cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating point numbers.
 ~~~
 
-## Operator precedence
-
-* See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
+See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/) for operator precedence.
 
 ## Streams
 
