@@ -3,7 +3,7 @@
  Meeting |    Reading   |           Activity             |   Notes    |
 :-------:|--------------|--------------------------------|------------|
      1   | [[Overview]] | [[A1 Command Line]]            |            |
-     2   | [[Basics]]<br>[[Conditions]]  | [[A2 Conditions]]              |            |
+     2   | [[Basics]]<br>[[Conditions]]<br>[[Streams]]  | [[A2 Conditions]]              |            |
      3   | [[Loops]]    | [[A3 Loops]]                   |            |
      4   |              | [[A4 Algorithms]]              |            |
      5   |              | [[A5 Functions]]               |            |
