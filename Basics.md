@@ -35,13 +35,46 @@ int main () {
 }
 ~~~
 
+## Literal constants
+
+The number 75 in the following code is called a literal constant.
+
+~~~
+k = 16;
+~~~
+
+The following illustrates how to represent the number 16 using three different bases.
+
+~~~
+16        // decimal      -- base 10
+020       // octal        -- base 8
+0x10      // hexadecimal  -- base 16
+~~~
+
+~~~
+cout << 16;   // Prints "16".
+cout << 020;  // Prints "16".
+cout << 0x10; // Prints "16".
+~~~
+
+WARNING: if you precede an integer literal with a zero, the compiler assumes it's an octal value.  This could lead to bugs.
+
+## Sizeof operator
+
+Use __sizeof()__ to determine the size of a variable in bytes.
+
+~~~
+cout << sizeof(int) << endl;  // normally prints 4
+
+int k;
+cout << sizeof(k) << endl;  // normally prints 4
+~~~
+
 ## Strings
 
 A string is not a primitive datatype; it is a complex datatype.  The dot operator is used with complex datatypes to access functionality of that datatype. The code below illustrates how to declare strings and work with them.
 
 ~~~
-// Strings.
-
 #include <iostream>
 
 using namespace std;
@@ -50,61 +83,42 @@ int main () {
   string s = "hi;  // Declares a string s and initializes it to "hi".
   string t;        // Declares a string t and initializes it to empty.
 
-  cout << s.size();  // Prints 2.
-  cout << t.size();  // Prints 0.
+  cout << s.size();  // Prints "2".
+  cout << t.size();  // Prints "0".
+
+  s += " bob";
+  cout << s;  // Prints "hi bob".
+
+  // Use substr(start_index, number_of_chars) to extract substrings.
+  cout << s.substr(3, 0); // Prints "bo".
 }
 ~~~
 
-## Literal Constants
-
-The number 5 in the following code is called a literal constant.
+The type _char_ is a primitive type; it represents a single byte that can be treated as a character (letter, number, punctuation).  Strings are made up of sequences of chars.
 
 ~~~
-k = 5;
-~~~
+char c = 'x';  // Character literals are demarcated with apostrophes.
 
-The following illustrates how to represent the number 75 using three different bases.
+const char * s = "xyz";  // String literals are demarcated with quotes.
 
-~~~
-16        // decimal      -- base 10
-020       // octal        -- base 8
-0x10      // hexadecimal  -- base 16
-~~~
+// Special characters -- such as the new line character -- start with 
+// a backslash and are followed by one or more other characters.
+const char * t = "Dear John,\nHow are you?\n"; // '\n' is a newline character.
 
-WARNING: if you precede an integer literal with a zero, the compiler assumes it's an octal value.  This could lead to bugs.
-
-Use __sizeof()__ to determine the size of a variable.
-
-~~~
-cout << sizeof(int) << endl;  // should print 4
-
-int k;
-cout << sizeof(k) << endl;  // should print 4
-~~~
-
-## Character and string literals
-
-The following are examples of character and string literals.
-
-~~~
-char c = 'x';  // character literal
-
-const char * s = "xyz";  // character string literal 
-
-const char * t = "Dear John,\nHow are you?\n"; // In a string literal, \n is a newline character.
-
+// To include a backslash in a string you need to escape it with a backslash.
 cout << "\\"; // prints a single backslash
 
+// To include a quote in a string you need to escape it with a backslash.
 cout << "\""; // prints a single quote character
 
+// String literals can be spread out into multiple chunks across multiple lines.
 cout << "This is "  "a single "
         "line of characters\n";
-
 ~~~
 
 ## Constants
 
-The following illustrates different ways of using a constant value in a program.
+The following illustrates different ways of defining and using constant values in a program.
 
 ~~~
 cout << 2 * 3.1415926 * r << endl;
@@ -125,10 +139,8 @@ k = 3;  // Assigns the value of 3 to k.
 int n;
 n = k;  // Assigns to n the value represented by k.
 
-cout << 5 + (n = 6) << endl; // Prints 11 and n gets set to 6.
-
 int m;
-m = n = k = 13;  // They're all set to 13.
+m = n = k = 3;  // They're all set to 3.
 ~~~
 
 ## Arithmetic operators
