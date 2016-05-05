@@ -68,21 +68,9 @@ Write a C++ program that prints a random number between 75 and 125.
 
 Hint: compute 75 plus random number in [0, 50]
 
-## Exercise 8: Random floating point numbers (10 points)
+## Exercise 8: Boolean expressions (10 points)
 
-Write a C++ program that prints a random floating point number between 0 and 1.
-
-Hint: divide the random integer returned by _rand_ by _RAND_MAX_, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast _RAND_MAX_ to a double so that you get floating point division.  You do this as follows.
-
-~~~
-rand() / (double) RAND_MAX
-~~~
-
-## Exercise 9: Random float in a range (10 points)
-
-Write a program that prompts the user for a floating point number that will serve as a lower bound and a floating point number that will serve as an upper bound. Print a random floating point number that falls between the lower and upper bounds.
-
-Hint: this problem is similar to exercise 6.
+Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print "Let's not go out today."
 
 ## Submit Your Work
 
