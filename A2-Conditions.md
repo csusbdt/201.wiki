@@ -6,25 +6,33 @@ The source code files for this assignment should be placed in a folder named _co
 
 Write a console program that prompts the user for 2 double precision floating point values x and y. Have the program compute and display the sine of the average of x and y.
 
-## Exercise 2: The _if_ Statement (10 points)
+## Exercise 2: Strings (10 points)
+
+Write a program that prompts the user for a first name and then prompt the user for a last name.  Have the program display the user's initials.  
+
+A person's initials is the first letter of their first name, followed by a period, followed by the first letter of their last name, followed by a period.  For example, the initials for _David Turner_ are _D.T._.
+
+Hint: use the _substr_ function of the string data type.
+
+## Exercise 3: The _if_ Statement (10 points)
 
 Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
 
 Hint: use an _if_ statement.
 
-## Exercise 3: Modulo operator (10 points)
+## Exercise 4: Modulo operator (10 points)
 
 Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
 
 Hint: use the modulo operator (%)
 
-## Exercise 4: The if-else statement (10 points)
+## Exercise 5: The if-else statement (10 points)
 
 Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
 
 Hint: use an _if-else_ statement
 
-## Exercise 5: Random integers (10 points)
+## Exercise 6: Random integers (10 points)
 
 Write a program that prints a random integer.
 
@@ -54,25 +62,25 @@ srand(time(0));
 
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-## Exercise 6: More random numbers (10 points)
+## Exercise 7: More random numbers (10 points)
 
 Write a C++ program that prints a random number between 75 and 125.
 
 Hint: compute 75 plus random number in [0, 50]
 
-## Exercise 7: Random floating point numbers (10 points)
+## Exercise 8: Random floating point numbers (10 points)
 
 Write a C++ program that prints a random floating point number between 0 and 1.
 
-Hint: divide the random integer returned by _rand_ by _RAND_MAX_, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast _RAND_MAX_ to a double so that you get floating point division. _RAND_MAX_ is defined in the climits header, so include it as follows.
+Hint: divide the random integer returned by _rand_ by _RAND_MAX_, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast _RAND_MAX_ to a double so that you get floating point division.  You do this as follows.
 
 ~~~
-#include <climits>
+rand() / (double) RAND_MAX
 ~~~
 
-## Exercise 8: Random float in a range (10 points)
+## Exercise 9: Random float in a range (10 points)
 
-Write a program that prompts the user for a floating point number that will serve as a lower bound and a floating point number that will serve as an upper bound. Print a random floating point number that falls between the lower and upper bounds. All points in this range should be possible (and equally likely).
+Write a program that prompts the user for a floating point number that will serve as a lower bound and a floating point number that will serve as an upper bound. Print a random floating point number that falls between the lower and upper bounds.
 
 Hint: this problem is similar to exercise 6.
 
