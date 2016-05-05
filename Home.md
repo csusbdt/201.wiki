@@ -13,14 +13,6 @@
 | [[A9 Classes]]                 |            |
 | [[A10 Final Exam]]             |            |
 
-Will omit exams, hold final on last lab day.
-
-|               Exam             |   Notes    |
-|--------------------------------|------------|
-| [[E1 Exam 1]]                  |            |
-| [[E2 Exam 2]]                  |            |
-| [[FE Final Exam]]              |            |
-
 
 |  Day  |   Reading/Lectures   | Video |
 |-------|----------------------|-------|
