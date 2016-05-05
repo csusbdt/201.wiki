@@ -17,7 +17,18 @@ int    | 4 bytes
 double | 8 bytes
 bool   | 4 bytes (because it's an int)
 
-See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/) for a way of determining minimum and maximum values the a C++ type can represent.  Note that these may change based on the target hardware.
+See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/) for a way of determining minimum and maximum values that a C++ type can represent.  Note that these may change based on the target hardware.
+
+Use __sizeof()__ to determine the size of a variable in bytes.
+
+~~~
+cout << sizeof(int) << endl;  // normally prints 4
+
+int k;
+cout << sizeof(k) << endl;  // normally prints 4
+~~~
+
+## Variable initialization
 
 There are various ways to initialize variables; the following shows one way and contrasts with an uninitialized variable.
 
@@ -58,17 +69,6 @@ cout << 0x10; // Prints "16".
 ~~~
 
 WARNING: if you precede an integer literal with a zero, the compiler assumes it's an octal value.  This could lead to bugs.
-
-## Sizeof operator
-
-Use __sizeof()__ to determine the size of a variable in bytes.
-
-~~~
-cout << sizeof(int) << endl;  // normally prints 4
-
-int k;
-cout << sizeof(k) << endl;  // normally prints 4
-~~~
 
 ## Strings
 
