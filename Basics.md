@@ -166,27 +166,6 @@ cout << 5 / 2;   // Prints 2 because numerator and denominator are both integers
 cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating point numbers.
 ~~~
 
-## Boolean operators
-
- a | b | a &amp;&amp; b
-:-:|:-:|:-------------:
- T | T | T
- T | F | F
- F | T | F
- F | F | F
-
- a | b | a &#124;&#124; b
-:-:|:-:|:---------------:
- T | T | T
- T | F | T
- F | T | T
- F | F | F
-
- a | !a 
-:-:|:--:
- T | F
- F | T
-
 ## Operator precedence
 
 * See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
