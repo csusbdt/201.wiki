@@ -7,7 +7,7 @@
 | [[A3 Loops]]                   |            |
 | [[A4 Algorithms]]              |            |
 | [[A5 Functions]]               |            |
-| [[A6 Arrays]]                  | add more quiz questions           |
+| [[A6 Arrays]]                  |            |
 | [[A7 Searching and Sorting]]   |            |
 | [[A8 Vectors]]                 |            |
 | [[A9 Classes]]                 |            |
