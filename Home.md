@@ -1,17 +1,17 @@
 ## CSE 201 Intro to Computer Science I
 
- Meeting |    Reading   |           Activity             |   Notes    |
-:-------:|--------------|--------------------------------|------------|
-     1   | [[Overview]] | [[A1 Command Line]]            |            |
+ Meeting |    Reading    |           Activity             |   Notes    |
+:-------:|---------------|--------------------------------|------------|
+     1   | [[Overview]]  | [[A1 Command Line]]            |            |
      2   | [[Basics]]<br>[[Conditions]]  | [[A2 Conditions]]              |            |
      3   | [[Loops]]<br>[[Streams]]    | [[A3 Loops]]                   |            |
-     4   |              | [[A4 Algorithms]]              |            |
-     5   |              | [[A5 Functions]]               |            |
-     6   |              | [[A6 Arrays]]                  |            |
-     7   |              | [[A7 Searching and Sorting]]   |            |
-     8   |              | [[A8 Vectors]]                 |            |
-     9   |              | [[A9 Classes]]                 |            |
-    10   |              | [[A10 Final Exam]]             |            |
+     4   |               | [[A4 Algorithms]]              |            |
+     5   | [[Functions]] | [[A5 Functions]]               |            |
+     6   | [[Arrays]]    | [[A6 Arrays]]                  |            |
+     7   |               | [[A7 Searching and Sorting]]   |            |
+     8   |               | [[A8 Vectors]]                 |            |
+     9   |               | [[A9 Classes]]                 |            |
+    10   |               | [[A10 Final Exam]]             |            |
 
 
 |  Day  |   Reading/Lectures   | Video |
