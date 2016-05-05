@@ -3,7 +3,7 @@
     Reading   |                Lab             |   Notes    |
 --------------|--------------------------------|------------|
  [[Overview]] | [[A1 Command Line]]            |            |
-              | [[A2 Conditions]]              |            |
+ [[Basics]]   | [[A2 Conditions]]              |            |
               | [[A3 Loops]]                   |            |
               | [[A4 Algorithms]]              |            |
               | [[A5 Functions]]               |            |
@@ -17,7 +17,7 @@
 |  Day  |   Reading/Lectures   | Video |
 |-------|----------------------|-------|
 |    1  |  | [video](https://youtu.be/GRv5JZ-Luno) |
-|    2  | [[Basics]] | Re-organize and maybe break into smaller pieces. |
+|    2  |  | Re-organize and maybe break into smaller pieces. |
 |    3  | [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 |    4  | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
 |    5  | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
