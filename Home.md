@@ -5,9 +5,9 @@
 | [[A1 Command Line]]            |            |
 | [[A2 Conditions]]              |            |
 | [[A3 Loops]]                   |            |
-| [[A4 Algorithms]]              | quiz questions needed from here down           |
+| [[A4 Algorithms]]              |            |
 | [[A5 Functions]]               |            |
-| [[A6 Arrays]]                  |            |
+| [[A6 Arrays]]                  | add more quiz questions           |
 | [[A7 Searching and Sorting]]   |            |
 | [[A8 Vectors]]                 |            |
 | [[A9 Classes]]                 |            |
