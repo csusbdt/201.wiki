@@ -8,6 +8,8 @@ cin >> temperature;
 
 ## Boolean operators
 
+The symbol __&amp;&amp;__ means "and".
+
  a | b | a &amp;&amp; b
 :-:|:-:|:-------------:
  T | T | T
@@ -15,12 +17,16 @@ cin >> temperature;
  F | T | F
  F | F | F
 
+The symbol __&#124;&#124;__ means "or".
+
  a | b | a &#124;&#124; b
 :-:|:-:|:---------------:
  T | T | T
  T | F | T
  F | T | T
  F | F | F
+
+The symbol __!__ means "not".
 
  a | !a 
 :-:|:--:
