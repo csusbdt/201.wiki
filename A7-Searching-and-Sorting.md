@@ -57,3 +57,13 @@ Run fast.cpp and notice how quickly it terminates. The reason for this is that t
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Searching and Sorting_.
+
+## Quiz questions
+
+1) The above questions may appear on a quiz.
+
+2) Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search. (Assume the integers in _a_ are in increasing order.) The function signature is given below. The function returns true is _k_ is in _a_, otherwise it return false.  Write your own implementation of binary search; do not use the search function available in the C++ standard library.
+
+~~~
+bool binarySearch(int a[], int size, int k);
+~~~
