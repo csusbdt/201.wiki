@@ -49,3 +49,9 @@ int main() {
     cout << "All tests passed." << endl;
 }
 ~~~
+
+## Additional Reading
+
+* [Basic Input/Output][4]
+
+[1]: http://www.cplusplus.com/doc/tutorial/basic_io/
