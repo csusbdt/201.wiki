@@ -89,3 +89,11 @@ You don't need to write test code for this problem.
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Vectors_.
+
+## Quiz questions
+
+1) Any of the above problems may appear on a quiz.
+
+2) Any of the problems from [[A7 Searching and Sorting]] formulated with vectors may appear on a quiz.
+
+3) Any of the problems from [[A6 Arrays]] formulated with vectors may appear on a quiz.
