@@ -19,16 +19,15 @@ bool   | 4 bytes (because it's an int)
 
 See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/) for a way of determining minimum and maximum values the a C++ type can represent.  Note that these may change based on the target hardware.
 
-There are various ways to initialize variables; the following shows one way and contrasts with an unitialezed variable.
-~~~
-// Variable declaration.
+There are various ways to initialize variables; the following shows one way and contrasts with an uninitialized variable.
 
+~~~
 #include <iostream>
 
 using namespace std;
 
 int main () {
-  int k = 3;  // Declares an integer k and initializes i to 3.
+  int k = 3;  // Declares an integer k and initializes it to 3.
   int n;      // Declares an integer n with an undetermined value.
 
   cout << k;  // prints 3
@@ -38,7 +37,7 @@ int main () {
 
 ## Strings
 
-A string is not a primitive datatype; it is a complex datatype.  The dot operator is used with complex datatypes to access functionality of that datatype.
+A string is not a primitive datatype; it is a complex datatype.  The dot operator is used with complex datatypes to access functionality of that datatype. The code below illustrates how to declare strings and work with them.
 
 ~~~
 // Strings.
