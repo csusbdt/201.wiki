@@ -6,6 +6,27 @@ int temperature;
 cin >> temperature;
 ~~~
 
+## Boolean operators
+
+ a | b | a &amp;&amp; b
+:-:|:-:|:-------------:
+ T | T | T
+ T | F | F
+ F | T | F
+ F | F | F
+
+ a | b | a &#124;&#124; b
+:-:|:-:|:---------------:
+ T | T | T
+ T | F | T
+ F | T | T
+ F | F | F
+
+ a | !a 
+:-:|:--:
+ T | F
+ F | T
+
 ## _If_ statement
 
 ~~~
