@@ -97,3 +97,12 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 2) Any of the problems from [[A6 Arrays]] formulated with vectors may appear on a quiz.
 
 3) Any of the problems from [[A7 Searching and Sorting]] formulated with vectors may appear on a quiz.
+
+4) Implement a function that replaces in a vector each occurrence of the number 0 with the
+number 1 and the number 13 with the number 7 and leaves all other values unchanged. For
+example, the function would convert (13, 1, 0, 26, 7) to (7, 1, 1, 26, 7). A declaration of the
+function is as follows.
+
+~~~
+void cleanse(vector<int> & v);
+~~~
