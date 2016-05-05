@@ -159,29 +159,52 @@ n = k;
 
 ## Arithmetic operators
 
-The following are examples of the arithmetic operators.
+The following show several examples of addition and substraction.
 
 ~~~
 int k = 3;
 k = k + 1; // k becomes 4.
 k += 2;    // k becomes 6.
-++k;       // k becomes 7.
-k++;       // k becomes 8.
---k;       // k becomes 7.
+k -= 2;    // k becomes 4
+++k;       // k becomes 5.
+k++;       // k becomes 6.
+--k;       // k becomes 5.
+k--;       // k becomes 4.
+~~~
 
+Here are examples of the pre-increment and post-increment operators.
+
+~~~
 cout << ++k;  // Prints 8 because increment is done before k is used.
 cout << k++;  // Prints 8 because increment is done after k is used.
 cout << k;    // Prints 9.
+~~~
 
+Here are some examples of multiplication and division.
+
+~~~
 int n = 2;
 n = n * 2;  // n becomes 4
 n *= 2;     // n becomes 8
 n /= 2;     // n becomes 4
+~~~
 
+It's important to keep in mind the difference between floating point division and integer division.  If either the left-hand side or the right-hand side of a division are floating point numbers, then you get floating point division. In floating point division, the fractional component is retained.
+
+~~~
+cout << 5 / 2.0; // Prints 2.5 
+~~~
+
+If the left-hand side and right-hand side of a division are both integers, then you get integer division. In integer division, the fractional component is discarded.
+
+~~~
+cout << 5 / 2;   // Prints 2 
+~~~
+
+Use the modulo operator _%_ to get the remainder from integer division.
+
+~~~
 cout << 5 % 2;  // Prints 1 because 5 divided by 2 produces a remainder of 1.
-
-cout << 5 / 2;   // Prints 2 because numerator and denominator are both integers.
-cout << 5 / 2.0; // Prints 2.5 because numerator and/or denominator are floating point numbers.
 ~~~
 
 See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/) for operator precedence.
