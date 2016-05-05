@@ -6,33 +6,6 @@ int temperature;
 cin >> temperature;
 ~~~
 
-## Boolean operators
-
-The symbol __&amp;&amp;__ means "and".
-
- a | b | a &amp;&amp; b
-:-:|:-:|:-------------:
- T | T | T
- T | F | F
- F | T | F
- F | F | F
-
-The symbol __&#124;&#124;__ means "or".
-
- a | b | a &#124;&#124; b
-:-:|:-:|:---------------:
- T | T | T
- T | F | T
- F | T | T
- F | F | F
-
-The symbol __!__ means "not".
-
- a | !a 
-:-:|:--:
- T | F
- F | T
-
 ## _If_ statement
 
 ~~~
@@ -74,6 +47,39 @@ else if (temperature <= 60) {
 }
 ~~~
 
+
+## Boolean operators
+
+The symbol __&amp;&amp;__ means "and".
+
+ a | b | a &amp;&amp; b
+:-:|:-:|:-------------:
+ T | T | T
+ T | F | F
+ F | T | F
+ F | F | F
+
+The symbol __&#124;&#124;__ means "or".
+
+ a | b | a &#124;&#124; b
+:-:|:-:|:---------------:
+ T | T | T
+ T | F | T
+ F | T | T
+ F | F | F
+
+The symbol __!__ means "not".
+
+ a | !a 
+:-:|:--:
+ T | F
+ F | T
+
+~~~
+if (temperature > 32 && temperature < 212) {
+    cout << "Water will appear as a liquid.";
+}
+~~~
 
 ## Additional reading
 
