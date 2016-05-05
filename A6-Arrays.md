@@ -66,10 +66,11 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 ## Quiz questions
 
-1) Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown in Figure 4. A declaration of the function is shown below.
+1) The above problems may appear on a quiz.
+
+2) Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown in Figure 4. A declaration of the function is shown below.
 
 ~~~
 int countNegatives(int a[100][100]);
 ~~~
 
-ADD MORE ...
