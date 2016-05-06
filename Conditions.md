@@ -77,7 +77,7 @@ The symbol __!__ means "not".
 
 ~~~
 if (temperature > 32 && temperature < 212) {
-    cout << "Water will appear as a liquid.";
+    cout << "Water will appear as a liquid on this planet.";
 }
 ~~~
 
