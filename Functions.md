@@ -116,10 +116,26 @@ void greet(const string & name) {
 }
 ~~~
 
-
 ## Forward declarations
 
-It's possible to define a function after you use it by using a forward declar
+It's possible to define a function after you use it by using a forward declaration.  The following illustrates this.
+
+~~~
+// Declare the print function.
+void print(int x);
+
+int main() {
+    // Call the print function.
+    print(3);
+}
+
+// Define the print function.
+void print(int x) {
+    cout << x;
+}
+~~~
+
+Forward declarations are sometimes necessary and they also increase the options for organization of source code.
 
 ## Reading
 
