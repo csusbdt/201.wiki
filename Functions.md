@@ -81,7 +81,7 @@ In the above code, the statement inside doubleIt has no effect on the variable _
 Pass by reference means the function arguments name the same memory as the variables passed in.  To pass by reference, precede the function parameter with an ampersand. The following code illustrates the syntax and the result.
 
 ~~~
-void doubleIt(int &amp; x) {
+void doubleIt(int & x) {
     x = 2 * x;  
 }
 
@@ -98,7 +98,7 @@ In the above code, the statement inside doubleIt operates on the same memory as 
 It's good programming practice to narrow the scope of things as much as possible.  When we intend for a function to only use an argument without modifying it, we can declare that argument as _const_ to convey this intention.  This is illustrated in the following.
 
 ~~~
-void greet(const string &amp; name) {
+void greet(const string & name) {
     cout << "Hi " << name;
 }
 
@@ -110,7 +110,7 @@ int main() {
 The above greet function gets a reference to the string being passed to it, which is good practice because it conserves resources by avoiding making a copy of the string that would result from call by value.  However, pass by reference opens up the potential for functions to modify the data unexpectedly.  To avoid this possibility, we declare the argument as _const_.  If someone accidentally introduces code that tries to modify _name_ in the above code, the compiler will refuse to compile.  For example, the following code will not compile.
 
 ~~~
-void greet(const string &amp; name) {
+void greet(const string & name) {
     name = "Fred"; // ERROR: assignment to name not allowed.
     cout << "Hi " << name;
 }
