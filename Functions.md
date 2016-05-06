@@ -50,6 +50,16 @@ Note that in the function definition, the function name is preceded by the datat
 
 ## Default parameter values
 
+~~~
+void greet(string name = "friend") {
+    cout << "Hello " << name << endl;
+}
+
+int main() {
+   greet("Alice"); // Prints "Hello Alice"
+   greet();        // Prints "Hello friend"
+}
+~~
 
 ## pass by value versus pass by reference
 
