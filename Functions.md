@@ -59,15 +59,46 @@ int main() {
    greet("Alice"); // Prints "Hello Alice"
    greet();        // Prints "Hello friend"
 }
-~~
+~~~
 
-## pass by value versus pass by reference
+## Pass by value versus pass by reference
 
+Pass by value means copies of the function arguments are provided to the statements in the function.  The following code illustrates this.
+
+~~~
+void doubleIt(int x) {
+    x = 2 * x;  
+}
+
+int main() {
+    int x = 4;
+    doubleIt(x);
+    cout << x;   // bad: prints 4 
+~~~
+
+In the above code, the statement inside doubleIt has no effect on the variable _x_ in the calling code because it operates on a copy of that variable.  Contrast this with the following.
+
+Pass by reference means the function arguments name the same memory as the variables passed in.  To pass by reference, precede the function parameter with an ampersand. The following code illustrates the syntax and the result.
+
+~~~
+void doubleIt(int &amp; x) {
+    x = 2 * x;  
+}
+
+int main() {
+    int x = 4;
+    doubleIt(x);
+    cout << x;   // good: prints 8
+~~~
+
+In the above code, the statement inside doubleIt operates on the same memory as the variable _x_ used in the calling code.
 
 ## const references
 
 
-## forward declarations
+## Forward declarations
+
+It's possible to define a function after you use it by using a forward declar
 
 ## Reading
 
