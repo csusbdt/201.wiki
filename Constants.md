@@ -26,14 +26,14 @@ Constants are named in 2 different ways.  First, there is the old fashioned prep
 
 ~~~
 #define PI 3.1415926
-cout << 2 * PI * r << endl;
+double area = PI * r * r;
 ~~~
 
 Second, there is the newer C++ approach using the keyword _const_.
 
 ~~~
 const double pi = 3.1415926;
-cout << 2 * pi * r << endl;
+double area = pi * r * r;
 ~~~
 
 Constants defined in the preprocessing step are often in ALL CAPS.
