@@ -37,3 +37,9 @@ double area = pi * r * r;
 ~~~
 
 Constants defined in the preprocessing step are often in ALL CAPS.
+
+## Reading
+
+* [Constants][1]
+
+[1]: http://www.cplusplus.com/doc/tutorial/constants/
