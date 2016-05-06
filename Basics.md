@@ -178,9 +178,7 @@ See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/) for o
 ## Additional Reading
 
 * [Variables and Types][1]
-* [Constants][2]
-* [Operators][3]
+* [Operators][2]
 
 [1]: http://www.cplusplus.com/doc/tutorial/variables/
-[2]: http://www.cplusplus.com/doc/tutorial/constants/
-[3]: http://www.cplusplus.com/doc/tutorial/operators/
+[2]: http://www.cplusplus.com/doc/tutorial/operators/
