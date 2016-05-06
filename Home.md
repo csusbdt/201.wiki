@@ -18,8 +18,8 @@
 |-------|----------------------|-------|
 |    1  |  | [video](https://youtu.be/GRv5JZ-Luno) |
 |    2  |  |  |
-|    3  | [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
-|    4  | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
+|    3  | | [video](https://youtu.be/gh8RXR6VxMo) |
+|    4  | [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
 |    5  | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
 |    6  | Exam prep | [video](https://youtu.be/MxdIBIxQ9jg) |
 |    7  | [[Character Sequences]] <br> [[Pointers]] | [video](https://youtu.be/P1a8NdhiG9Q) |
