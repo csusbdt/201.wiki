@@ -95,6 +95,27 @@ In the above code, the statement inside doubleIt operates on the same memory as 
 
 ## const references
 
+It's good programming practice to narrow the scope of things as much as possible.  When we intend for a function to only use an argument without modifying it, we can declare that argument as _const_ to convey this intention.  This is illustrated in the following.
+
+~~~
+void greet(const string &amp; name) {
+    cout << "Hi " << name;
+}
+
+int main() {
+    greet("Bob");
+}
+~~~
+
+The above greet function gets a reference to the string being passed to it, which is good practice because it conserves resources by avoiding making a copy of the string that would result from call by value.  However, pass by reference opens up the potential for functions to modify the data unexpectedly.  To avoid this possibility, we declare the argument as _const_.  If someone accidentally introduces code that tries to modify _name_ in the above code, the compiler will refuse to compile.  For example, the following code will not compile.
+
+~~~
+void greet(const string &amp; name) {
+    name = "Fred"; // ERROR: assignment to name not allowed.
+    cout << "Hi " << name;
+}
+~~~
+
 
 ## Forward declarations
 
