@@ -26,6 +26,18 @@ for (int i = 0; i < 5; ++i) {
 }
 ~~~
 
+Arrays can also be created without being initialized.  For example, the following code create an array _b_ of double precision floating point numbers of size 40.
+
+~~~
+double b[40];
+~~~
+
+If you want to initialize the values of _b_ to zeros, you could use the following statement.
+
+~~~
+double b[40] = { 0 };
+~~~
+
 ## Multi-dimensional arrays
 
 ~~~
