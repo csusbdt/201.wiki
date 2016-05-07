@@ -40,6 +40,14 @@ double b[40] = { 0 };
 
 ## Multi-dimensional arrays
 
+In addition to arrays with one dimension, you can also have arrays of 2 or more dimensions.  The following illustrates how to define a 2-dimensional array _a_ of _int_ initialized to all zeros.  In this example, _a_ has 30 rows and 40 columns.
+
+~~~
+int a[30][40] = { 0 };
+~~~
+
+The following code checks that each value in _a_ is a zero.
+
 ~~~
 #include <iostream>
 #include <cassert>
@@ -47,10 +55,10 @@ double b[40] = { 0 };
 using namespace std;
 
 int main() {
-    int a[3][4] { };
+    int a[30][40] = { 0 };
 
-    for (int r = 0; r < 3; ++r) {
-        for (int c = 0; c < 4; ++c) {
+    for (int r = 0; r < 30; ++r) {
+        for (int c = 0; c < 40; ++c) {
             assert(a[r][c] == 0);
         }
     }
