@@ -1,6 +1,6 @@
 ## Single dimensional arrays
 
-An array is a sequence of values stored in computer memory.  The following code show one way to declare an array initialized to store 5 specific integers.
+An array is a sequence of values stored in computer memory.  The following code shows one way to declare an array _a_ and initialize it to store the integers 3, 22, 5, 14 and 6 in that order.
 
 ~~~
 int a[] = { 3, 22, 5, 14, 6 };
