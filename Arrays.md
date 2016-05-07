@@ -18,15 +18,13 @@ cout << a[3];  // prints 14
 cout << a[4];  // prints 6
 ~~~
 
-Often, one uses a loop to access the values in an array.  The following code shows an alternative way to print the 5 values in the array _a_ given above using a _for_ loop.
+Often, one uses a loop to access the values in an array.  The following code shows an alternative way to print the 5 values in the array _a_ given above using a _for_ loop. Notice that the index is now an integer variable rather than a integer literal.
 
 ~~~
 for (int i = 0; i < 5; ++i) {
     cout << a[i];
 }
 ~~~
-
-Notice that the index is now an integer variable rather than a integer literal.
 
 ## Multi-dimensional arrays
 
