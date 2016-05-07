@@ -6,7 +6,7 @@ An array is a sequence of values stored in computer memory.  The following code 
 int a[] = { 3, 22, 5, 14, 6 };
 ~~~
 
-Values in the array are indexed starting with 0.  In the above example, the value in position 0 is 3, the value in position 1 is 22, that value in position 2 is 5, and so on.
+Values in the array are indexed starting with 0.  In the above example, the value in position 0 is 3, the value in position 1 is 22, the value in position 2 is 5, and so on.
 
 You can access the values in an array using the syntax `a[i]` where `i` is an integer greater than or equal to 0 and less than the number of values in the array.  The following code will print all of the values of the example array give above.
 
