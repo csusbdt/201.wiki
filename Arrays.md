@@ -38,6 +38,12 @@ If you want to initialize the values of _b_ to zeros, you could use the followin
 double b[40] = { 0 };
 ~~~
 
+You can change the values in an array using the assignment operator.  The following illustrates how to assign the value 3.14 to position 3 in array _b_.
+
+~~~
+b[3] = 3.14;
+~~~
+
 ## Multi-dimensional arrays
 
 In addition to arrays with one dimension, you can also have arrays of 2 or more dimensions.  The following illustrates how to define a 2-dimensional array _a_ of _int_ initialized to all zeros.  In this example, _a_ has 30 rows and 40 columns.
