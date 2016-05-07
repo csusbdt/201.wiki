@@ -18,7 +18,7 @@ cout << a[3];  // prints 14
 cout << a[4];  // prints 6
 ~~~
 
-Typically, one uses loops to access the values in an array.  The following code shows an alternative way to print the 5 values in the array given above using a _for_ loop.
+Often, one uses a loop to access the values in an array.  The following code shows an alternative way to print the 5 values in the array _a_ given above using a _for_ loop.
 
 ~~~
 for (int i = 0; i < 5; ++i) {
