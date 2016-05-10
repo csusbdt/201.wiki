@@ -32,6 +32,41 @@ As part of your solution, define a function named _initials_, which takes 2 argu
 
 Hint: use the _substr_ function of the string data type.
 
+## Exercise 4: Random integers (10 points)
+
+Write a program that prints a random integer.
+
+The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function _rand_ returns a pseudo random number. To use _rand_ in your programs, you need to include the cstdlib header as follows.
+
+~~~
+#include <cstdlib>
+~~~
+
+The function _rand_ will return the same sequence of values for a given seed. You can change the sequence of values it returns by changing the seed as follows.
+
+~~~
+srand(719);  // Seed the random number generator with 719.
+~~~
+
+The following is an example of how you can use the return value of _rand_.
+
+~~~
+cout << rand();
+~~~
+
+You can vary the seed passed into _srand_ by calling the time function. Calling the time function with 0 as an argument produces the number of seconds from a given epoch (January 1, 1970 by convention). The following code shows how to seed _rand_ with this time.
+
+~~~
+srand(time(0));
+~~~
+
+You'll need to call srand with the time function in order to get a different random number each time you run the program.
+
+## Exercise 8: Random number function (10 points)
+
+Implement a function named _randomInteger_ that takes as arguments a lower bound _a_ and an upper bound _b_ of an interval _[a, b]_.  The function computes and returns a random integer that falls inside this interval.  Use the following test code for your main function.
+
+
 
 
 
