@@ -6,13 +6,21 @@ The source code files for this assignment should be placed in a folder named _co
 
 Write a console program that prompts the user for 2 double precision floating point values x and y. Have the program compute and display the sine of the average of x and y.
 
-## Exercise 2: Strings (10 points)
+## Exercise 2: Unit conversion (10 points)
 
-Write a program that prompts the user for a first name and then prompt the user for a last name.  Have the program display the user's initials.  
+Write a console program that converts meters into feet and inches. The program starts by asking the user for a measurement in meters. The program should accept a floating point number. After getting the number, the program computes the number of feet and inches equal to the specified number of meters. The program outputs feet and inches as whole numbers. The program should round the number of inches correctly. Test that your program produces the following outputs for the given inputs.
 
-A person's initials is the first letter of their first name, followed by a period, followed by the first letter of their last name, followed by a period.  For example, the initials for _David Turner_ are _D.T._.
+ Input |  Output
+-------|----------
+   1   | 3 ft 3 in
+   2   | 6 ft 7 in
+0.3049 | 1 ft 0 in
+0.3048 | 1 ft 0 in
+0.3047 | 1 ft 0 in
 
-Hint: use the _substr_ function of the string data type.
+Note: There are 39.3700787 inches in a meter.
+
+Hint: Read meters into a double. Convert to integer inches, adding .5 to round result to nearest whole inches.
 
 ## Exercise 3: The _if_ Statement (10 points)
 
