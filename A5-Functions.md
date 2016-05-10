@@ -74,7 +74,7 @@ Implement the function so that all color values are possible outputs.
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Functions_.
 
-## Quiz questions
+## Example quiz questions
 
 1) Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 ~~~
