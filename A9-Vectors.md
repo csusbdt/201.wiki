@@ -5,10 +5,10 @@ Place source code files for this assignment in a folder named _vectors_ within y
 ## Exercise 1: Finding the maximum value (10 points)
 
 ~~~
-int mymaximum(const vector<int> & v);
+int maximum(const vector<int> & v);
 ~~~
 
-Provide an implementation of the mymaximum function whose declaration is shown above. The only argument of the function is a vector _v_ of int. The function returns the largest int that is in the vector _v_.
+Provide an implementation of the maximum function whose declaration is shown above. The only argument of the function is a vector _v_ of int. The function returns the largest int that is in the vector _v_.
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
