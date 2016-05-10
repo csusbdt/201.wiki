@@ -112,7 +112,7 @@ Do the problem 9 exercise again but instead of counting prime numbers, count luc
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Vectors_.
 
-## Quiz questions
+## Example quiz questions
 
 1) Any of the above problems may appear on a quiz.
 
