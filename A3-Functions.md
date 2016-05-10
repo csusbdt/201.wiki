@@ -22,6 +22,22 @@ void increment(int & k);
 
 Write test code with assertions to verify that you function is correctly implemented.
 
+## Exercise 3: Strings (10 points)
+
+A person's initials is the first letter of their first name, followed by a period, followed by the first letter of their last name, followed by a period.  For example, the initials for _David Turner_ are _D.T._.
+
+Write a program that prompts the user for a first name and then prompt the user for a last name.  Have the program display the user's initials.
+
+As part of your solution, define a function named _initials_, which takes 2 arguments: the first name and the last name.  The function returns the person's initials as a string.
+
+Hint: use the _substr_ function of the string data type.
+
+
+
+
+MOVE THE FOLLOWING LATER
+
+
 ## Exercise 3: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
