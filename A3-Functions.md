@@ -62,7 +62,7 @@ srand(time(0));
 
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-## Exercise 8: Random number function (10 points)
+## Exercise 5: Random number function (10 points)
 
 Implement a function named _randomInteger_ that takes as arguments a lower bound _a_ and an upper bound _b_ of an interval _[a, b]_.  The function computes and returns a random integer that falls inside this interval.  Use the following test code for your main function.
 
