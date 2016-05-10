@@ -26,7 +26,9 @@ int main() {
 }
 ~~~
 
-Use __stringstream__ to convert a string into a stream.  See the following.
+<s>Use __stringstream__ to convert a string into a stream.  See the following.</s>
+
+OMIT THE FOLLOWING:
 
 ~~~
 #include <iostream>
