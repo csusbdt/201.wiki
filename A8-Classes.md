@@ -69,7 +69,7 @@ In the main function of your program, provide test code for the _isPrime_ and _i
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Classes_.
 
-## Quiz questions
+## Example quiz questions
 
 Instances of the Number class represent integers. The integer value they represent is passed into the constructor and stored in member variable n. The setValue function takes an integer argument, which it copies into it's private member variable n. The isPrime function returns true if member variable n is prime and false if not prime.  The UML class diagram for the number class is as follows.
 
