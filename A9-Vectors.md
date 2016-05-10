@@ -64,7 +64,9 @@ Write test code that tests every statement in the function. Use assertions in yo
 bool isUnlucky(vector<int> & v);
 ~~~
 
-Implement a function that determines if the unlucky number 13 appears in a vector. The function returns true if 13 appears in the vector at least once; otherwise it returns false. Write test code that tests every statement in the function. Use assertions in your test code.
+Implement a function that determines if the unlucky number 13 appears in a vector. The function returns true if 13 appears in the vector at least once; otherwise it returns false. 
+
+Write test code that tests every statement in the function. Use assertions in your test code.
 
 ## Exercise 8: Ordered Vectors (10 points)
 
