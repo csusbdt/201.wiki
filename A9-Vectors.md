@@ -76,15 +76,31 @@ Write a predicate function called isStrictlyIncreasing that checks whether a vec
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 9: Flatten (10 points)
+## Exercise 9: Vector of Number (10 points)
 
 ~~~
-vector<int> flatten(int a[100][200]);
+int countPrimes(const vector<Number> & v);
 ~~~
 
-Write a function named flatten that takes a 2-dimensional array of integers with 100 rows and 200 columns and returns a vector that contains all of the array's elements. Copy the values a row at a time. In other words, first copy row 0 into the vector, then row 1, then row 2, and so on. The declaration of flatten is given above.
+Write a function named countPrimes that takes a vector of Number class instances and returns the number of prime numbers in the the vector. Use the Number class you defined in the [[A8 Classes]] assignment. The declaration of countPrimes is given above.
 
-You don't need to write test code for this problem.
+Use the following code for your main function.
+
+~~~
+int main() {
+        srand(time(0));
+        int N = 1000000;
+        vector<Number> v;
+        for (int i = 0; i < N; ++i) {
+                int r;
+                do { r = rand(); } while (r < 2); // Make sure r is not 0 or 1.
+                v.push_back(Number(r));
+        }
+        cout    << "The percentage of primes in [2, " << N << ") is "
+                << countPrimes(v) / (double) N 
+                << endl;
+}
+~~~
 
 ## Submit Your Work
 
