@@ -42,6 +42,6 @@ __12__|     0    |   1   |    0    |    2
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Algorithms_.
 
-## Quiz questions
+## Example quiz questions
 
 Same as questions from [[A3 Loops]].
