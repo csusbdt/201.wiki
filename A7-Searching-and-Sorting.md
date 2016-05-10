@@ -58,7 +58,7 @@ Run fast.cpp and notice how quickly it terminates. The reason for this is that t
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Searching and Sorting_.
 
-## Quiz questions
+## Example quiz questions
 
 1) The above questions may appear on a quiz.
 
