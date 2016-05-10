@@ -55,7 +55,7 @@ Develop test cases and include them in a multi-line comment.
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Loops_.
 
-## Quiz questions
+## Example quiz questions
 
 1) When the following code runs, what does it print?
 
