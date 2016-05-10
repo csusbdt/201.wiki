@@ -54,7 +54,7 @@ A string is not a primitive datatype; it is a complex datatype.  The dot operato
 using namespace std;
 
 int main () {
-  string s = "hi;  // Declares a string s and initializes it to "hi".
+  string s = "hi"; // Declares a string s and initializes it to "hi".
   string t;        // Declares a string t and initializes it to empty.
 
   cout << s.size();  // Prints "2".
@@ -79,13 +79,13 @@ char c = 'x';
 String literals are demarcated with quotes.
 
 ~~~
-const char * s = "xyz";  
+string s = "xyz";  
 ~~~
 
 Special characters -- such as the new line character -- start with a backslash and are followed by one or more other characters.
 
 ~~~
-const char * t = "Dear John,\nHow are you?\n"; // '\n' is a newline character.
+string t = "Dear John,\nHow are you?\n"; // '\n' is a newline character.
 ~~~
 
 To include a backslash in a string you need to escape it with a backslash.
