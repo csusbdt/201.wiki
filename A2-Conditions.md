@@ -40,7 +40,11 @@ Write a C++ program that prompts the user for a temperature value. The program s
 
 Hint: use an _if-else_ statement
 
-## Exercise 6: Random integers (10 points)
+## Exercise 6: Boolean expressions (10 points)
+
+Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print "Let's not go out today."
+
+## Exercise 7: Random integers (10 points)
 
 Write a program that prints a random integer.
 
@@ -70,15 +74,11 @@ srand(time(0));
 
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-## Exercise 7: More random numbers (10 points)
+## Exercise 8: More random numbers (10 points)
 
 Write a C++ program that prints a random number between 75 and 125.
 
 Hint: compute 75 plus random number in [0, 50]
-
-## Exercise 8: Boolean expressions (10 points)
-
-Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print "Let's not go out today."
 
 ## Submit Your Work
 
