@@ -5,10 +5,10 @@ Place source code files for this assignment in a folder named _arrays_ within yo
 ## Exercise 1: Finding the maximum value (10 points)
 
 ~~~
-int mymaximum(int a[], int numberOfElements);
+int maximum(int a[], int numberOfElements);
 ~~~
 
-Provide an implementation of the mymaximum function whose declaration is shown above. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+Provide an implementation of the maximum function whose declaration is shown above. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
@@ -18,7 +18,7 @@ Write test code that thoroughly tests the function. The test code should use ass
 int countOccurrences(int a[], int len, int k);
 ~~~
 
-Implement the function countOccurrences whose declaration appears above. The first argument of the function is an array a of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer k. The function returns the number of times k occurs in a.
+Implement the function countOccurrences whose declaration appears above. The first argument of the function is an array a of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
