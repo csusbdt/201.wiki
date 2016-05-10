@@ -26,32 +26,6 @@ int main() {
 }
 ~~~
 
-<s>Use __stringstream__ to convert a string into a stream.  See the following.</s>
-
-OMIT THE FOLLOWING:
-
-~~~
-#include <iostream>
-#include <sstream>
-#include <cassert>
-
-using namespace std;
-
-int main() {
-    stringstream ss("Amount: 4");
-
-    string s;
-    ss >> s;
-    assert(s == "Amount:");
-
-    int i;
-    ss >> i;
-    assert(i == 4);
-
-    cout << "All tests passed." << endl;
-}
-~~~
-
 ## Additional Reading
 
 * [Basic Input/Output][1]
