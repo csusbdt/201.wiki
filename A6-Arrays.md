@@ -64,7 +64,7 @@ Write test code that tests every statement in the function. Use assertions in yo
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Arrays_.
 
-## Quiz questions
+## Example quiz questions
 
 1) The above problems may appear on a quiz.
 
