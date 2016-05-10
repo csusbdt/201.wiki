@@ -9,8 +9,8 @@
      5   | [[Functions]]                | [[A5 Functions]]               |            |
      6   | [[Arrays]]                   | [[A6 Arrays]]                  |            |
      7   | [[Searching]]<br>[[Sorting]] | [[A7 Searching and Sorting]]   |            |
-     8   | [[Vectors]]                  | [[A8 Vectors]]                 |            |
-     9   | [[Classes]]                  | [[A9 Classes]]                 |            |
+     8   | [[Classes]]                  | [[A8 Classes]]                 |            |
+     9   | [[Vectors]]                  | [[A9 Vectors]]                 |            |
     10   |                              | [[A10 Final Exam]]             |            |
 
 
