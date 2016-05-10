@@ -76,7 +76,7 @@ Write a predicate function called isStrictlyIncreasing that checks whether a vec
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 9: Vector of Number (10 points)
+## Exercise 9: Probability of a prime number (10 points)
 
 ~~~
 int countPrimes(const vector<Number> & v);
@@ -101,6 +101,10 @@ int main() {
                 << endl;
 }
 ~~~
+
+## Exercise 10: Probability of a lucky number (10 points)
+
+Do the problem 9 exercise again but instead of counting prime numbers, count lucky numbers (as defined in the [[A8 Classes]] assignment).
 
 ## Submit Your Work
 
