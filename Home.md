@@ -1,6 +1,6 @@
 ## CSE 201 Intro to Computer Science I
 
- Meeting |    Reading    |           Activity             |   Notes    |
+ Meeting |    Reading/Lecture    |           Activity             |   Notes    |
 :-------:|---------------|--------------------------------|------------|
      1   | [[Overview]]  | [[A1 Command Line]]            |            |
      2   | [[Basics]]<br>[[Conditions]]  | [[A2 Conditions]]              |            |
