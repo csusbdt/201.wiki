@@ -76,7 +76,7 @@ Write a C++ program that prompts the user for a temperature.  If the user enters
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Basics_.
 
-## Quiz questions
+## Example quiz questions
 
 1) Any of the above problems.
 
