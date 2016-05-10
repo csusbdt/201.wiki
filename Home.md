@@ -4,6 +4,7 @@
 :-------:|------------------------------|--------------------------------|------------|
      1   | [[Overview]]                 | [[A1 Command Line]]            |            |
      2   | [[Basics]]<br>[[Conditions]] | [[A2 Conditions]]              |            |
+     3   | [[Functions]]<br>[[Streams]] | [[A3 Functions]]               |            |
      3   | [[Loops]]<br>[[Streams]]     | [[A3 Functions]] <br>[[A3 Loops]]                   |            |
      4   | [[Constants]]                | [[A4 Algorithms]]              |            |
      5   | [[Functions]]                | [[A5 Functions]]               |            |
