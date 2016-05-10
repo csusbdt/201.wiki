@@ -1,17 +1,17 @@
 ## CSE 201 Intro to Computer Science I
 
- Meeting |    Reading/Lecture<br>(study before activity)    |           Activity             |   Notes    |
-:-------:|---------------|--------------------------------|------------|
-     1   | [[Overview]]  | [[A1 Command Line]]            |            |
-     2   | [[Basics]]<br>[[Conditions]]  | [[A2 Conditions]]              |            |
-     3   | [[Loops]]<br>[[Streams]]    | [[A3 Loops]]                   |            |
-     4   | [[Constants]] | [[A4 Algorithms]]              |            |
-     5   | [[Functions]] | [[A5 Functions]]               |            |
-     6   | [[Arrays]]    | [[A6 Arrays]]                  |            |
-     7   |               | [[A7 Searching and Sorting]]   |            |
-     8   | [[Vectors]]   | [[A8 Vectors]]                 |            |
-     9   | [[Classes]]   | [[A9 Classes]]                 |            |
-    10   |               | [[A10 Final Exam]]             |            |
+ Meeting |    Reading/Lecture<br>(study before activity) |    Activity   |   Notes    |
+:-------:|------------------------------|--------------------------------|------------|
+     1   | [[Overview]]                 | [[A1 Command Line]]            |            |
+     2   | [[Basics]]<br>[[Conditions]] | [[A2 Conditions]]              |            |
+     3   | [[Loops]]<br>[[Streams]]     | [[A3 Loops]]                   |            |
+     4   | [[Constants]]                | [[A4 Algorithms]]              |            |
+     5   | [[Functions]]                | [[A5 Functions]]               |            |
+     6   | [[Arrays]]                   | [[A6 Arrays]]                  |            |
+     7   | [[Searching]]<br>[[Sorting]] | [[A7 Searching and Sorting]]   |            |
+     8   | [[Vectors]]                  | [[A8 Vectors]]                 |            |
+     9   | [[Classes]]                  | [[A9 Classes]]                 |            |
+    10   |                              | [[A10 Final Exam]]             |            |
 
 
 |  Day  |   Reading/Lectures   | Video |
