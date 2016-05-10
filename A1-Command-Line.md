@@ -102,7 +102,7 @@ To get your Cloud9 cse201 Environment link, you can do the following.
 
 After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: `https://ide.c9.io/[cloud9_id]/cse201`, where `[cloud9_id]` is represented as the username you chose when you made the account.
 
-## Quiz questions
+## Example quiz questions
 
 1) Show the Unix command to display your current location in the file system.
 
