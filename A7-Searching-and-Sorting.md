@@ -38,9 +38,9 @@ Write code that thoroughly tests your function. Express your tests using asserti
 
 For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
-In slow.cpp, generate a random vector of size 100,000 and pass it to your sorting algorithm. Run the program and observe that it never ends. Press CTRL C to terminate the process.
+In slow.cpp, generate a random vector of size 200,000 and pass it to your sorting algorithm. Run the program and observe that it never ends. Press CTRL C to terminate the process.
 
-In fast.cpp, generate a random vector of size 100,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on a vector v.
+In fast.cpp, generate a random vector of size 200,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on a vector v.
 
 ~~~
 sort(v.begin(), v.end());
