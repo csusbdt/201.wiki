@@ -30,6 +30,8 @@ Write a program that prompts the user for a first name and then prompt the user 
 
 As part of your solution, define a function named _initials_, which takes 2 arguments: the first name and the last name.  The function returns the person's initials as a string.
 
+Because the function arguments don't need to be changed and are complex data types, you should pass them into the function as const references.
+
 Hint: use the _substr_ function of the string data type.
 
 ## Exercise 4: Random integers (10 points)
