@@ -38,7 +38,7 @@ Write test code with assertions to verify that you implemented the function corr
 
 ## Exercise 3: Strings (10 points)
 
-A person's initials is the first letter of their first name, followed by a period, followed by the first letter of their last name, followed by a period.  For example, the initials for _David Turner_ are _D.T._.
+A person's initials is the first letter of their first name, followed by a period, followed by the first letter of their last name, followed by a period.  For example, the initials for _David Turner_ are _D.T._
 
 Write a program that prompts the user for a first name and then prompt the user for a last name.  Have the program display the user's initials.
 
