@@ -47,7 +47,7 @@ Include the 8 test cases within a multi-line comment near the top of your source
 
 Write a console program that reads a positive integer entered by the user. The program computes and displays all the prime numbers between 2 and the number entered.
 
-To solve this problem, you need to nest an inner loop within an outer loop.
+Use a nested an inner loop within an outer loop to solve this problem.  In the next exercise, you will simplify your solution by using a function.
 
 Develop test cases and include them in a multi-line comment.
 
@@ -56,26 +56,14 @@ Develop test cases and include them in a multi-line comment.
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
 ~~~
-bool is_prime(int n)
+bool isPrime(int n)
 ~~~
 
-Use an assert statement inside the function to check the precondition that n is greater than one.
-
-Include the function in a console program that calls the is_prime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. For example, the following tests that the function returns false for the value 100.
-
-~~~
-assert(is_prime(100) == false);
-~~~
-
-You need to include the cassert header in your code in order to use the assert function.
-
-~~~
-#include <cassert>
-~~~
+Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. 
 
 ## Exercise 5: Listing prime numbers with functions (10 points)
 
-Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _is_prime_ function you developed in the previous problem.
+Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _isPrime_ function you developed in the previous problem.
 
 ## Exercise 6: Random color values (10 points)
 
