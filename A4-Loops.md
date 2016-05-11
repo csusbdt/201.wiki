@@ -43,15 +43,15 @@ Include the 8 test cases within a multi-line comment near the top of your source
 */
 ~~~
 
-## Exercise 4: Listing prime numbers (10 points)
+## Exercise 5: Listing prime numbers (10 points)
 
 Write a console program that reads a positive integer entered by the user. The program computes and displays all the prime numbers between 2 and the number entered.
 
-Use a nested an inner loop within an outer loop to solve this problem.  In the next exercise, you will simplify your solution by using a function.
+Use a nested an inner loop within an outer loop to solve this problem.  In the next 2 exercises, you will simplify your solution by using a function.
 
 Develop test cases and include them in a multi-line comment.
 
-## Exercise 5: Detecting prime numbers with functions (10 points)
+## Exercise 6: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
@@ -61,11 +61,11 @@ bool isPrime(int n)
 
 Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. 
 
-## Exercise 5: Listing prime numbers with functions (10 points)
+## Exercise 7: Listing prime numbers with functions (10 points)
 
 Write a program that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Your solution should use the _isPrime_ function you developed in the previous problem.
 
-## Exercise 6: Random color values (10 points)
+## Exercise 8: Random color values (10 points)
 
 Implement a function that generates a random color value in hexadecimal notation.  The function should have the following signature.
 
@@ -83,11 +83,9 @@ DA192B
 0F0915
 ~~~
 
-Make sure you seed that random number generator using the time function so that you get a different output each time you run the program.
+Make sure that you seed that random number generator using the time function so that you get a different output each time you run the program.
 
 Implement the function so that all color values are possible outputs.
-
-
 
 ## Submit Your Work
 
