@@ -5,8 +5,8 @@
      1   | [[Overview]]                 | [[A1 Command Line]]            |            |
      2   | [[Basics]]<br>[[Conditions]] | [[A2 Conditions]]              |            |
      3   | [[Functions]]                | [[A3 Functions]]               |            |
-     4   | [[Loops]]<br>[[Streams]]     | [[A3 Loops]]                   |            |
-     5   | [[Constants]]                | [[A4 Algorithms]]              |            |
+     4   | [[Loops]]<br>[[Streams]]     | [[A4 Loops]]                   |            |
+     5   | [[Constants]]                | [[A5 Algorithms]]              |            |
      6   | [[Arrays]]                   | [[A6 Arrays]]                  |            |
      7   | [[Searching]]<br>[[Sorting]] | [[A7 Searching and Sorting]]   |            |
      8   | [[Classes]]                  | [[A8 Classes]]                 |            |
