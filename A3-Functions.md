@@ -34,7 +34,7 @@ Implement a function that increases the value of an integer passed into it by 1.
 void increment(int & k);
 ~~~
 
-Write test code with assertions to verify that you function is correctly implemented.
+Write test code with assertions to verify that you implemented the function correctly.
 
 ## Exercise 3: Strings (10 points)
 
