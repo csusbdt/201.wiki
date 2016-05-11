@@ -4,7 +4,7 @@
 :-------:|------------------------------|--------------------------------|------------|
      1   | [[Overview]]                 | [[A1 Command Line]]            |            |
      2   | [[Basics]]<br>[[Conditions]] | [[A2 Conditions]]              |            |
-     3   | [[Functions]]                | [[A3 Functions]]               |            |
+     3   | [[Functions]]                | [[A3 Functions]]               | Fix quiz questions           |
      4   | [[Loops]]<br>[[Streams]]     | [[A4 Loops]]                   |            |
      5   | [[Constants]]                | [[A5 Algorithms]]              |            |
      6   | [[Arrays]]                   | [[A6 Arrays]]                  |            |
