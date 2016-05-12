@@ -73,7 +73,7 @@ int main() {
 
 ## Lecture
 
-[C++ arrays for beginners](https://youtu.be/4wro_7GHOdU)
+[Intro to C++ arrays](https://youtu.be/UQbp8hroVjI)
 
 ## Additional reading
 
