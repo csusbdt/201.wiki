@@ -137,7 +137,10 @@ void print(int x) {
 
 Forward declarations are sometimes necessary and they also increase the options for organization of source code.
 
+## Lecture
+
+* [Test-driven development of C++ functions](https://youtu.be/P9QaQZ54cAs)
+
 ## Reading
 
 [Functions](http://www.cplusplus.com/doc/tutorial/functions/)
-
