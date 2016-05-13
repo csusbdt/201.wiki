@@ -60,6 +60,8 @@ Write a predicate function called isStrictlyIncreasing that checks whether an ar
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
+Hint: Compare a[i] with a[i + 1] and remember to stop at i = n - 1 so yo don't access a value past the end of the array.
+
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Arrays_.
