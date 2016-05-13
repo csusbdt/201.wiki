@@ -139,7 +139,7 @@ Forward declarations are sometimes necessary and they also increase the options 
 
 ## Lecture
 
-* [May 10, 2016: Lecture on C++ functions](https://youtu.be/JOCfoSenyyQ)
+* [C++ functions for beginners, May 10, 2016](https://youtu.be/JOCfoSenyyQ)
 
 ## Reading
 
