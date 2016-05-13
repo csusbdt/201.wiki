@@ -1,3 +1,6 @@
+## Classes
+
+Classes is a feature of C++ (as well as many other languages) that let's the programmer define new data types with specially defined functionality that is accessible via the dot operator.  As an example, the following code defines a data type, or class, named _Point_, which is used to represent points in 2-dimensions.  The test code shows how instances of the _Point_ class are created and how _Point_ functionality is invoked through the dot operator.
 
 ~~~
 #include <iostream>
