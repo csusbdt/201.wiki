@@ -64,7 +64,7 @@ Hint: Compare a[i] with a[i + 1] and remember to stop at i = n - 1 so yo don't a
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Arrays_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _201 Assignment: Arrays_.
 
 ## Example quiz questions
 
