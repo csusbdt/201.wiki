@@ -36,7 +36,13 @@ void increment(int & k);
 
 Write test code with assertions to verify that you implemented the function correctly.
 
-## Exercise 3: Strings (10 points)
+## Exercise 3: IsEven function (10 points)
+
+Write a function named _isEven_ that takes an integer argument _n_ and returns a boolean value.  Implement the function so that it returns _true_ when _n_ is even and _false_ when _n_ is odd.
+
+Write test code with assertions to verify that you implemented the function correctly.
+
+## Exercise 4: Strings (10 points)
 
 A person's initials is the first letter of their first name, followed by a period, followed by the first letter of their last name, followed by a period.  For example, the initials for _David Turner_ are _D.T._
 
@@ -48,7 +54,7 @@ Because the function arguments don't need to be changed and are complex data typ
 
 Hint: use the _substr_ function of the string data type.
 
-## Exercise 4: Random integer function (10 points)
+## Exercise 5: Random integer function (10 points)
 
 Implement a function named _randomInteger_ that takes as arguments a lower bound _a_ and an upper bound _b_ of an interval _[a, b]_.  The function computes and returns a random integer that falls inside this interval.  
 
