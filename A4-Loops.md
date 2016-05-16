@@ -89,7 +89,7 @@ Implement the function so that all color values are possible outputs.
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Loops_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _201 Assignment: Loops_.
 
 ## Example quiz questions
 
