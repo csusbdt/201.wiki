@@ -85,7 +85,7 @@ c++ hello.cpp -std=c++11
 
 ## Submit Your Work
 
-To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace and CC me in the email.  The subject line of your email should be __201 Assignment: Command Line__.
+To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  The subject line of your email should be __201 Assignment: Command Line__.
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
