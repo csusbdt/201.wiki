@@ -62,7 +62,7 @@ Write a program that prompts the user for a lower bound and an upper bound.  Aft
 
 ## Submit your work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Functions_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _201 Assignment: Functions_.
 
 ## Example quiz questions
 
