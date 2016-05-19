@@ -64,12 +64,6 @@ srand(time(0));
 
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-## Exercise 7: More random numbers (10 points)
-
-Write a C++ program that prints a random number between 75 and 125.
-
-Hint: compute 75 plus random number in [0, 50]
-
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _201 Assignment: Basics_.
@@ -96,3 +90,7 @@ cout << ++n * 4 + k;
 ~~~
 cout << 1 / 3 + 1 / 3.0;
 ~~~
+
+6) Write a C++ program that prints a random number between 75 and 125.
+
+Hint: compute 75 plus random number in [0, 50]
