@@ -76,7 +76,7 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 ## Example quiz questions
 
-1) Any of the above problems, except you don't need to specify header files or _using namespace std_.
+1) Any of the above problems.
 
 2) Write code that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
 
