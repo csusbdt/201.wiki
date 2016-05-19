@@ -40,3 +40,7 @@ int binarySearch(int a[], int n, int k) {
    return -1;
 }
 ~~~
+
+## Lecture
+
+* [Linear and binary search](https://youtu.be/IYzrKnOnp58)
