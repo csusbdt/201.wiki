@@ -31,10 +31,10 @@ You need to include the cassert header in your code in order to use the assert f
 Implement a function that increases the value of an integer passed into it by 1. The function has the following signature.
 
 ~~~
-void increment(int & k);
+void addOne(int & k);
 ~~~
 
-Write test code with assertions to verify that you implemented the function correctly.
+Write test code with assertions to verify that you implemented the function correctly.  Unlike the previous exercise, you can not call the addOne function with a constant because the function's argument is a reference.
 
 ## Exercise 3: IsEven function (10 points)
 
