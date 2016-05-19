@@ -66,4 +66,4 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 ## Example quiz questions
 
-1) Any of the above problems except you do not need include statements and _using namespace std_.
+1) Any of the above or similar problems.
