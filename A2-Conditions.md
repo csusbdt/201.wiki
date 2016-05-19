@@ -6,6 +6,12 @@ The source code files for this assignment should be placed in a folder named _co
 
 Write a console program that prompts the user for 2 double precision floating point values x and y. Have the program compute and display the sine of the average of x and y.
 
+The sine function is declared in the cmath header so you'll need to include it as follows.
+
+~~~
+#include <cmath>
+~~~
+
 ## Exercise 2: The _if_ Statement (10 points)
 
 Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
