@@ -17,13 +17,9 @@ Website:             https://github.com/csusbdt/201/wiki/
 
 ## Course Format
 
-The course is centered around the programming problem assignments.  There is an assignment for each lab except the last lab, which is used for the final exam.  During the lab, you will be able to work on these assignments and prepare for a quiz in the subsequent lab.  Each lab will start with a short quiz that you prepared for in the previous lab.  The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
+The course is centered around 9 programming problem assignments.  There is an assignment for each lab except the last lab, which is used for the final exam.  During the lab, you will focus on preparing for a quiz that will be given in the next lab session.  You will also be able to work on the programming problem assignments. The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
 
-Attendance in a weekly lab session is required.  Attendance in the lectures is optional.
-
-All required work is detailed in the course website. You can keep track of your progress in the course by checking the [Grade Sheet]().  The course TA will send you your grade sheet code when you submit your first assignment.
-
-I encourage you to collaborate with other students to complete the labs and assignments. However, you must submit assigned work individually and you are required to understand what you submit. I will use the quizzes and final exam to assess your understanding of the work you submit for assignments.
+Attendance in the weekly lab sessions is required.  Attendance in the lectures is optional.
 
 ## Course Goals
 
@@ -33,12 +29,12 @@ I encourage you to collaborate with other students to complete the labs and assi
 ## Learning Objectives
 
 * Learn how to use the Linux command line interface.
-* Learn how to devise algorithms that solve computing problems.
-* Learn how to write test code.
-* Learn how to create user-defined datatypes called classes.
 * Learn how to use flow control constructs.
 * Learn how to use functions.
-* Learn how to use arrays and vectors.
+* Learn how to devise algorithms that solve computing problems.
+* Learn how to use arrays.
+* Learn how to create user-defined datatypes called classes.
+* Learn how to write test code.
 
 ## Assignments/Labs
 
