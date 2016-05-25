@@ -34,7 +34,7 @@ Attendance in the weekly lab sessions is required.  Attendance in the lectures i
 * Learn how to devise algorithms that solve computing problems.
 * Learn how to use arrays.
 * Learn how to create user-defined datatypes called classes.
-* Learn how to write test code.
+* Learn how to verify program correctness with test code.
 
 ## Assignments/Labs
 
