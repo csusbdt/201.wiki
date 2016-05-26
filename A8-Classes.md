@@ -100,3 +100,30 @@ Instances of the Number class represent integers. The integer value they represe
 4) Provide test code for the _isPrime_ function. Use assert statements for this purpose. Make sure
 that your test code executes every line of code in the function.
 
+The declaration of the BeanJar class is given below.  Instances of the BeanJar class represent bean jars of varying capacity.  The member variable _maxBeans_ represents the capacity of the jar.  The member variable _beans_ represents the current number of beans in the jar, which must be less than or equal to _maxBeans_.  The class provides functions to add beans, remove all beans, and get the number of beans that are currently in the bean jar.  The functions to add beans returns a boolean value that indicates whether the operation succeeded or failed.  When the addBeans function fails, the number of beans in the jar will not have been changed. For example, if a bean jar has a capacity of 10 beans and there are 9 beans currently in the jar, then `addBeans(2)` will return false and the number of beans in the jar will remain at 9.  The _removeAllBeans_ function simply sets the number of beans in the jar to zero.
+
+~~~
+class BeanJar {
+public:
+    BeanJar(int maxBeans, int beans);
+    int getBeans() const;
+    bool addBeans(int beans); 
+    void removeAllBeans(); 
+
+private:
+    int maxBeans;
+    int beans;
+};
+~~~
+
+5) Draw the UML class diagram for the BeanJar class given in Figure 1.
+
+6) Provide an implementation of the BeanJar constructor.
+
+7) Provide an implementation of the getBeans function.
+
+8) Provide an implementation of the removeAllBeans function.
+
+9) Provide an implementation of the addBeans function.
+
+10) Develop test code to test the addBeans function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addBeans function. Use the assert function in your test code.
