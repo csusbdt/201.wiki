@@ -4,21 +4,18 @@ Place source code files for this assignment in a folder named _vectors_ within y
 
 ## Exercise 1: Finding the maximum value (10 points)
 
+Provide an implementation of the maximum function whose declaration is shown below. The only argument of the function is a vector _v_ of int. The function returns the largest int that is in the vector _v_.  Write test code that thoroughly tests the function. The test code should use assertions.
 ~~~
-int maximum(const vector<int> & v);
-~~~
-
-Provide an implementation of the maximum function whose declaration is shown above. The only argument of the function is a vector _v_ of int. The function returns the largest int that is in the vector _v_.
-
-Write test code that thoroughly tests the function. The test code should use assertions.
-
-## Exercise 2: Appending integers (10 points)
-
-~~~
-void append(vector<int> & v, int n);
+int maximum(const vector<int> & v)
 ~~~
 
-Provide an implementation of the function whose declaration is shown above. The first argument of the function is a vector of int and the second argument is the number of consecutive integers to append to the vector starting from 0 and ending at n - 1. The function appends onto the vector v the values 0, 1, 2, ..., n - 1. (Hint: use the _push\_back_ function of vector to append these values to v.) (5 points)
+## Exercise 2: Appending vectors (10 points)
+
+Provide an implementation of the _appendVector_ function whose declaration is shown below. Both arguments of the function are vectors of int. The function should modify vector _v_ by appending to it all the elements of _w_. For example, if _v_ = (4, 2, 5) and _w_ = (11, 3), then _v_ will become (4, 2, 5, 11, 3) as a result of calling the function. Hint: the vector class has a function called _push_back_ that appends values passed into it.
+
+~~~
+void appendVector(vector<int> & v, const vector<int> & w);
+~~~
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
