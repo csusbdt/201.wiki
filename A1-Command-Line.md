@@ -122,3 +122,11 @@ your home directory.
 7) Suppose that you have a file named _main.cpp_ in your current directory.  Show the Unix command to create a copy of this file named _test.cpp_.  The copy should go into your current directory.
 
 8) Show the Unix command to move a file named _main.cpp_ from your home directory to a folder named _lab1_. Assume the _lab1_ folder is in your home directory.  Make no assumptions about your current directory.
+
+9) Suppose your home directory contains a folder named sam, and in this folder there is a file named hello.cpp. Show the Unix command to move hello.cpp into the home directory.  Make no assumptions about your current directory.
+
+10) Suppose that file a.out is in the parent directory of your current directory.  Show the Unix command to delete (remove) this file.
+
+11) Suppose that you have a file named main.cpp in your home directory.  Show the Unix command to create a copy of this file named test.cpp.  The copy should go into your current directory.  Make no assumptions about the location of your current directory.
+
+12) Suppose there is a folder named lab01 in your parent directory.  Show the Unix command to create a folder named test within the lab01 folder.  Make no assumptions about your current directory.
