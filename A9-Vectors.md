@@ -48,10 +48,6 @@ int main() {
 }
 ~~~
 
-## Exercise 4: Probability of a lucky number (10 points)
-
-Do the problem 9 exercise again but instead of counting prime numbers, count lucky numbers (as defined in the [[A8 Classes]] assignment).
-
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Vectors_.
