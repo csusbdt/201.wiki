@@ -71,6 +71,8 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 ## Example quiz questions
 
+__Number Class__
+
 Instances of the Number class represent integers. The integer value they represent is passed into the constructor and stored in member variable n. The setValue function takes an integer argument, which it copies into it's private member variable n. The isPrime function returns true if member variable n is prime and false if not prime.  The UML class diagram for the number class is as follows.
 
 ~~~
@@ -99,6 +101,8 @@ Instances of the Number class represent integers. The integer value they represe
 
 4) Provide test code for the _isPrime_ function. Use assert statements for this purpose. Make sure
 that your test code executes every line of code in the function.
+
+__BeanJar Class__
 
 The declaration of the BeanJar class is given below.  Instances of the BeanJar class represent bean jars of varying capacity.  The member variable _maxBeans_ represents the capacity of the jar.  The member variable _beans_ represents the current number of beans in the jar, which must be less than or equal to _maxBeans_.  The class provides functions to add beans, remove all beans, and get the number of beans that are currently in the bean jar.  The functions to add beans returns a boolean value that indicates whether the operation succeeded or failed.  When the addBeans function fails, the number of beans in the jar will not have been changed. For example, if a bean jar has a capacity of 10 beans and there are 9 beans currently in the jar, then `addBeans(2)` will return false and the number of beans in the jar will remain at 9.  The _removeAllBeans_ function simply sets the number of beans in the jar to zero.
 
