@@ -65,12 +65,17 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 int search(int a[], int size, int k)
 ~~~
 
-2) Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search. (Assume the integers in _a_ are in increasing order.) The function signature is given below. The function returns true is _k_ is in _a_, otherwise it return false.  Write your own implementation of binary search; do not use the search function available in the C++ standard library.
+2) Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search where the integers in _a_ form an increasing sequence. The function signature is given below. The function returns true if _k_ is in _a_, otherwise it returns false.  Do not use the search function available in the C++ standard library.
 ~~~
 bool binarySearch(int a[], int size, int k)
 ~~~
 
-3) Write a function called _mysort_ that rearranges elements of an array _a_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value. Do not use a predefined sort routine from the C++ standard library.  Figure 6 shows the function declaration. The first argument of the function _a_ is the array and the second argument _len_ is the number of values in the array.
+3) Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search, where the integers in _a_ form a __decreasing__ sequence. The function signature is given below. The function returns the position of _k_ in _a_, otherwise it returns -1.  Do not use the search function available in the C++ standard library.
+~~~
+int binarySearch(int a[], int size, int k)
+~~~
+
+4) Write a function called _mysort_ that rearranges elements of an array _a_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value. Do not use a predefined sort routine from the C++ standard library.  Figure 6 shows the function declaration. The first argument of the function _a_ is the array and the second argument _len_ is the number of values in the array.
 ~~~
 void mysort(int a[], int len)
 ~~~
