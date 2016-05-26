@@ -131,3 +131,26 @@ private:
 9) Provide an implementation of the addBeans function.
 
 10) Develop test code to test the addBeans function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addBeans function. Use the assert function in your test code.
+
+__Egg Carton Class__
+
+The UML class diagram for the _EggCarton_ class is shown below. Instances of this class represent egg cartons that can hold up to 12 eggs. The class constructor takes two arguments: the initial number of eggs that will be inthe carton and the weight in grams of each egg.  The class provides functions to add eggs and get the total weight of the egg carton. The _addEggs_ function increases the number of eggs in the carton by the amount passed in as an argument to the function. If the number of eggs would exceed 12, the addEggs function will not change the number of eggs in the carton and will return false to indicate that the operation did not succeed. If the number of eggs remains less than or equal to 12, then the addEggs functions adds those eggs to the carton and returns true to indicate a successful operation. The _getTotalWeight_ function returns the total weight of the carton, which is the product of grams per egg and the number of eggs in the carton.
+
+~~~
++----------------------------------------------------------------+
+|                                                                |
+|                           EggCarton                            |
+|                                                                |
++----------------------------------------------------------------+
+|                                                                |
+| - eggs : int                                                   |
+| - gramsPerEgg : double                                         |
+|                                                                |
++----------------------------------------------------------------+
+|                                                                |
+| + EggCarton(eggs : int, gramsPerEgg : double)                  |
+| + addEggs(n : int) : bool                                      |
+| + getTotalWeight() : double                                    |
+|                                                                |
++----------------------------------------------------------------+
+~~~
