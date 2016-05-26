@@ -2,7 +2,7 @@
 
  Meeting |    Reading/Lecture<br>(study before activity) |          Activity          |   Notes    |
 :-------:|-------------------------------------------|--------------------------------|------------|
-     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | need video |
+     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | <s>video</s> |
      2   | [[Basics]]<br>[[Conditions]]              | [[A2 Conditions]]              | need video |
      3   | [[Functions]]                             | [[A3 Functions]]               |            |
      4   | [[Loops]]<br>[[Streams]]                  | [[A4 Loops]]                   | need video |
