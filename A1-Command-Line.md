@@ -104,7 +104,7 @@ After logging into Cloud9, open your cse201 workspace by clicking the Green _Ope
 
 ## Example quiz questions
 
-1) Show the Unix command to display your current working directory in the file system.
+1) What is the Unix command to display your current working directory?
 
 2) Show the Unix command to change the current directory to a folder named _sam_ located in
 your home directory.  Make no assumptions about your current location in the file system.
