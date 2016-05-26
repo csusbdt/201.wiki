@@ -60,10 +60,17 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 ## Example quiz questions
 
-1) The above questions may appear on a quiz.
+1) Implement a function that searches for a given value _k_ in an array of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. The following is a declaration of the function.
+~~~
+int search(int a[], int size, int k)
+~~~
 
 2) Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search. (Assume the integers in _a_ are in increasing order.) The function signature is given below. The function returns true is _k_ is in _a_, otherwise it return false.  Write your own implementation of binary search; do not use the search function available in the C++ standard library.
-
 ~~~
-bool binarySearch(int a[], int size, int k);
+bool binarySearch(int a[], int size, int k)
+~~~
+
+3) Write a function called _mysort_ that rearranges elements of an array _a_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value. Do not use a predefined sort routine from the C++ standard library.  Figure 6 shows the function declaration. The first argument of the function _a_ is the array and the second argument _len_ is the number of values in the array.
+~~~
+void mysort(int a[], int len)
 ~~~
