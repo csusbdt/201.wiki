@@ -1,3 +1,7 @@
+## Reading
+
+[Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf)
+
 ## Computers
 
 Computers are comprised of three main components:
