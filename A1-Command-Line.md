@@ -15,7 +15,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 * Create a Cloud9 workspace named cse201 using the C/C++ project type.
 * Share your cse201 workspace with the teaching assistant and me. My Cloud9 id is _csusbdt_ and the teaching assistant's id is _TBA_.
 
-## Read an Overview of Computer Science
+## Read about Computer Science and Write your First Program
 
 Read [Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf) and do the exercise described in the end of the document. Do the exercise on your local machine; don't use your Cloud9 workspace just yet.
 
