@@ -17,7 +17,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 ## Read an Overview of Computer Science
 
-Read x and do the exercise described in the end of the document. Do the exercise on your local machine; don't use your Cloud9 workspace just yet.
+Read [Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf) and do the exercise described in the end of the document. Do the exercise on your local machine; don't use your Cloud9 workspace just yet.
 
 ## Learn the Command Line Interface (20 points)
 
