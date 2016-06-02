@@ -15,6 +15,10 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 * Create a Cloud9 workspace named cse201 using the C/C++ project type.
 * Share your cse201 workspace with the teaching assistant and me. My Cloud9 id is _csusbdt_ and the teaching assistant's id is _TBA_.
 
+## Read an Overview of Computer Science
+
+Read x and do the exercise described in the end of the document. Do the exercise on your local machine; don't use your Cloud9 workspace just yet.
+
 ## Learn the Command Line Interface (20 points)
 
 At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
@@ -49,9 +53,9 @@ Another helpful feature is called _command history_. This feature allows you to 
 
 ### Experience Working with C++ (10 points)
 
-This section explains how to write, compile and run a simple C++ console program from the Linux command line. When the program runs, it prints _hello_.
+This section explains how to write, compile and run a simple C++ console program in your remote Cloud9 workspace. The program is called a _hello program_ because when it runs, it prints _hello_.
 
-Create a file named _hello.cpp_ with the following contents.
+Create a file named _hello.cpp_ in your Cloud9 workspace and fill it with the following contents.
 
 ~~~
 #include <iostream>
@@ -63,7 +67,7 @@ int main(int argc, char * args[]) {
 }
 ~~~
 
-From a terminal window, run the following command to compile _hello.cpp_.
+From a Cloud9 terminal window, run the following command to compile _hello.cpp_.
 
 ~~~
 c++ hello.cpp
@@ -77,12 +81,6 @@ The above command generates an executable file named _a.out_. To run this file, 
 
 Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test that your changes produce an executable file that runs as expected.
 
-To use features that are part of the C++11 standard, use the following.
-
-~~~
-c++ hello.cpp -std=c++11
-~~~
-
 ## Submit Your Work
 
 To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  The subject line of your email should be __201 Assignment: Command Line__.
@@ -91,14 +89,14 @@ For full credit on this assignment, your Codecademy profile should list _Learn t
 
 __Submission Notes__
 
-To get the Codecademy profile link, after completing all the exercises, you can do the following.
+To get the Codecademy profile link do the following.
 
 1. Log in to Codecademy.
 2. Move the mouse towards the upper-right hand corner of the screen. You should see a colorful, pixel icon that you can click on.
 3. It should contain options to "View Profile" or Logout. Click on "View Profile".
 4. After you are on your profile, copy the URL on top of the browser screen.
 
-To get your Cloud9 cse201 Environment link, you can do the following.
+To get your Cloud9 cse201 workspace link, do the following.
 
 After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: `https://ide.c9.io/[cloud9_id]/cse201`, where `[cloud9_id]` is represented as the username you chose when you made the account.
 
