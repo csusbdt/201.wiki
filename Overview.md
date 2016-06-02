@@ -1,7 +1,3 @@
-## Reading
-
-[Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf)
-
 ## Computers
 
 Computers are comprised of three main components:
@@ -101,6 +97,7 @@ int main() {
 
 ## Additional Reading
 
+* [Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf)
 * [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)
 * [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
 
