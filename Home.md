@@ -4,7 +4,7 @@
 :-------:|-------------------------------------------|--------------------------------|------------|
      1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | no video   |
      2   | [[Basics]]<br>[[Conditions]]              | [[A2 Conditions]]              | no video   |
-     3   | [[Functions]]                             | [[A3 Functions]]               |            |
+     3   | [[Functions]]                             | [[A3 Functions]]               | captioned  |
      4   | [[Loops]]<br>[[Streams]]                  | [[A4 Loops]]                   | no video   |
      5   | [[Constants]]                             | [[A5 Algorithms]]              | no video   |
      6   | [[Arrays]]                                | [[A6 Arrays]]                  |            |
