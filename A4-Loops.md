@@ -151,3 +151,4 @@ cout << i;
 
 7) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
 
+8) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
