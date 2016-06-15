@@ -13,6 +13,7 @@ Email:               dturner@csusb.edu
 Office hours:        JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
 Teaching Assistants: TBA
 Website:             https://github.com/csusbdt/201/wiki/
+Grade sheet:         https://docs.google.com/spreadsheets/d/1tGXwD-pucDU_PAP0pZU4pI8ShE3g5oiMyBUNXxX7Iu8/pubhtml?gid=1&single=true
 ~~~
 
 ## Course Format
