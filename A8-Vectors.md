@@ -45,7 +45,7 @@ int main() {
 }
 ~~~
 
-## Exercise 4: Prime factors
+## Exercise 4: Prime factors (10 points)
 
 Implement a function that takes an integer as its sole argument and returns a vector containing the prime factors of that number.  For example, if you pass in 100, then function returns the vector _(2, 2, 5, 5)_.  The function signature should look like the following.
 
