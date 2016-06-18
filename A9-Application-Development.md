@@ -16,7 +16,7 @@ Write a console program that converts meters into feet and inches. The program s
 
 Note: There are 39.3700787 inches in a meter.
 
-Hint: Read meters into a double. Convert to integer inches, adding .5 to round result to nearest whole inches.
+Hint: Read meters into a double. Convert to integer inches adding .5 to round result to nearest whole inches.
 
 ## Exercise 2: Computing change (10 points)
 
