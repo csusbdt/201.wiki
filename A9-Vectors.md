@@ -45,6 +45,8 @@ int main() {
 }
 ~~~
 
+4) Implement a function that takes an integer as its sole argument and returns a vector containing the prime factors of that number.  See the [[A4 Loops]] assignment.
+
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Vectors_.
