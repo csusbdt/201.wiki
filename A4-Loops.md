@@ -53,29 +53,7 @@ bool isPrime(int n)
 
 Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. 
 
-## Exercise 6: Random color values (10 points)
-
-Implement a function that generates a random color value in hexadecimal notation.  The function should have the following signature.
-
-~~~
-string randomColor()
-~~~
-
-Write test code in the main function that calls the randomColor function 5 times and prints the results.  For example, the program will print something like the following.
-
-~~~
-0DE234
-DA192B
-43098A
-11C956
-0F0915
-~~~
-
-Make sure that you seed that random number generator using the time function so that you get a different output each time you run the program.
-
-Implement the function so that all color values are possible outputs.
-
-## Exercise 7: Factoring numbers (10 points)
+## Exercise 6: Factoring numbers (10 points)
 
 Write a console program that asks the user to enter a positive integer greater than 1. The program computes the prime factors of the number and prints them. For example, if the user enters 100, the program displays 2 2 5 5.
 
