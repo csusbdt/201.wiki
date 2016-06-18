@@ -29,7 +29,7 @@ __17__|     0    |   1   |    1    |    2
 __30__|     1    |   0   |    1    |    0
 __12__|     0    |   1   |    0    |    2
 
-## EXTRA CREDIT: Tic Tac Toe (10 points)
+## EXTRA CREDIT 1: Tic Tac Toe (10 points)
 
 Write a console program that plays Tic Tac Toe with the user.
 
@@ -39,7 +39,7 @@ After each turn, your code needs to check for a win or a tie. If either of these
 
 There are plenty of tic tac toe programs on the Internet that you can look up.  However, copying someone else's code to solve this problem will not help you develop the software development skills needed to write original code.  For this reason, I will not accept work that was copied from the Internet.
 
-## EXTRA CREDIT: Graphics Programming (10 points)
+## EXTRA CREDIT 2: Graphics Programming (10 points)
 
 Implement your tic tac toe program using the SDL2 library.  Your program should not be a console program; rather, it should run inside a graphics window.
 
