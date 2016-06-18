@@ -65,9 +65,9 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 1) Any of the above problems may appear on a quiz.
 
-2) Any of the problems from [[A6 Arrays]] formulated with vectors may appear on a quiz.
+2) Any of the problems from [[A5 Arrays]] formulated with vectors may appear on a quiz.
 
-3) Any of the problems from [[A7 Searching and Sorting]] formulated with vectors may appear on a quiz.
+3) Any of the problems from [[A6 Searching and Sorting]] formulated with vectors may appear on a quiz.
 
 4) Implement a function that replaces in a vector each occurrence of the number 0 with the
 number 1 and the number 13 with the number 7 and leaves all other values unchanged. For
