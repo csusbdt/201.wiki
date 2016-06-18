@@ -45,7 +45,16 @@ int main() {
 }
 ~~~
 
-4) Implement a function that takes an integer as its sole argument and returns a vector containing the prime factors of that number.  See the [[A4 Loops]] assignment.
+## Exercise 4: Prime factors
+
+Implement a function that takes an integer as its sole argument and returns a vector containing the prime factors of that number.  See the [[A4 Loops]] assignment.  The function signature should look like the following.
+
+~~~
+vector<int> factor(int n)
+~~~
+
+Write test code that thoroughly tests the function. The test code should use assertions.
+
 
 ## Submit Your Work
 
