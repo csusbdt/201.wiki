@@ -10,7 +10,7 @@ int search(int a[], int size, int k);
 
 Implement a function that searches for a given value k in an array of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 18, 6, -10) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code with assertions.
 
-## Exercise 2: Binary search (20 points)
+## Exercise 2: Binary search (10 points)
 
 ~~~
 int binarySearch(int a[], int size, int k);
@@ -20,7 +20,7 @@ Implement a function that uses binary search to find a given value _k_ in an arr
 
 Write test code that thoroughly tests your function. Express your tests using assertions.
 
-## Exercise 3: Sorting (20 points)
+## Exercise 3: Sorting (10 points)
 
 ~~~
 void mysort(vector<int> & v);
@@ -34,7 +34,7 @@ Implement a simple sorting algorithm rather than an efficient algorithm.
 
 Write code that thoroughly tests your function. Express your tests using assertions.
 
-## Exercise 4: Comparison (20 points)
+## Exercise 4: Comparison (10 points)
 
 For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
