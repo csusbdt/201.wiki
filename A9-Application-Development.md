@@ -45,12 +45,6 @@ Implement your tic tac toe program using the SDL2 library.  Your program should 
 
 You will not be able to do this problem using the Cloud9 workspace because the workspace only supports console-based programs and not programs that run in operating system windows.  Therefore, if you work on this problem, you will need to work on a local computer with a C++ compiler.
 
-Josh located the following SDL resources that you might find useful.
-
-* [SDL2 Tutorials by Will Usher](http://www.willusher.io/pages/sdl2/)
-* [SDL2 Tutorials by Lazy Foo](http://lazyfoo.net/tutorials/SDL/index.php)
-* [List of more SDL tutorials](https://wiki.libsdl.org/Tutorials)
-
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Application_.
