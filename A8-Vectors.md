@@ -75,7 +75,7 @@ example, the function would convert (13, 1, 0, 26, 7) to (7, 1, 1, 26, 7). A dec
 function is as follows.
 
 ~~~
-void cleanse(vector<int> & v);
+void cleanse(vector<int> & v)
 ~~~
 
 5) Appending vectors
@@ -83,7 +83,7 @@ void cleanse(vector<int> & v);
 Provide an implementation of the appendVector function whose declaration is shown below. Both arguments of the function are vectors of int. The function should modify vector _v_ by appending to it all the elements of _w_. For example, if _v_ = (4, 2, 5) and _w_ = (11, 3), then v will become (4, 2, 5, 11, 3) as a result of calling the function. Hint: the vector class has a function called push_back that appends values passed into it.
 
 ~~~
-void appendVector(vector<int> & v, const vector<int> & w);
+void appendVector(vector<int> & v, const vector<int> & w)
 ~~~
 
 6) Write test code that tests the function you implemented in the previous problem. The test code should use assertions.
@@ -99,15 +99,15 @@ Suppose a vector _v_ contains a sequence of integers ordered from lowest to high
 Implement the function countOccurrences whose declaration appears below. The first argument of the function is a vector _v_ of integers and the second argument is an integer _k_. The function returns the number of times _k_ occurs in _v_.
 
 ~~~
-int countOccurrences(const vector<int> & v, int k);
+int countOccurrences(const vector<int> & v, int k)
 ~~~
 
 10) Identical Vectors 
 
-Write a predicate function that checks whether two vectors are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two vectors are identical; otherwise it returns false.
+Write a function that checks whether two vectors are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two vectors are identical; otherwise it returns false.
 
 ~~~
-bool areIdentical(const vector<int> & a, const vector<int> & b);
+bool areIdentical(const vector<int> & a, const vector<int> & b)
 ~~~
 
 11) Unlucky Vectors
@@ -115,7 +115,7 @@ bool areIdentical(const vector<int> & a, const vector<int> & b);
 Implement a function that determines if the unlucky number 13 appears in a vector. The function returns true if 13 appears in the vector at least once; otherwise it returns false.  A declaration of the function is as follows.
 
 ~~~
-bool isUnlucky(vector<int> & v);
+bool isUnlucky(vector<int> & v)
 ~~~
 
 12) Ordered Vectors
@@ -123,6 +123,6 @@ bool isUnlucky(vector<int> & v);
 Write a function called isStrictlyIncreasing that checks whether a vector of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
 
 ~~~
-bool isStrictlyIncreasing(const vector<int> & v);
+bool isStrictlyIncreasing(const vector<int> & v)
 ~~~
 
