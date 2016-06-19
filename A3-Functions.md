@@ -72,3 +72,8 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 ~~~
 bool is_prime(int n)
 ~~~
+
+3) Implement a function that determines if an integer is lucky. The function returns true if the number passed into it is divisible by 7 and not by 13; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isLucky(int n)
+~~~
