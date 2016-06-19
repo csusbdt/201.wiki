@@ -120,8 +120,8 @@ private:
 };
 ~~~
 
-5) Draw the UML class diagram for the BeanJar class given in Figure 1.
-
+5) Draw the UML class diagram for the BeanJar class.
+
 6) Provide an implementation of the BeanJar constructor.
 
 7) Provide an implementation of the getBeans function.
