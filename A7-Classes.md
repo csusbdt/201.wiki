@@ -127,7 +127,7 @@ private:
 7) Provide an implementation of the getBeans function.
 
 8) Provide an implementation of the removeAllBeans function.
-
+
 9) Provide an implementation of the addBeans function.
 
 10) Develop test code to test the addBeans function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addBeans function. Use the assert function in your test code.
