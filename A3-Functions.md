@@ -67,3 +67,8 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 ## Example quiz questions
 
 1) Any of the above or similar problems.
+
+2) Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
+~~~
+bool is_prime(int n)
+~~~
