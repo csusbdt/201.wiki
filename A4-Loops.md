@@ -102,12 +102,6 @@ cout << i;
 4) When the following code runs, what does it print?
 
 ~~~
-cout << 1 / 3 + 1 / 3.0;
-~~~
-
-5) When the following code runs, what does it print?
-
-~~~
 int i = 4;
 for (int k = 0; k < 300; ++k) {
     i = i + 3;
@@ -115,7 +109,7 @@ for (int k = 0; k < 300; ++k) {
 cout << i;
 ~~~
 
-6) When the following code runs, what does it print?
+5) When the following code runs, what does it print?
 
 ~~~
 int i = 66;
@@ -125,8 +119,8 @@ while (i > 3) {
 cout << i;
 ~~~
 
-7) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
+6) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
 
-8) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
+7) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
 
-9) Implement the guess-the-number game.
+8) Implement the guess-the-number game.
