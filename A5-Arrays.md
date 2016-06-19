@@ -125,5 +125,5 @@ bool isLucky(int a[], int len)
 13) Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
 
 ~~~
-int total(int a[100][100]);
+int total(int a[100][100])
 ~~~
