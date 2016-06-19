@@ -107,12 +107,18 @@ bool isAllZeros(int a[50][100])
 bool areIdentical(int a[], int b[], int len)
 ~~~
 
-10) Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. A declaration of the function is shown below.
-~~~
-bool isUnlucky(int a[], int len)
-~~~
-
 11) Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
 ~~~
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
+
+11) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isLucky(int a[], int len)
+~~~
+
+12) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least more 7's than 13's; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isLucky(int a[], int len)
+~~~
+
