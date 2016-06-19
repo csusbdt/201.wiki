@@ -93,14 +93,13 @@ Instances of the Number class represent integers. The integer value they represe
 +---------------------------------------------------+
 ~~~
 
-1) Provide an implementation of the constructor for the number class.
+1) Provide an implementation of the constructor for the Number class.
 
-2) Provide an implementation of the _setValue_ function in the number class.
+2) Provide an implementation of the _setValue_ function in the Number class.
 
-3) Provide an implementation of the _isPrime_ function for the number class.
+3) Provide an implementation of the _isPrime_ function for the Number class.
 
-4) Provide test code for the _isPrime_ function. Use assert statements for this purpose. Make sure
-that your test code executes every line of code in the function.
+4) Provide test code for the _isPrime_ function of the Number class. Use assert statements for this purpose. Make sure that your test code executes every line of code in the function.
 
 __BeanJar Class__
 
