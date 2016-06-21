@@ -11,7 +11,8 @@ Textbook:            No textbook; free Web-based content only.
 Instructor:          Dr. David Turner
 Email:               dturner@csusb.edu
 Office hours:        JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
-Teaching Assistants: TBA
+Teaching Assistant:  Mark Swoope  
+Email:               markswoope0@gmail.com
 Website:             https://github.com/csusbdt/201/wiki/
 ~~~
 
