@@ -133,7 +133,7 @@ private:
 
 __Egg Carton Class__
 
-The UML class diagram for the _EggCarton_ class is shown below. Instances of this class represent egg cartons that can hold up to 12 eggs. The class constructor takes two arguments: the initial number of eggs that will be in the carton and the weight in grams of each egg.  The class provides functions to add eggs and get the total weight of the egg carton. The _addEggs_ function increases the number of eggs in the carton by the amount passed in as an argument to the function. If the number of eggs would exceed 12, the addEggs function will not change the number of eggs in the carton and will return false to indicate that the operation did not succeed. If the number of eggs would remain less than or equal to 12, then the addEggs functions adds those eggs to the carton and returns true to indicate a successful operation. The _getTotalWeight_ function returns the total weight of the carton, which is the product of grams per egg and the number of eggs in the carton.
+The UML class diagram for the _EggCarton_ class is shown below. Instances of this class represent egg cartons that can hold up to 12 eggs. The class constructor takes two arguments: the initial number of eggs that will be in the carton and the weight in grams of each egg.  The class provides functions to get eggs, add eggs and get the total weight. The _getEggs_ function returns the number of eggs in the carton.  The _addEggs_ function increases the number of eggs in the carton by the amount passed in as an argument to the function. If the number of eggs would exceed 12, the addEggs function will not change the number of eggs in the carton and will return false to indicate that the operation did not succeed. If the number of eggs would remain less than or equal to 12, then the addEggs functions adds those eggs to the carton and returns true to indicate a successful operation. The _getTotalWeight_ function returns the total weight of the eggs in the carton, which is the product of grams per egg and the number of eggs in the carton.
 
 ~~~
 +----------------------------------------------------------------+
@@ -148,6 +148,7 @@ The UML class diagram for the _EggCarton_ class is shown below. Instances of thi
 +----------------------------------------------------------------+
 |                                                                |
 | + EggCarton(eggs : int, gramsPerEgg : double)                  |
+| + getEggs() : int                                              |
 | + addEggs(eggs : int) : bool                                   |
 | + getTotalWeight() : double                                    |
 |                                                                |
@@ -156,8 +157,10 @@ The UML class diagram for the _EggCarton_ class is shown below. Instances of thi
 
 11) Provide an implementation of the EggCarton constructor.
 
-12) Provide an implementation of the addEggs function.
+12) Provide an implementation of the getEggs function.
 
-13) Provide an implementation of the getTotalWeight function.
+13) Provide an implementation of the addEggs function.
 
-14) Develop test code to test the addEggs function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addEggs function. Use the assert function in your test code.
+14) Provide an implementation of the getTotalWeight function.
+
+15) Develop test code to test the addEggs function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addEggs function. Use the assert function in your test code.
