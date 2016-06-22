@@ -97,7 +97,7 @@ int main() {
 
 ## Video
 
-* [CS 1: The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)
+* [The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)
 
 ## Additional Reading
 
