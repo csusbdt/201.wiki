@@ -13,7 +13,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 * Create a free Cloud9 account.
 * Create a Cloud9 workspace named cse201 using the C/C++ project type.
-* Share your cse201 workspace with the teaching assistant and me. My Cloud9 id is _csusbdt_ and the teaching assistant's id is _markswoope_.
+* Share your cse201 workspace with the teaching assistant and the instructor. Their Cloud9 id's can be found in the course syllabus.
 
 ## Read about Computer Science and Write your First Program
 
@@ -83,7 +83,7 @@ Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test t
 
 ## Submit Your Work
 
-To complete this lab, send an email to the teaching assistant (Mark Swoope markswoope0@gmail.com) that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  The subject line of your email should be __201 Assignment: Command Line__.
+To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  You can find these email addresses in the course syllabus. The subject line of your email should be __201 Assignment: Command Line__.
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
