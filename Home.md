@@ -2,7 +2,7 @@
 
  Meeting |    Reading/Lecture<br>(study before activity) |          Activity          |   Notes    |
 :-------:|-------------------------------------------|--------------------------------|------------|
-     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | [CS 1: The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)
+     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | [Video: The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)
    |
      2   | [[Basics]]<br>[[Conditions]]              | [[A2 Conditions]]              | need video   |
      3   | [[Functions]]                             | [[A3 Functions]]               | captioned  |
