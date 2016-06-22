@@ -8,12 +8,14 @@ Lecture:             Mon 12:00 - 1:15, JB 113
 Lab A:               Mon 1:30 - 3:20, JB 358
 Lab B:               Wed 1:30 - 3:20, JB 358
 Textbook:            No textbook; free Web-based content only.
+Website:             https://github.com/csusbdt/201/wiki/
 Instructor:          Dr. David Turner
 Email:               dturner@csusb.edu
+Cloud9 Id:           csusbdt
 Office hours:        JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
 Teaching Assistant:  Mark Swoope  
 Email:               markswoope0@gmail.com
-Website:             https://github.com/csusbdt/201/wiki/
+Cloud9 Id:           markswoope
 ~~~
 
 [Grade sheet](https://docs.google.com/spreadsheets/d/1tGXwD-pucDU_PAP0pZU4pI8ShE3g5oiMyBUNXxX7Iu8/pubhtml?gid=1&single=true)
