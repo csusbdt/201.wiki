@@ -83,11 +83,13 @@ Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test t
 
 ## Submit Your Work
 
-To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  You can find these email addresses in the course syllabus. The subject line of your email should be __201 Assignment: Command Line__.
+To complete this lab, send an email to the teaching assistant that includes: your full name, a link to your Codecademy profile, and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  You can find these email addresses in the course syllabus. The subject line of your email should be __201 Assignment: Command Line__.
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
 __Submission Notes__
+
+Include your full name in the body of your email.
 
 To get the Codecademy profile link do the following.
 
