@@ -12,7 +12,7 @@ When keyboards and monitors were first used in the early days of computers, all 
 You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To get set up, do the following.
 
 * Create a free Cloud9 account.
-* Create a Cloud9 workspace named cse201 using the C/C++ project type.
+* Create a Cloud9 workspace named cse201 using the blank project type.
 * Share your cse201 workspace with the teaching assistant and the instructor. Their Cloud9 id's can be found in the course syllabus.
 
 ## Read about Computer Science and Write your First Program
