@@ -3,8 +3,8 @@ Course:              CSE 201 Introduction to Computer Science I
 School:              CSUSB
 Quarter:             Summer 2016
 Prerequisites:       Some exposure to programming
-Lecture:             Mon 12:00 - 1:15, JB 113
-                     Wed 12:00 - 1:15, JB 113
+Lecture:             Mon 12:00 - 1:15, JB 262
+                     Wed 12:00 - 1:15, JB 262
 Lab A:               Mon 1:30 - 3:20, JB 358
 Lab B:               Wed 1:30 - 3:20, JB 358
 Textbook:            No textbook; free Web-based content only.
