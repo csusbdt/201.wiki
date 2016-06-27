@@ -1,6 +1,6 @@
 ## CSE 201 Intro to Computer Science I
 
- Meeting |    Reading/Lecture<br>(study before activity) |          Activity          |   Notes    |
+ Meeting |    Reading/Lecture<br>(study before activity) |          Activity          |  Lectures  |
 :-------:|-------------------------------------------|--------------------------------|------------|
      1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | [Video: The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)<br>[Video: Lecture 2](https://youtu.be/pKv6s5bx13w) |
      2   | [[Basics]]<br>[[Conditions]]              | [[A2 Conditions]]              |            |
