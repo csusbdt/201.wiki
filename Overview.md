@@ -95,10 +95,6 @@ int main() {
 }
 ~~~
 
-## Video
-
-* [The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)
-
 ## Additional Reading
 
 * [Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf)
