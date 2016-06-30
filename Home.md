@@ -2,14 +2,14 @@
 
  Meeting |    Reading/Lecture<br>(study before activity) |          Activity          |  Lectures  |
 :-------:|-------------------------------------------|--------------------------------|------------|
-     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]            | [Video: The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)<br>[Video: Lecture 2](https://youtu.be/pKv6s5bx13w) |
-     2   | [[Basics]]<br>[[Conditions]]              | [[A2 Conditions]]              | [Video: Lecture 3](https://youtu.be/zgqESvsiNow) |
-     3   | [[Functions]]                             | [[A3 Functions]]               |            |
-     4   | [[Loops]]<br>[[Streams]]<br>[[Constants]] | [[A4 Loops]]                   |            |
-     5   | [[Arrays]]                                | [[A5 Arrays]]                  |            |
-     6   | [[Searching]]<br>[[Sorting]]              | [[A6 Searching and Sorting]]   |            |
-     7   | [[Classes]]                               | [[A7 Classes]]                 |            |
-     8   | [[Vectors]]                               | [[A8 Vectors]]                 |            |
-     9   | [[Application Development]]               | [[A9 Application Development]] |            |
+     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]<br>due July 1 | [Video: The file system and the command line interface](https://youtu.be/UQIXuYaZXpU)<br>[Video: Lecture 2](https://youtu.be/pKv6s5bx13w) |
+     2   | [[Basics]]<br>[[Conditions]]              | [[A2 Conditions]]<br>due July 15 | [Video: Lecture 3](https://youtu.be/zgqESvsiNow) |
+     3   | [[Functions]]                             | [[A3 Functions]]<br>due July 15 |            |
+     4   | [[Loops]]<br>[[Streams]]<br>[[Constants]] | [[A4 Loops]]<br>due July 22 |            |
+     5   | [[Arrays]]                                | [[A5 Arrays]]<br>due July 29 |            |
+     6   | [[Searching]]<br>[[Sorting]]              | [[A6 Searching and Sorting]]<br>due Aug 5 |            |
+     7   | [[Classes]]                               | [[A7 Classes]]<br>due Aug 12 |
+     8   | [[Vectors]]                               | [[A8 Vectors]]<br>due Aug 19 |            |
+     9   | [[Application Development]]               | [[A9 Application Development]]<br>due Aug 26 |            |
     10   |                                           | [[A10 Final Exam]]             |            |
 
