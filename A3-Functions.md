@@ -68,12 +68,7 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 1) Any of the above or similar problems.
 
-2) Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
-~~~
-bool is_prime(int n)
-~~~
-
-3) Implement a function that determines if an integer is lucky. The function returns true if the number passed into it is divisible by 7 and not by 13; otherwise it returns false. A declaration of the function is shown below.
+2) Implement a function that determines if an integer is lucky. The function returns true if the number passed into it is divisible by 7 and not by 13; otherwise it returns false. A declaration of the function is shown below.
 ~~~
 bool isLucky(int n)
 ~~~
