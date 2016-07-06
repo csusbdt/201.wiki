@@ -20,6 +20,8 @@ int main() {
     double x;
     cin >> x; // This will extract a double from the input stream and copy into x.
 
+    char newlineChar = cin.get(); // Remove the unread new line character.
+
     cout << "Enter a line with spaces between words:" << endl;
     string s;
     getline(cin, s);  // This will extract characters until end of line or end of file and copy into s.
