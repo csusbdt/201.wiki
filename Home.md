@@ -11,5 +11,5 @@
      7   | [[Classes]]                               | [[A7 Classes]]<br>due Aug 12 |
      8   | [[Vectors]]                               | [[A8 Vectors]]<br>due Aug 19 |            |
      9   | [[Application Development]]               | [[A9 Application Development]]<br>due Aug 26 |            |
-    10   |                                           | [[A10 Final Exam]]             |            |
+    10   |                                           | [[A10 Final Exam]]<br>Aug 29/31             |            |
 
