@@ -8,8 +8,8 @@
      4   | [[Loops]]<br>[[Constants]]                | [[A4 Loops]]<br>due July 22 |            |
      5   | [[Arrays]]                                | [[A5 Arrays]]<br>due July 29 |            |
      6   | [[Searching]]<br>[[Sorting]]              | [[A6 Searching and Sorting]]<br>due Aug 5 |            |
-     7   | [[Classes]]                               | [[A7 Classes]]<br>due Aug 12 |
-     8   | [[Vectors]]                               | [[A8 Vectors]]<br>due Aug 19 |            |
-     9   | [[Application Development]]               | [[A9 Application Development]]<br>due Aug 26 |            |
-    10   |                                           | [[A10 Final Exam]]<br>Aug 29/31             |            |
+     7   | [[Classes]]                               | [[A7 Classes]]<br>due Aug 12<br>Q6: Aug 8/10 |
+     8   | [[Vectors]]                               | [[A8 Vectors]]<br>due Aug 19<br>Q7: Aug 15/17 |            |
+     9   | [[Application Development]]               | [[A9 Application Development]]<br>due Aug 26<br>Q8: Aug 22/24 |            |
+    10   |                                           | [[A10 Final Exam]]<br>Final: Aug 29/31             |            |
 
