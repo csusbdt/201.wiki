@@ -94,3 +94,51 @@ cout << 1 / 3 + 1 / 3.0;
 6) Write a C++ program that prints a random number between 75 and 125.
 
 Hint: compute 75 plus random number in [0, 50]
+
+## Answers to example quiz questions
+
+2)
+Alternative A:
+~~~
+cout << "Enter a number in [3, 12]: ";
+int i;
+cin >> i;
+if (i >= 3 &amp;&amp; i <= 12) {
+   cout << "good number" << endl;
+} else {
+   cout << "bad number" << endl;
+}
+~~~
+Alternative B:
+~~~
+cout << "Enter a number in [3, 12]: ";
+double x;
+cin >> x;
+if (x < 3.0 || x > 12) {
+   cout << "bad number" << endl;
+} else {
+   cout << "good number" << endl;
+}
+~~~
+
+
+3) Suppose that t is an integer variable. Write code that prints "cool" when t is greater than 40
+and less than or equal to 60, and prints "warm" when t is greater than 60 and less than or equal to 85. For all other values for t, print "don't go outside".
+
+4) When the following code runs, what does it print?
+
+~~~
+int n = -1;
+int k = n++ * -3;
+cout << ++n * 4 + k;
+~~~
+
+5) When the following code runs, what does it print?
+
+~~~
+cout << 1 / 3 + 1 / 3.0;
+~~~
+
+6) Write a C++ program that prints a random number between 75 and 125.
+
+Hint: compute 75 plus random number in [0, 50]
