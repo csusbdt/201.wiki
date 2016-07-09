@@ -130,3 +130,29 @@ your home directory.
 11) Suppose that you have a file named main.cpp in your home directory.  Show the Unix command to create a copy of this file named test.cpp.  The copy should go into your current directory.  Make no assumptions about the location of your current directory.
 
 12) Suppose there is a folder named lab01 in your parent directory.  Show the Unix command to create a folder named test within the lab01 folder.  Make no assumptions about your current directory.
+
+## Answers to example quiz questions
+
+1) pwd
+
+2) cd ~/sam 
+
+3) cp main.cpp ~
+
+4) ls ~/lab1
+
+5) rm ~/temp/a.out
+
+6) ls ..
+
+7) cp main.cpp test.cpp
+
+8) mv ~/main.cpp ~/lab1
+
+9) mv ~/sam/hello.cpp ~
+
+10) rm ../a.out
+
+11) cp ~/main.cpp test.cpp
+
+12) mkdir ../lab01/test
