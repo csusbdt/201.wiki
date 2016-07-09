@@ -121,9 +121,17 @@ if (x < 3.0 || x > 12) {
 }
 ~~~
 
+3)
+~~~
+if (t > 40 &amp;&amp; t <= 60) {
+   cout << "cool" << endl;
+} else if (t > 60 &amp;&amp; t <= 85) {
+   cout << "warm" << endl;
+} else {
+   cout << "don't go outside" << endl;
+}
+~~~
 
-3) Suppose that t is an integer variable. Write code that prints "cool" when t is greater than 40
-and less than or equal to 60, and prints "warm" when t is greater than 60 and less than or equal to 85. For all other values for t, print "don't go outside".
 
 4) When the following code runs, what does it print?
 
