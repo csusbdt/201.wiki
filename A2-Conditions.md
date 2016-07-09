@@ -98,6 +98,7 @@ Hint: compute 75 plus random number in [0, 50]
 ## Answers to example quiz questions
 
 2)
+
 Alternative A:
 ~~~
 cout << "Enter a number in [3, 12]: ";
@@ -132,21 +133,12 @@ if (t > 40 &amp;&amp; t <= 60) {
 }
 ~~~
 
+4) 7
 
-4) When the following code runs, what does it print?
+5) .33333
 
+6) 
 ~~~
-int n = -1;
-int k = n++ * -3;
-cout << ++n * 4 + k;
+int r = rand() % 51;
+cout << r + 75 << endl;
 ~~~
-
-5) When the following code runs, what does it print?
-
-~~~
-cout << 1 / 3 + 1 / 3.0;
-~~~
-
-6) Write a C++ program that prints a random number between 75 and 125.
-
-Hint: compute 75 plus random number in [0, 50]
