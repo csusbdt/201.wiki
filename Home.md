@@ -4,7 +4,7 @@
 :-------:|-------------------------------------------|--------------------------------|------------------|
      1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]<br>due July 1 | [Video: Lecture 1](https://youtu.be/UQIXuYaZXpU)<br>[Video: Lecture 2](https://youtu.be/pKv6s5bx13w) |
      2   | [[Basics]]<br>[[Conditions]]<br>[[Streams]] | [[A2 Conditions]]<br>due July 15 | [Video: Lecture 3](https://youtu.be/zgqESvsiNow)<br>[Video: Lecture 4](https://youtu.be/6BZ1qKHLMpY) |
-     3   | [[Functions]]                             | [[A3 Functions]]<br>due July 15<br>Q2: Jul 11/13 | [Video: lecture 5](https://youtu.be/rmsoDfJZn4M) |
+     3   | [[Functions]]                             | [[A3 Functions]]<br>due July 15<br>Q2: Jul 11/13 | [Video: lecture 5](https://youtu.be/rmsoDfJZn4M)<br>[Video: lecture 6](https://youtu.be/AIK4E0tQgDo) |
      4   | [[Loops]]<br>[[Constants]]                | [[A4 Loops]]<br>due July 22<br>Q3: Jul 18/20 |            |
      5   | [[Arrays]]                                | [[A5 Arrays]]<br>due July 29<br>Q4: Jul 25/27 |            |
      6   | [[Searching]]<br>[[Sorting]]              | [[A6 Searching and Sorting]]<br>due Aug 5<br>Q5: Aug 1/3 |            |
