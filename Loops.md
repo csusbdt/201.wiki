@@ -7,20 +7,55 @@
 * while loop
 * do while loop
 * for loop
+* continue statements
+* break statements inside loops
 
-Example of a range-based for loop:
+The following program prints "Hello" vertically in the console window.
+It is an example of a range-based for loop.
+
 ~~~
 #include <iostream>
 
 using namespace std;
 
 int main() {
-    string s = "This is it.";
+    string s = "Hello";
     for (char c : s) {
         cout << c << endl;
     }
 }
 ~~~
 
-* continue statements
-* break statements inside loops
+Here is a program with the same behavior as the previous one but written with a traditional for loop.
+~~~
+int main() {
+    string s = "Hello";
+    for (int i = 0; i < s.size(); ++i) {
+        cout << s[i] << endl;
+    }
+}
+~~~
+
+Here is a program with the same behavior as the previous but written with a while loop.
+~~~
+int main() {
+    string s = "Hello";
+    int i = 0;
+    while (i < s.size()) {
+        cout << s[i] << endl;
+        ++i;
+    }
+}
+~~~
+
+Here is a program with the same behavior as the previous but written with a do-while loop.
+~~~
+int main() {
+    string s = "Hello";
+    int i = 0;
+    do {
+        cout << s[i] << endl;
+        ++i;
+    } while (i < s.size());
+}
+~~~
