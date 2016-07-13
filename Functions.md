@@ -74,6 +74,7 @@ int main() {
     int x = 4;
     doubleIt(x);
     cout << x;   // bad: prints 4 
+}
 ~~~
 
 In the above code, the statement inside doubleIt has no effect on the variable _x_ in the calling code because it operates on a copy of that variable.  Contrast this with the following.
@@ -89,6 +90,7 @@ int main() {
     int x = 4;
     doubleIt(x);
     cout << x;   // good: prints 8
+}
 ~~~
 
 In the above code, the statement inside doubleIt operates on the same memory as the variable _x_ used in the calling code.
