@@ -11,7 +11,7 @@
 * break statements inside loops
 
 The following program prints "Hello" vertically in the console window.
-It is an example of a range-based for loop.
+It is an example of a range-based _for_ loop.
 
 ~~~
 #include <iostream>
@@ -26,7 +26,7 @@ int main() {
 }
 ~~~
 
-Here is a program with the same behavior as the previous one but written with a traditional for loop.
+Here is a program with the same behavior as the previous one but written with a traditional _for_ loop.
 ~~~
 int main() {
     string s = "Hello";
@@ -36,7 +36,7 @@ int main() {
 }
 ~~~
 
-Here is a program with the same behavior as the previous but written with a while loop.
+Here is a program with the same behavior as the previous but written with a _while_ loop.
 ~~~
 int main() {
     string s = "Hello";
