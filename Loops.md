@@ -59,3 +59,5 @@ int main() {
     } while (i < s.size());
 }
 ~~~
+
+A loop written as a _while_ loop and always be rewritten using a _for_ loop and vice versa.
