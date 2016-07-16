@@ -153,14 +153,22 @@ int a[] = { -1 };
 assert(minValue(a, 1) == -1);
 ~~~
 
-6) Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+6) 
 ~~~
-int maximum(int a[], int numberOfElements)
+int maxValue = a[0];
+for (int i = 1; i < numberOfElements; ++i) {
+    if (a[i] > maxValue) maxValue = a[i];
+}
+return maxValue;
 ~~~
 
-7) Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
+7) 
 ~~~
-int countOccurrences(int a[], int len, int k)
+int occurrences = 0;
+for (int i = 0; i < numberOfElements; ++i) {
+    if (a[i] == k) ++occurrences;
+}
+return occurrences;
 ~~~
 
 8) Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
