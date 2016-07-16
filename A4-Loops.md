@@ -145,6 +145,25 @@ for (int i = 0; i < 220; ++i) {
 }
 ~~~
 
-7) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
+7) 
+~~~
+int sum = 0;
+for (int i = 100; i <= n; ++i) {
+    sum += i;
+}
+cout << sum;
+~~~
 
 8) Implement the guess-the-number game.
+~~~
+int number = 1008;
+cout << "What is the number? " 
+while (true) {
+    int guess;
+    cin >> guess;
+    if (guess < 1008) cout << "Too small. Try again: ";
+    if (guess > 1008) cout << "Too big. Try again: ";
+    else break;
+}
+cout << "You got it!" << endl;
+~~~
