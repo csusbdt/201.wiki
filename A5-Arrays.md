@@ -127,3 +127,69 @@ bool isLucky(int a[], int len)
 ~~~
 int total(int a[100][100])
 ~~~
+
+
+
+
+
+
+
+## Answers to example quiz questions
+
+2) 
+~~~
+int count = 0;
+for (int r = 0; r < 100; ++r) {
+    for (int c = 0; c < 100; ++c) {
+        if (a[r][c] < 0) ++count;
+    }
+}
+return count;
+~~~
+
+3) 
+~~~
+int a[] = { -1 };
+assert(minValue(a, 1) == -1);
+~~~
+
+6) Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+~~~
+int maximum(int a[], int numberOfElements)
+~~~
+
+7) Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
+~~~
+int countOccurrences(int a[], int len, int k)
+~~~
+
+8) Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
+~~~
+bool isAllZeros(int a[50][100])
+~~~
+
+9) Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
+~~~
+bool areIdentical(int a[], int b[], int len)
+~~~
+
+11) Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+~~~
+bool isStrictlyIncreasing(int a[], int len)
+~~~
+
+11) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isLucky(int a[], int len)
+~~~
+
+12) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least more 7's than 13's; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isLucky(int a[], int len)
+~~~
+
+13) Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
+
+~~~
+int total(int a[100][100])
+~~~
