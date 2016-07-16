@@ -124,3 +124,27 @@ cout << i;
 7) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
 
 8) Implement the guess-the-number game.
+
+
+
+
+
+
+## Answers to example quiz questions
+
+1) 410
+2) 132
+3) -1
+4) 904
+5) 2
+
+6) 
+~~~
+for (int i = 0; i < 220; ++i) {
+    cout << rand() % 200;
+}
+~~~
+
+7) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
+
+8) Implement the guess-the-number game.
