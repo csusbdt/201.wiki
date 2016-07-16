@@ -173,17 +173,28 @@ return occurrences;
 
 8) Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
 ~~~
-bool isAllZeros(int a[50][100])
+for (int r = 0; r < 50; ++r) {
+    for (int c = 0; c < 100; ++c) {
+        if (a[r][c] != 0) return false;
+    }
+}
+return true;
 ~~~
 
-9) Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
+9) 
 ~~~
-bool areIdentical(int a[], int b[], int len)
+for (int i = 0; i < len; ++i) {
+    if (a[i] != b[i]) return false;
+}
+return true;
 ~~~
 
-11) Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+11) 
 ~~~
-bool isStrictlyIncreasing(int a[], int len)
+for (int i = 0; i < len - 1; ++i ) {
+    if (a[i] >= a[i + 1]) return false;
+}
+return true;
 ~~~
 
 11) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
