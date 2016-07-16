@@ -201,13 +201,25 @@ for (int i = 0; i < len; ++i ) {
 return foundSeven;
 ~~~
 
-10) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least more 7's than 13's; otherwise it returns false. A declaration of the function is shown below.
+10) 
 ~~~
-bool isLucky(int a[], int len)
+int sevens = 0;
+int thirteens = 0;
+for (int i = 0; i < len; ++i ) {
+    if (a[i] == 7) ++sevens;
+    if (a[i] == 13) ++thirteens;
+}
+return sevens > thirteens;
 ~~~
 
-11) Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
-
+11)
 ~~~
 int total(int a[100][100])
+int sum = 0;
+for (int r = 0; r < 100; ++r) {
+    for (int c = 0; c < 100; ++c) {
+        sum += a[r][c];
+    }
+}
+return sum;
 ~~~
