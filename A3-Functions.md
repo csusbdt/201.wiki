@@ -52,7 +52,7 @@ As part of your solution, define a function named _initials_, which takes 2 argu
 
 Because the function arguments don't need to be changed and are complex data types, you should pass them into the function as const references.
 
-Hint: use the _substr_ function of the string data type.
+Hint: use the _substr_ function or the index operator of the string data type.
 
 ## Exercise 5: Random integer function (10 points)
 
