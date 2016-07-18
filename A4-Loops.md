@@ -69,7 +69,9 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 
 ## Example quiz questions
 
-1) When the following code runs, what does it print?
+1) Any problem from the above exercises.
+
+2) When the following code runs, what does it print?
 
 ~~~
 int i = 3;
@@ -79,7 +81,7 @@ while (i < 27) {
 }
 ~~~
 
-2) When the following code runs, what does it print?
+3) When the following code runs, what does it print?
 
 ~~~
 int n = 10;
@@ -89,7 +91,7 @@ for (int i = 0; i < 40; ++i) {
 cout << n + 2;
 ~~~
 
-3) When the following code runs, what does it print?
+4) When the following code runs, what does it print?
 
 ~~~
 int i = 5;
@@ -99,7 +101,7 @@ while (i > 0) {
 cout << i;
 ~~~
 
-4) When the following code runs, what does it print?
+5) When the following code runs, what does it print?
 
 ~~~
 int i = 4;
@@ -109,7 +111,7 @@ for (int k = 0; k < 300; ++k) {
 cout << i;
 ~~~
 
-5) When the following code runs, what does it print?
+6) When the following code runs, what does it print?
 
 ~~~
 int i = 66;
@@ -119,11 +121,11 @@ while (i > 3) {
 cout << i;
 ~~~
 
-6) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
+7) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
 
-7) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
+8) Write code that computes the sum of integers 100 through n, inclusive, where n is an integer greater than 100.  In other words, compute 100 + 101 + ... + n.  Print the sum that you compute.
 
-8) Implement the guess-the-number game.
+9) Implement the guess-the-number game.
 
 
 
@@ -132,20 +134,20 @@ cout << i;
 
 ## Answers to example quiz questions
 
-1) 410
-2) 132
-3) -1
-4) 904
-5) 2
+2) 410
+3) 132
+4) -1
+5) 904
+6) 2
 
-6) 
+7) 
 ~~~
 for (int i = 0; i < 220; ++i) {
     cout << rand() % 200;
 }
 ~~~
 
-7) 
+8) 
 ~~~
 int sum = 0;
 for (int i = 100; i <= n; ++i) {
@@ -154,7 +156,7 @@ for (int i = 100; i <= n; ++i) {
 cout << sum;
 ~~~
 
-8) Implement the guess-the-number game.
+9) Implement the guess-the-number game.
 ~~~
 int number = 1008;
 cout << "What is the number? " 
