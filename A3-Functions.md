@@ -77,5 +77,5 @@ bool isLucky(int n)
 
 2)
 ~~~
-return (n % 7 == 0) &amp;&amp; (n % 13 != 0);
+return (n % 7 == 0) && (n % 13 != 0);
 ~~~
