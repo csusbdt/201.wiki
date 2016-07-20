@@ -146,7 +146,7 @@ int r = rand() % 51;
 cout << r + 75 << endl;
 ~~~
 
-7) Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print ""
+7) 
 ~~~
 cout << "temperature: " << endl;
 double t;
