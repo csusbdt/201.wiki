@@ -30,7 +30,7 @@ Write a C++ program that prompts the user for a temperature value. The program s
 
 Hint: use an _if-else_ statement
 
-## Exercise 5: Boolean expressions (10 points)
+## Exercise 5: Boolean expressions (10 points) OMIT THIS PROBLEM IN FALL QUARTER
 
 Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print "Let's not go out today."
 
@@ -95,6 +95,9 @@ cout << 1 / 3 + 1 / 3.0;
 
 Hint: compute 75 plus random number in [0, 50]
 
+7) Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print "Let's not go out today."
+
+
 ## Answers to example quiz questions
 
 2)
@@ -141,4 +144,14 @@ if (t > 40 &amp;&amp; t <= 60) {
 ~~~
 int r = rand() % 51;
 cout << r + 75 << endl;
+~~~
+
+7) Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print ""
+~~~
+cout << "temperature: " << endl;
+double t;
+cin >> t;
+if (t < 50 || t > 90) {
+    cout << "Let's not go out today." << endl;
+}
 ~~~
