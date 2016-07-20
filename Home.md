@@ -2,7 +2,7 @@
 
  Meeting |    Reading/Lecture<br>(study before activity) |          Activity          |  Lecture videos  |
 :-------:|-------------------------------------------|--------------------------------|------------------|
-     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]<br>due July 1 | Lecture 1](https://youtu.be/UQIXuYaZXpU)<br>[Lecture 2](https://youtu.be/pKv6s5bx13w) |
+     1   | [[Syllabus: Summer 2016]]<br>[[Overview]] | [[A1 Command Line]]<br>due July 1 | [Lecture 1](https://youtu.be/UQIXuYaZXpU)<br>[Lecture 2](https://youtu.be/pKv6s5bx13w) |
      2   | [[Basics]]<br>[[Conditions]]<br>[[Streams]] | [[A2 Conditions]]<br>due July 15 | [Lecture 3](https://youtu.be/zgqESvsiNow)<br>[Lecture 4](https://youtu.be/6BZ1qKHLMpY) |
      3   | [[Functions]]                             | [[A3 Functions]]<br>due July 15<br>Q2: Jul 11/13 | [Lecture 5](https://youtu.be/rmsoDfJZn4M)<br>[Lecture 6](https://youtu.be/AIK4E0tQgDo) stop at 12m47s<br>[Lecture 7a](https://youtu.be/AyZHrYUKoww) |
      4   | [[Loops]]<br>[[Constants]]                | [[A4 Loops]]<br>due July 22<br>Q3: Jul 18/20 | [Lecture 6](https://youtu.be/AIK4E0tQgDo?t=12m47s) start at 12m47s<br>[Lecture 7b](https://youtu.be/Vnig5VdORFA)<br>[Lecture 8a](https://youtu.be/G3JoS7iaj68) |            |
