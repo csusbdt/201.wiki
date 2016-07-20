@@ -134,7 +134,7 @@ cout << i;
 
 ## Answers to example quiz questions
 
-2) 410
+2) 4 10
 
 3) 132
 
