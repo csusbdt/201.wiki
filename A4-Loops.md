@@ -135,9 +135,13 @@ cout << i;
 ## Answers to example quiz questions
 
 2) 410
+
 3) 132
+
 4) -1
+
 5) 904
+
 6) 2
 
 7) 
