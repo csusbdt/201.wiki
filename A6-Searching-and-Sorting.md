@@ -79,3 +79,41 @@ int binarySearch(int a[], int size, int k)
 ~~~
 void mysort(int a[], int len)
 ~~~
+
+
+
+
+
+
+## Answers to example quiz questions
+
+1) 
+~~~
+for (int i = 0; i < size; ++i)  {
+    if (a[i] == k) return i;
+}
+return -1;
+~~~
+
+2)
+~~~
+int s = 0;
+int e = size - 1;
+while (s <= e) {
+    int m = (s + e) / 2;
+    if (k < a[m]) e = m - 1;
+    else if (k > a[m]) s = m + 1;
+    else return m;
+}
+return -1;
+~~~
+
+3) Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search, where the integers in _a_ form a __decreasing__ sequence. The function signature is given below. The function returns the position of _k_ in _a_, otherwise it returns -1.  Do not use the search function available in the C++ standard library.
+~~~
+int binarySearch(int a[], int size, int k)
+~~~
+
+4) Write a function called _mysort_ that rearranges elements of an array _a_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value. Do not use a predefined sort routine from the C++ standard library.  Figure 6 shows the function declaration. The first argument of the function _a_ is the array and the second argument _len_ is the number of values in the array.
+~~~
+void mysort(int a[], int len)
+~~~
