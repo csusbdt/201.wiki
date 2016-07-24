@@ -126,16 +126,6 @@ Write a function called isStrictlyIncreasing that checks whether a vector of int
 bool isStrictlyIncreasing(const vector<int> & v)
 ~~~
 
-
-
-
-
-
-
-
-
-
-
 ## Answers to example quiz questions
 
 4) 
