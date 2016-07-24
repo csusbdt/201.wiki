@@ -164,3 +164,110 @@ The UML class diagram for the _EggCarton_ class is shown below. Instances of thi
 14) Provide an implementation of the getTotalWeight function.
 
 15) Develop test code to test the addEggs function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addEggs function. Use the assert function in your test code.
+
+
+
+
+
+
+
+
+
+
+
+## Answers to example quiz questions
+
+__Number Class__
+~~~
++---------------------------------------------------+
+|                                                   |
+| + Number(n : int)                                 |
+| + setValue(n : int)                               |
+| + isPrime() : bool                                |
+|                                                   |
++---------------------------------------------------+
+~~~
+
+1) `this->n = n;`
+
+2) `this->n = n;`
+
+3) 
+~~~
+for (int i = 2; i < n; ++i) {
+    if (n % i == 0) return false;
+}
+return true;
+~~~
+
+4) 
+~~~
+Number p(7);
+Number q(9);
+assert(p.isPrime());
+assert(!q.isPrime());
+~~~
+
+__BeanJar Class__
+
+The declaration of the BeanJar class is given below.  Instances of the BeanJar class represent bean jars of varying capacity.  The member variable _maxBeans_ represents the capacity of the jar.  The member variable _beans_ represents the current number of beans in the jar, which must be less than or equal to _maxBeans_.  The class provides functions to add beans, remove all beans, and get the number of beans that are currently in the bean jar.  The functions to add beans returns a boolean value that indicates whether the operation succeeded or failed.  When the addBeans function fails, the number of beans in the jar will not have been changed. For example, if a bean jar has a capacity of 10 beans and there are 9 beans currently in the jar, then `addBeans(2)` will return false and the number of beans in the jar will remain at 9.  The _removeAllBeans_ function simply sets the number of beans in the jar to zero.
+
+~~~
+class BeanJar {
+public:
+    BeanJar(int maxBeans, int beans);
+    int getBeans() const;
+    bool addBeans(int beans); 
+    void removeAllBeans(); 
+
+private:
+    int maxBeans;
+    int beans;
+};
+~~~
+
+5) Draw the UML class diagram for the BeanJar class.
+
+6) Provide an implementation of the BeanJar constructor.
+
+7) Provide an implementation of the getBeans function.
+
+8) Provide an implementation of the removeAllBeans function.
+
+9) Provide an implementation of the addBeans function.
+
+10) Develop test code to test the addBeans function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addBeans function. Use the assert function in your test code.
+
+__Egg Carton Class__
+
+The UML class diagram for the _EggCarton_ class is shown below. Instances of this class represent egg cartons that can hold up to 12 eggs. The class constructor takes two arguments: the initial number of eggs that will be in the carton and the weight in grams of each egg.  The class provides functions to get eggs, add eggs and get the total weight. The _getEggs_ function returns the number of eggs in the carton.  The _addEggs_ function increases the number of eggs in the carton by the amount passed in as an argument to the function. If the number of eggs would exceed 12, the addEggs function will not change the number of eggs in the carton and will return false to indicate that the operation did not succeed. If the number of eggs would remain less than or equal to 12, then the addEggs functions adds those eggs to the carton and returns true to indicate a successful operation. The _getTotalWeight_ function returns the total weight of the eggs in the carton, which is the product of grams per egg and the number of eggs in the carton.
+
+~~~
++----------------------------------------------------------------+
+|                                                                |
+|                           EggCarton                            |
+|                                                                |
++----------------------------------------------------------------+
+|                                                                |
+| - eggs : int                                                   |
+| - gramsPerEgg : double                                         |
+|                                                                |
++----------------------------------------------------------------+
+|                                                                |
+| + EggCarton(eggs : int, gramsPerEgg : double)                  |
+| + getEggs() : int                                              |
+| + addEggs(eggs : int) : bool                                   |
+| + getTotalWeight() : double                                    |
+|                                                                |
++----------------------------------------------------------------+
+~~~
+
+11) Provide an implementation of the EggCarton constructor.
+
+12) Provide an implementation of the getEggs function.
+
+13) Provide an implementation of the addEggs function.
+
+14) Provide an implementation of the getTotalWeight function.
+
+15) Develop test code to test the addEggs function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addEggs function. Use the assert function in your test code.
