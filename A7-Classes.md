@@ -177,17 +177,6 @@ The UML class diagram for the _EggCarton_ class is shown below. Instances of thi
 
 ## Answers to example quiz questions
 
-__Number Class__
-~~~
-+---------------------------------------------------+
-|                                                   |
-| + Number(n : int)                                 |
-| + setValue(n : int)                               |
-| + isPrime() : bool                                |
-|                                                   |
-+---------------------------------------------------+
-~~~
-
 1) `this->n = n;`
 
 2) `this->n = n;`
@@ -208,35 +197,51 @@ assert(p.isPrime());
 assert(!q.isPrime());
 ~~~
 
-__BeanJar Class__
-
-The declaration of the BeanJar class is given below.  Instances of the BeanJar class represent bean jars of varying capacity.  The member variable _maxBeans_ represents the capacity of the jar.  The member variable _beans_ represents the current number of beans in the jar, which must be less than or equal to _maxBeans_.  The class provides functions to add beans, remove all beans, and get the number of beans that are currently in the bean jar.  The functions to add beans returns a boolean value that indicates whether the operation succeeded or failed.  When the addBeans function fails, the number of beans in the jar will not have been changed. For example, if a bean jar has a capacity of 10 beans and there are 9 beans currently in the jar, then `addBeans(2)` will return false and the number of beans in the jar will remain at 9.  The _removeAllBeans_ function simply sets the number of beans in the jar to zero.
-
+5) 
 ~~~
-class BeanJar {
-public:
-    BeanJar(int maxBeans, int beans);
-    int getBeans() const;
-    bool addBeans(int beans); 
-    void removeAllBeans(); 
-
-private:
-    int maxBeans;
-    int beans;
-};
++----------------------------------------------------------------+
+|                                                                |
+|                            BeanJar                             |
+|                                                                |
++----------------------------------------------------------------+
+|                                                                |
+| - maxBeans : int                                               |
+| - beans : int                                                  |
+|                                                                |
++----------------------------------------------------------------+
+|                                                                |
+| + BeanJar(maxBeans : int, beans : int)                         |
+| + getBeans() : int                                             |
+| + addBeans(beans : int) : bool                                 |
+| + removeAllBeans()                                             |
+|                                                                |
++----------------------------------------------------------------+
 ~~~
 
-5) Draw the UML class diagram for the BeanJar class.
+6) 
+~~~
+this->maxBeans = maxBeans;
+this->beans = beans;
+~~~
 
-6) Provide an implementation of the BeanJar constructor.
+7) `return beans;`
 
-7) Provide an implementation of the getBeans function.
+8) `beans = 0;`
 
-8) Provide an implementation of the removeAllBeans function.
+9) 
+~~~
+if (this->beans + beans > maxBeans) return false;
+this->beans += beans;
+~~~
 
-9) Provide an implementation of the addBeans function.
+10) 
+~~~
+BeanJar jar(10, 5);
+assert(jar.addBeans(4));
+assert(!jar.addBeans(4));
+~~~
 
-10) Develop test code to test the addBeans function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addBeans function. Use the assert function in your test code.
+
 
 __Egg Carton Class__
 
