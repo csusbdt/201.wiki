@@ -126,3 +126,74 @@ Write a function called isStrictlyIncreasing that checks whether a vector of int
 bool isStrictlyIncreasing(const vector<int> & v)
 ~~~
 
+
+
+
+
+
+
+
+
+
+
+## Answers to example quiz questions
+
+4) 
+~~~
+for (int i = 0; i < v.size(); ++i) {
+    if (v[i] == 0) v[i] = 1;
+    if (v[i] == 13) v[i] = 7;
+}    
+~~~
+
+5) 
+~~~
+for (int i = 0; i < w.size(); ++i) {
+    v.push_back(w[i]);
+}
+~~~
+
+6) Write test code that tests the function you implemented in the previous problem. The test code should use assertions.
+~~~
+vector<int> a;
+vector<int> b;
+a.push_back
+
+7) Vector insertion
+
+Suppose a vector _v_ contains a sequence of integers ordered from lowest to highest. For example, _v_ might contain the values 3, 6, 7, 12. Write a function called insert that takes this vector _v_ as a first argument and an integer _k_ as the second argument. The function inserts _k_ into the vector so that it preserves the order of elements. For example, if _v_ were (3, 6, 7, 12) and _k_ were 5, then after calling the function, _v_ would be (3, 5, 6, 7, 12). In your implementation of insert, do not use the insert function of the vector class (v.insert).
+
+8) Write test code that tests the function you implemented in the previous problem. The test code should use assertions.
+
+9) Counting occurrences
+
+Implement the function countOccurrences whose declaration appears below. The first argument of the function is a vector _v_ of integers and the second argument is an integer _k_. The function returns the number of times _k_ occurs in _v_.
+
+~~~
+int countOccurrences(const vector<int> & v, int k)
+~~~
+
+10) Identical Vectors 
+
+Write a function that checks whether two vectors are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two vectors are identical; otherwise it returns false.
+
+~~~
+bool areIdentical(const vector<int> & a, const vector<int> & b)
+~~~
+
+11) Unlucky Vectors
+
+Implement a function that determines if the unlucky number 13 appears in a vector. The function returns true if 13 appears in the vector at least once; otherwise it returns false.  A declaration of the function is as follows.
+
+~~~
+bool isUnlucky(vector<int> & v)
+~~~
+
+12) Ordered Vectors
+
+Write a function called isStrictlyIncreasing that checks whether a vector of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+
+~~~
+bool isStrictlyIncreasing(const vector<int> & v)
+~~~
+
