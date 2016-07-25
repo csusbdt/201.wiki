@@ -23,10 +23,10 @@ Write test code that thoroughly tests your function. Express your tests using as
 ## Exercise 3: Sorting (10 points)
 
 ~~~
-void mysort(vector<int> & v);
+void mysort(int a[], int len);
 ~~~
 
-Write a function called mysort that rearranges elements of a vector v so that they form an increasing sequence of values. Allow for different vector positions to contain the same value.
+Write a function called mysort that rearranges elements of an array _a_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value.
 
 Develop your own sorting algorithm; do not use a predefined sort routine from the standard library.
 
@@ -38,12 +38,12 @@ Write code that thoroughly tests your function. Express your tests using asserti
 
 For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
-In slow.cpp, generate a random vector of size 200,000 and pass it to your sorting algorithm. Run the program and observe that it never ends. Press CTRL C to terminate the process.
+In slow.cpp, generate a random array of size 200,000 and pass it to your sorting algorithm. Run the program and observe that it never ends. Press CTRL C to terminate the process.
 
-In fast.cpp, generate a random vector of size 200,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on a vector v.
+In fast.cpp, generate a random array of size 200,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on an array _a_ or size 200,000.
 
 ~~~
-sort(v.begin(), v.end());
+sort(a, a + 200000);
 ~~~
 
 If the above line fails to compile, you may need to include the algorithm header as follows.
