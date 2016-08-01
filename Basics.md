@@ -182,3 +182,8 @@ See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/) for o
 
 [1]: http://www.cplusplus.com/doc/tutorial/variables/
 [2]: http://www.cplusplus.com/doc/tutorial/operators/
+
+## Optional Videos
+
+* [2016-06-29](https://youtu.be/zgqESvsiNow)
+* [2016-07-06](https://youtu.be/6BZ1qKHLMpY)
