@@ -146,3 +146,6 @@ Forward declarations are sometimes necessary and they also increase the options 
 ## Optional Videos
 
 * [C++ functions for beginners, May 10, 2016](https://youtu.be/JOCfoSenyyQ)
+* [2016-07-11](https://youtu.be/rmsoDfJZn4M)
+* [2016-07-13](https://youtu.be/AIK4E0tQgDo) stop at 12m47s
+* [2016-07-18 part A](https://youtu.be/AyZHrYUKoww)
