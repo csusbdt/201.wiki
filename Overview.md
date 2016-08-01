@@ -103,5 +103,5 @@ int main() {
 
 ## Videos
 
-* [2016-09-22](https://youtu.be/UQIXuYaZXpU)
-* [2016-09-27](https://youtu.be/pKv6s5bx13w)
+* [2016-06-22](https://youtu.be/UQIXuYaZXpU)
+* [2016-06-27](https://youtu.be/pKv6s5bx13w)
