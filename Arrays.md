@@ -71,11 +71,13 @@ int main() {
 }
 ~~~
 
-## Lecture
-
-[C++ arrays for beginners, May 12, 2016](https://youtu.be/UQbp8hroVjI)
-
 ## Additional reading
 
-[Arrays](http://www.cplusplus.com/doc/tutorial/arrays/)
+* [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/)
 
+## Optional Videos
+
+* [C++ arrays for beginners, May 12, 2016](https://youtu.be/UQbp8hroVjI)
+* [Lecture 8b](https://youtu.be/ZwYwUAah4bk)
+* [Lecture 10](https://youtu.be/54Fy792Mtfs)
+* [Lecture 11](https://youtu.be/q37HRp5YusE)
