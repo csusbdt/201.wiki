@@ -143,8 +143,8 @@ return count;
 
 3) 
 ~~~
-int a[] = { -1 };
-assert(minValue(a, 1) == -1);
+int a[] = { 3 };
+assert(minValue(a, 1) == 3);
 ~~~
 
 4) 
