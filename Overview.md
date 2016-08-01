@@ -101,7 +101,7 @@ int main() {
 * [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)
 * [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
 
-## Videos
+## Optional Videos
 
 * [2016-06-22](https://youtu.be/UQIXuYaZXpU)
 * [2016-06-27](https://youtu.be/pKv6s5bx13w)
