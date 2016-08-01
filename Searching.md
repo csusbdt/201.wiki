@@ -41,6 +41,7 @@ int binarySearch(int a[], int n, int k) {
 }
 ~~~
 
-## Lecture
+## Optional Videos
 
 * [Linear and binary search in C++](https://youtu.be/IYzrKnOnp58)
+* [Lecture 9a](https://youtu.be/PTl3A0YmFuc)
