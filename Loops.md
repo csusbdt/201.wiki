@@ -61,3 +61,10 @@ int main() {
 ~~~
 
 A loop written as a _while_ loop and always be rewritten using a _for_ loop and vice versa.
+
+## Optional Videos
+
+* [Lecture 6](https://youtu.be/AIK4E0tQgDo?t=12m47s) start at 12m47s
+* [Lecture 7b](https://youtu.be/Vnig5VdORFA)
+* [Lecture 8a](https://youtu.be/G3JoS7iaj68)
+* [Lecture 9b](https://youtu.be/auTa7XgDmAI)
