@@ -1,7 +1,3 @@
-## Reading
-
-[Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
-
 ## Loops
 
 * while loop
@@ -61,6 +57,10 @@ int main() {
 ~~~
 
 A loop written as a _while_ loop and always be rewritten using a _for_ loop and vice versa.
+
+## Additional Reading
+
+[Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
 
 ## Optional Videos
 
