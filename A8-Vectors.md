@@ -126,6 +126,20 @@ Write a function called isStrictlyIncreasing that checks whether a vector of int
 bool isStrictlyIncreasing(const vector<int> & v)
 ~~~
 
+13) Revealing logic errors
+
+The function minValue given below is supposed to return the largest value that appears in a vector; however, there is a logic error in the code. Write test code that exposes the error.  Your test code should use the assert function to terminate the program.
+~~~
+int maxValue(int a[], int len) {
+    int largest = 0;
+    for (int i = 0; i < len, ++i) {
+        If (a[i] > largest) largest = a[i];
+    }
+    return smallest;
+}
+~~~
+
+
 ## Answers to example quiz questions
 
 4) 
