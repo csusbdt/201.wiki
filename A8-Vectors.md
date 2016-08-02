@@ -234,5 +234,5 @@ return true;
 ~~~
 vector<int> v;
 v.push_back(-1);
-assert(maxValue(a) == -1);
+assert(maxValue(v) == -1);
 ~~~
