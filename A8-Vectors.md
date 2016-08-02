@@ -130,12 +130,12 @@ bool isStrictlyIncreasing(const vector<int> & v)
 
 The function minValue given below is supposed to return the largest value that appears in a vector; however, there is a logic error in the code. Write test code that exposes the error.  Your test code should use the assert function to terminate the program.
 ~~~
-int maxValue(int a[], int len) {
+int maxValue(vector<int> v) {
     int largest = 0;
     for (int i = 0; i < len, ++i) {
-        If (a[i] > largest) largest = a[i];
+        If (v[i] > largest) largest = v[i];
     }
-    return smallest;
+    return largest;
 }
 ~~~
 
@@ -230,3 +230,9 @@ for (int i = 0; i < v.size() - 1; ++i) {
 return true;
 ~~~
 
+13) 
+~~~
+vector<int> v;
+v.push_back(-1);
+assert(maxValue(a) == -1);
+~~~
