@@ -45,11 +45,11 @@ int main() {
 }
 ~~~
 
-## Lecture
-
-* [CSUSB CSE 201 2016-05-16](https://www.youtube.com/watch?v=9rodd98Cr9k&t=3m4s)
-
 ## Reading
 
 * [Structs](http://www.cplusplus.com/doc/tutorial/structures/) That Web page uses the term _data structures_ to refer to the C/C++ struct feature for defining data types. In my opinion, they should not have used this term because _data structures_ is more commonly used to describe the area in computer science that studies different organizations of data.
 * [Classes I](http://www.cplusplus.com/doc/tutorial/classes/)
+
+## Optional Videos
+
+* [CSUSB CSE 201 2016-05-16](https://www.youtube.com/watch?v=9rodd98Cr9k&t=3m4s)
