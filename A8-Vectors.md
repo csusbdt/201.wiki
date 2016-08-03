@@ -128,7 +128,7 @@ bool isStrictlyIncreasing(const vector<int> & v)
 
 13) Revealing logic errors
 
-The function minValue given below is supposed to return the largest value that appears in a vector; however, there is a logic error in the code. Write test code that exposes the error.  Your test code should use the assert function to terminate the program.
+The function maxValue given below is supposed to return the largest value that appears in a vector; however, there is a logic error in the code. Write test code that exposes the error.  Your test code should use the assert function to terminate the program.
 ~~~
 int maxValue(vector<int> & v) {
     int largest = 0;
