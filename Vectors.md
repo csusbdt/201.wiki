@@ -40,7 +40,8 @@ v.pop_back();      // v = ( )
 
 There are many other functions in the vector class but _size_, _push_back_ and _pop_back_ are the most important for this course.
 
-## Lecture
+## Optional Lectures
 
 * [Vector lecture, May 4, 2016](https://www.youtube.com/watch?v=AZIiVRA-TzM&t=42m40s)
+* [Vector lecture, August 8, 2016](https://youtu.be/y9gw8MYqqr8)
 
