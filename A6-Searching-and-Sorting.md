@@ -118,7 +118,7 @@ return -1;
 
 4) 
 ~~~
-for (int i = 0; i < len - 1) {
+for (int i = 0; i < len - 1; ++i) {
     for (int j = i; j < len; ++j) {
         if (a[i] > a[j]) swap(a[i], a[j]);
     }
