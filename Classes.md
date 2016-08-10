@@ -54,3 +54,5 @@ int main() {
 
 * [CSUSB CSE 201 2016-08-08](https://youtu.be/JrOFCryRRBE)
 * [CSUSB CSE 201 2016-05-16](https://www.youtube.com/watch?v=9rodd98Cr9k&t=3m4s)
+* [CSUSB CSE 201 2016-08-10](https://youtu.be/YQTVVGVPG9A)
+
