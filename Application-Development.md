@@ -1,4 +1,4 @@
-## Lecture
+## Optional Lectures
 
 * [Unit Conversion](https://www.youtube.com/watch?v=LglVeP7GLVc&t=17m50s)
 * [Connect 4, part 1](https://www.youtube.com/watch?v=2aGCyOETjiE)
