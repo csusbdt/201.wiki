@@ -64,6 +64,7 @@ using namespace std;
 
 int main(int argc, char * args[]) {
     cout << "hello\n";
+    return 0;
 }
 ~~~
 
