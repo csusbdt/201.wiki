@@ -19,6 +19,7 @@ int main() {
     for (char c : s) {
         cout << c << endl;
     }
+    return 0;
 }
 ~~~
 
@@ -29,6 +30,7 @@ int main() {
     for (int i = 0; i < s.size(); ++i) {
         cout << s[i] << endl;
     }
+    return 0;
 }
 ~~~
 
@@ -41,6 +43,7 @@ int main() {
         cout << s[i] << endl;
         ++i;
     }
+    return 0;
 }
 ~~~
 
@@ -53,6 +56,7 @@ int main() {
         cout << s[i] << endl;
         ++i;
     } while (i < s.size());
+    return 0;
 }
 ~~~
 
