@@ -16,6 +16,7 @@ int main() {
     // Call the print function.
     print(3);
     cout << "Done." << endl;
+    return 0;
 }
 ~~~
 
@@ -41,6 +42,7 @@ double squareIt(double x) {
 int main() {
     double radius = 4.0;
     double area = pi * squareIt(radius);
+    return 0;
 }
 ~~~
 
@@ -58,6 +60,7 @@ void greet(string name = "friend") {
 int main() {
    greet("Alice"); // Prints "Hello Alice"
    greet();        // Prints "Hello friend"
+   return 0;
 }
 ~~~
 
@@ -74,6 +77,7 @@ int main() {
     int x = 4;
     doubleIt(x);
     cout << x;   // bad: prints 4 
+    return 0;
 }
 ~~~
 
@@ -90,6 +94,7 @@ int main() {
     int x = 4;
     doubleIt(x);
     cout << x;   // good: prints 8
+    return 0;
 }
 ~~~
 
@@ -106,6 +111,7 @@ void greet(const string & name) {
 
 int main() {
     greet("Bob");
+    return 0;
 }
 ~~~
 
@@ -129,6 +135,7 @@ void print(int x);
 int main() {
     // Call the print function.
     print(3);
+    return 0;
 }
 
 // Define the print function.
