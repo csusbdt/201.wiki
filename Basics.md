@@ -41,6 +41,7 @@ int main () {
 
   cout << k;  // prints 3
   cout << n;  // output undetermined
+  return 0;
 }
 ~~~
 
@@ -65,6 +66,7 @@ int main () {
 
   // Use substr(start_index, number_of_chars) to extract substrings.
   cout << s.substr(3, 0); // Prints "bo".
+  return 0;
 }
 ~~~
 
