@@ -69,6 +69,7 @@ using namespace std;
 int main() {
     // This is another example of a comment.
     cout << "Hello.\n";
+    return 0;
 }
 ~~~
 
@@ -92,6 +93,7 @@ identifiers from that namespace with _std::_  See the following.
 
 int main() {
     std::cout << "Hello.\n";
+    return 0;
 }
 ~~~
 
