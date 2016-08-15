@@ -25,6 +25,7 @@ int main() {
     cout << "Enter a line with spaces between words:" << endl;
     string s;
     getline(cin, s);  // This will extract characters until end of line or end of file and copy into s.
+    return 0;
 }
 ~~~
 
