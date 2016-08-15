@@ -28,13 +28,14 @@ Implement a rectangle class in accordance with the following UML class diagram.
 The rectangle class should be useable in the following program.  Include this program in your submitted work.
 
 ~~~
-main() {
+int main() {
     Rectangle foo(3, 4);  // Create a rectangle with width of 3 and height of 4.
     Rectangle bar(5, 5);  // Create a rectangle with width of 5 and height of 5.
     cout << "The area of rectangle foo is: " << foo.area() << endl;
     cout << "The area of rectangle bar is: " << bar.area() << endl;
     assert(foo.isSquare() == false);
     assert(bar.isSquare() == true);
+    return 0;
 }
 ~~~
 
