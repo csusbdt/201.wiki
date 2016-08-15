@@ -68,6 +68,7 @@ int main() {
             assert(a[r][c] == 0);
         }
     }
+    return 0;
 }
 ~~~
 
