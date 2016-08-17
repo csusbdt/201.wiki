@@ -27,6 +27,8 @@ int countPrimes(const vector<Number> & v);
 
 Write a function named countPrimes that takes a vector of Number class instances and returns the number of prime numbers in the the vector. Use the Number class you defined in the [[A7 Classes]] assignment. The declaration of countPrimes is given above.
 
+Note: For your code to compile, the _isPrime_ function of your Number class should be declared _const_.
+
 Use the following code for your main function.
 
 ~~~
