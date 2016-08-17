@@ -1,4 +1,6 @@
-## Example Code
+## Optional Example Code
+
+Note: learning to set up a development environment to build and test programs based on SDL2 was not covered in this course and would require a lot of research or assistance to accomplish.
 
 * [Simple SDL Example: Grid program](https://github.com/csusbdt/201-2016-spring/tree/master/experiments/grid)
 * [Introduction to the Grid program, August 15, 2016](https://youtu.be/dqCA2bPJse4)
