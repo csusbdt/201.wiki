@@ -32,7 +32,11 @@ Note: For your code to compile, the _isPrime_ function of your Number class shou
 Use the following code for your main function.
 
 ~~~
-#include <limits.h>
+#include <iostream>
+#include <vector>
+#include <cmath>
+#include <cstdlib>
+#include <ctime>
 
 int main() {
         srand(time(0));
