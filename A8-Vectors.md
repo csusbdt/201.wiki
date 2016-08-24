@@ -40,14 +40,14 @@ Use the following code for your main function.
 
 int main() {
         srand(time(0));
-        const int N = 100000;
+        const int N = 1000;
         vector<Number> v;
         for (int i = 0; i < N; ++i) {
                 int r;
-                do { r = abs(rand()) % 100 + 1; } while (r < 2); // Make sure r is not 0 or 1.
+                do { r = rand(); } while (r < 2); // Make sure r is not 0 or 1.
                 v.push_back(Number(r));
         }
-        cout    << "The percentage of primes in [2, 100] is "
+        cout    << "The percentage of primes in [2, INT_MAX] is "
                 << countPrimes(v) / (double) N 
                 << endl;
 }
