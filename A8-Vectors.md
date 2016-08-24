@@ -182,7 +182,7 @@ assert(a[2] == 3);
 7) 
 ~~~
 v.push_back(k);
-for (int i = v.size() - 1; i > 0; ++i) {
+for (int i = v.size() - 1; i > 0; --i) {
     if (v[i - 1] <= v[i]) return;
     swap(v[i - 1], v[i]);
 }
