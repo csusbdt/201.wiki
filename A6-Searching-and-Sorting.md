@@ -80,6 +80,7 @@ int binarySearch(int a[], int size, int k)
 void mysort(int a[], int len)
 ~~~
 
+<!--
 ## Answers to example quiz questions
 
 1) 
@@ -124,3 +125,4 @@ for (int i = 0; i < len - 1; ++i) {
     }
 }
 ~~~
+-->
