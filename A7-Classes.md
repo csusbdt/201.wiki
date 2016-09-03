@@ -166,7 +166,7 @@ The UML class diagram for the _EggCarton_ class is shown below. Instances of thi
 
 15) Develop test code to test the addEggs function.  Make sure the test code provides good coverage in the sense that it executes all lines of code in the addEggs function. Use the assert function in your test code.
 
-
+<!--
 ## Answers to example quiz questions
 
 1) `this->n = n;`
@@ -255,3 +255,4 @@ EggCarton carton(6, 10.0);
 assert(carton.addEggs(5));
 assert(!carton.addEggs(5));
 ~~~
+-->
