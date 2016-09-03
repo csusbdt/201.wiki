@@ -132,6 +132,7 @@ your home directory.
 
 12) Suppose there is a folder named lab01 in your parent directory.  Show the Unix command to create a folder named test within the lab01 folder.  Make no assumptions about your current directory.
 
+<!--
 ## Answers to example quiz questions
 
 1) pwd
@@ -157,3 +158,4 @@ your home directory.
 11) cp ~/main.cpp test.cpp
 
 12) mkdir ../lab01/test
+-->
