@@ -147,7 +147,7 @@ int maxValue(vector<int> & v) {
 }
 ~~~
 
-
+<!--
 ## Answers to example quiz questions
 
 4) 
@@ -241,3 +241,4 @@ vector<int> v;
 v.push_back(-1);
 assert(maxValue(v) == -1);
 ~~~
+-->
