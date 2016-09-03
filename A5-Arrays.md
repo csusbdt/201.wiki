@@ -128,6 +128,7 @@ bool isLucky(int a[], int len)
 int total(int a[100][100])
 ~~~
 
+<!--
 ## Answers to example quiz questions
 
 2) 
@@ -223,3 +224,4 @@ for (int r = 0; r < 100; ++r) {
 }
 return sum;
 ~~~
+-->
