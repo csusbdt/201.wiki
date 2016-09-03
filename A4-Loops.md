@@ -127,11 +127,7 @@ cout << i;
 
 9) Implement the guess-the-number game.
 
-
-
-
-
-
+<!--
 ## Answers to example quiz questions
 
 2) 4 10
@@ -173,3 +169,4 @@ while (true) {
 }
 cout << "You got it!" << endl;
 ~~~
+-->
