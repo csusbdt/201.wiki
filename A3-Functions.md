@@ -73,9 +73,11 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 bool isLucky(int n)
 ~~~
 
+<!--
 ## Answers to example quiz questions
 
 2)
 ~~~
 return (n % 7 == 0) && (n % 13 != 0);
 ~~~
+-->
