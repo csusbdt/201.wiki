@@ -10,5 +10,7 @@
      6   | [[Searching]]<br>[[Sorting]]                | [[A6 Searching and Sorting]] 
      7   | [[Classes]]                                 | [[A7 Classes]] 
      8   | [[Vectors]]                                 | [[A8 Vectors]] 
-     9   | [[Application Development]]                 | [[A9 Application Development]] 
+     9   | [[Application Development]]                 | [[A9 Application Development]]
+    10   | Final Exam ||
+
 
