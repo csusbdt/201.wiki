@@ -17,7 +17,7 @@ Teaching Assistants: Mark Swoope markswoope0@gmail.com, Iulia Golicova, Thakshak
 Cloud9 Id:           markswoope
 ~~~
 
-[Grade sheet](https://docs.google.com/spreadsheets/d/1tGXwD-pucDU_PAP0pZU4pI8ShE3g5oiMyBUNXxX7Iu8/pubhtml?gid=1&single=true)
+[Grade sheet](https://docs.google.com/spreadsheets/d/18vnUAfZ6iT4H9WI4OiQZSLH_-wfTi86xSu8jdsej-5M/pubhtml?gid=1&single=true)
 
 ## Course Format
 
