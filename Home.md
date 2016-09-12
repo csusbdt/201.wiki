@@ -2,7 +2,7 @@
 
  Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
-     1   | [[Syllabus: Summer 2016]]<br>[[Overview]]   | [[A1 Command Line]]
+     1   | [[Syllabus: Fall 2016]]<br>[[Overview]]     | [[A1 Command Line]]
      2   | [[Basics]]<br>[[Conditions]]<br>[[Streams]] | [[A2 Conditions]] 
      3   | [[Functions]]                               | [[A3 Functions]] 
      4   | [[Loops]]<br>[[Constants]]                  | [[A4 Loops]] 
