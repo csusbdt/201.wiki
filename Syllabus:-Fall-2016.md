@@ -24,7 +24,7 @@ Teaching Assistants: Mark Swoope         markswoope0@gmail.com
 
 The course is centered around 9 programming problem assignments.  There is an assignment for each lab except the last lab, which is used for the final exam.  During the lab, you will focus on preparing for a quiz that will be given in the next lab session.  You will also be able to work on the programming problem assignments. The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
 
-Attendance in the weekly lab sessions is required.  Attendance in the lectures is optional.
+Attendance in the weekly lab sessions is required.  Before attending the lab session, you should study the corresponding lecture and reading material, which is available on the course website.
 
 ## Course Goals
 
@@ -43,7 +43,7 @@ Attendance in the weekly lab sessions is required.  Attendance in the lectures i
 
 ## Assignments/Labs
 
-__DEADLINE:__ Lab assignments are due the Friday following the corresponding lab session.
+__DEADLINE:__ Lab assignments are due 4 days after your lab session.
 
 In this course, you will complete a sequence of assignments, which I also refer to as labs. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work on lab computers in JB 359, JB 358 and JB 360.
 
