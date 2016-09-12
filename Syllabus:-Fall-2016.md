@@ -1,20 +1,19 @@
 ~~~
 Course:              CSE 201 Introduction to Computer Science I
 School:              CSUSB
-Quarter:             Summer 2016
+Quarter:             Fall 2016
 Prerequisites:       Some exposure to programming
-Lecture:             Mon 12:00 - 1:15, JB 262
-                     Wed 12:00 - 1:15, JB 262
-Lab A:               Mon 1:30 - 3:20, JB 358
-Lab B:               Wed 1:30 - 3:20, JB 358
+Lecture:             Online
+Lab A:               Mon 1:30 - 3:20, JB 358, Iulia Golicova
+Lab B:               Wed 1:30 - 3:20, JB 358, Mark Swoope
+Lab C:               Wed 1:30 - 3:20, JB 358, Mark Swoope
+Lab D:               Wed 5:30 - 7:20, JB 358, Thakshak Gudimetla
 Textbook:            No textbook; free Web-based content only.
 Website:             https://github.com/csusbdt/201/wiki/
 Instructor:          Dr. David Turner
 Email:               dturner@csusb.edu
-Cloud9 Id:           csusbdt
-Office hours:        JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
-Teaching Assistant:  Mark Swoope  
-Email:               markswoope0@gmail.com
+Office hours:        TBA
+Teaching Assistants: Mark Swoope markswoope0@gmail.com, Iulia Golicova, Thakshak Gudimetla thakshakg93@gmail.com  
 Cloud9 Id:           markswoope
 ~~~
 
