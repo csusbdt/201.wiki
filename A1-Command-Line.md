@@ -13,7 +13,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 * Create a free Cloud9 account.
 * Create a Cloud9 workspace named cse201 using the blank project type.
-* Share your cse201 workspace with the teaching assistant and the instructor. Their Cloud9 id's can be found in the course syllabus.
+* Share your cse201 workspace with the teaching assistant. Their Cloud9 id can be found in the course syllabus.
 
 ## Read about Computer Science and Write your First Program
 
