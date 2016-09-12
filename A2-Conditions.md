@@ -66,7 +66,7 @@ You'll need to call srand with the time function in order to get a different ran
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _201 Assignment: Conditions_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Conditions_.
 
 ## Example quiz questions
 
