@@ -1,5 +1,6 @@
 ~~~
 Course:              CSE 201 Introduction to Computer Science I
+Sections:            83266, 84509
 School:              CSUSB
 Quarter:             Fall 2016
 Prerequisites:       Some exposure to programming
