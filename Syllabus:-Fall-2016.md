@@ -5,8 +5,8 @@ School:              CSUSB
 Quarter:             Fall 2016
 Prerequisites:       Some exposure to programming
 Lecture:             Online
-Lab A (83266):       Mon 1:30 - 3:20, JB 358, Iulia Golicova
-Lab D (84509):       Wed 5:30 - 7:20, JB 358, Thakshak Gudimetla [Grade sheet](https://docs.google.com/spreadsheets/d/18vnUAfZ6iT4H9WI4OiQZSLH_-wfTi86xSu8jdsej-5M/pubhtml?gid=1&single=true)
+Lab A (83266):       Mon 1:30 - 3:20, JB 358, Iulia Golicova [Grade sheet](https://docs.google.com/spreadsheets/d/1GsFyjUC__Udw7sW9Y72upB5gNWREvQ9VROboM8ut5js/pubhtml?gid=1&single=true)
+Lab D (84509):       Tue 5:30 - 7:20, JB 358, Thakshak Gudimetla [Grade sheet](https://docs.google.com/spreadsheets/d/1NobfZcRAUvLwkhRq_HVk-dhsroQyn7Nr8otwZJ008c4/pubhtml?gid=1&single=true)
 Textbook:            No textbook; free Web-based content only.
 Website:             https://github.com/csusbdt/201/wiki/
 Instructor:          Dr. David Turner
