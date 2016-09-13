@@ -12,8 +12,8 @@ Website:             https://github.com/csusbdt/201/wiki/
 Instructor:          Dr. David Turner
 Email:               dturner@csusb.edu
 Office hours:        TBA
-Teaching Assistants: Thakshak Gudimetla  thakshakg93@gmail.com  cloud9: thakshak
-                     Iulia Golicova      TBA                     
+Teaching Assistants: Thakshak Gudimetla  thakshakg93@gmail.com     cloud9: thakshak
+                     Iulia Golicova      iulia.golicova@gmail.com  cloud9: TBA                     
 ~~~
 
 For the following lab sections, see [Mark Swoope](https://csusbdt.github.io/201-2016-fall/).
