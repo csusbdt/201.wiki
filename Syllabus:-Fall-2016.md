@@ -5,9 +5,7 @@ Quarter:             Fall 2016
 Prerequisites:       Some exposure to programming
 Lecture:             Online
 Lab A (83266):       Mon 1:30 - 3:20, JB 358, Iulia Golicova
-Lab B (83267):       [Wed 1:30 - 3:20, JB 358, Mark Swoope](https://csusbdt.github.io/201-2016-fall/)
-Lab C (84462):       [Fri 1:30 - 3:20, JB 358, Mark Swoope](https://csusbdt.github.io/201-2016-fall/)
-Lab D (84509):       Wed 5:30 - 7:20, JB 358, Thakshak Gudimetla
+Lab D (84509):       Wed 5:30 - 7:20, JB 358, Thakshak Gudimetla [Grade sheet](https://docs.google.com/spreadsheets/d/18vnUAfZ6iT4H9WI4OiQZSLH_-wfTi86xSu8jdsej-5M/pubhtml?gid=1&single=true)
 Textbook:            No textbook; free Web-based content only.
 Website:             https://github.com/csusbdt/201/wiki/
 Instructor:          Dr. David Turner
@@ -18,7 +16,9 @@ Teaching Assistants: Mark Swoope         markswoope0@gmail.com
                      Thakshak Gudimetla  thakshakg93@gmail.com  cloud9: thakshak
 ~~~
 
-[Grade sheet](https://docs.google.com/spreadsheets/d/18vnUAfZ6iT4H9WI4OiQZSLH_-wfTi86xSu8jdsej-5M/pubhtml?gid=1&single=true)
+For the following lab sections, see [Mark Swoope](https://csusbdt.github.io/201-2016-fall/).
+* Lab B (83267) Wed 1:30 - 3:20, JB 358
+* Lab C (84462) Fri 1:30 - 3:20, JB 358
 
 ## Course Format
 
