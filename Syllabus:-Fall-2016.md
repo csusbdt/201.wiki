@@ -1,24 +1,27 @@
 ~~~
-Course:              CSE 201 Introduction to Computer Science I
-Sections:            83266, 84509
-School:              CSUSB
-Quarter:             Fall 2016
-Prerequisites:       Some exposure to programming
-Lecture:             Online
-Lab A (83266):       Mon 1:30 - 3:20, JB 358, Iulia Golicova
-Lab D (84509):       Tue 5:30 - 7:20, JB 358, Thakshak Gudimetla
-Textbook:            No textbook; free Web-based content only.
-Website:             https://github.com/csusbdt/201/wiki/
-Instructor:          Dr. David Turner
-Email:               dturner@csusb.edu
-Office hours:        TBA
-Teaching Assistants: Thakshak Gudimetla  thakshakg93@gmail.com     cloud9: thakshak
-                     Iulia Golicova      iulia.golicova@gmail.com  cloud9: golicova                     
+Course:           CSE 201 Introduction to Computer Science I
+Sections:         02 (83266), 08 (84509)
+School:           CSUSB
+Quarter:          Fall 2016
+Prerequisites:    Some exposure to programming
+Lecture:          Online
+Lab Sec 02:       Mon 1:30 - 3:20, JB 358, Iulia Golicova
+Lab Sec 08:       Tue 5:30 - 7:20, JB 358, Thakshak Gudimetla
+Textbook:         No textbook; free Web-based content only.
+Website:          https://github.com/csusbdt/201/wiki/
+Instructor:       Dr. David Turner
+Assistants:       Thakshak Gudimetla
+                  Iulia Golicova
+Email:            "David Turner" <dturner@csusb.edu>
+                  "Thakshak Gudimetla" <thakshakg93@gmail.com>
+                  "Iulia Golicova" <iulia.golicova@gmail.com>
+Cloud9:           Thakshak Gudimetla: thakshak
+                  Iulia Golicova: golicova
+Office hours:     Thakshak Gudimetla:
+                  Iulia Golicova:
 ~~~
 
-For the following lab sections, see [Mark Swoope](https://csusbdt.github.io/201-2016-fall/).
-* Lab B (83267) Wed 1:30 - 3:20, JB 358
-* Lab C (84462) Fri 1:30 - 3:20, JB 358
+This is the syllabus for sections 02 and 08; [sections 03 (Wednesday) and 07 (Friday) follow this other syllabus](https://csusbdt.github.io/201-2016-fall/).
 
 ## Course Format
 
