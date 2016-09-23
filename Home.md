@@ -1,5 +1,7 @@
 ## CSE 201 Intro to Computer Science I
 
+This is the website for sections 02 and 08.  For the other sections, see [sections 03 and 07](https://csusbdt.github.io/201-2016-fall/). 
+
  Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
      1   | [[Syllabus: Fall 2016]]<br>[[Overview]]     | [[A1 Command Line]]
