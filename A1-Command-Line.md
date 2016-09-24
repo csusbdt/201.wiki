@@ -9,11 +9,15 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## Preparation
 
-You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To get set up, do the following.
+You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account.  Then do the following.
 
-* Create a free Cloud9 account.
-* Create a Cloud9 workspace named cse201 using the blank project type.
-* Share your cse201 workspace with the teaching assistant. Their Cloud9 id can be found in the course syllabus.
+* Create a new workspace within the csusb team with these options:
+** Workspace name: cse201
+** Template: Blank
+** Access: Public
+* Open the new workspace you created
+* Click _Share_ in the top right corner.
+* Under the _Invite People_ box, invite your TA with _RW_ access.  Their Cloud9 id can be found in the course syllabus.
 
 ## Read about Computer Science and Write your First Program
 
