@@ -17,7 +17,7 @@ Email:            "David Turner" <dturner@csusb.edu>
                   "Iulia Golicova" <iulia.golicova@gmail.com>
 Cloud9:           Thakshak Gudimetla: thakshak
                   Iulia Golicova: golicova
-Office hours:     Thakshak Gudimetla:
+Office hours:     Thakshak Gudimetla: Tuesdays 10:30 - 12:30
                   Iulia Golicova:
 ~~~
 
