@@ -18,7 +18,7 @@ Email:            "David Turner" <dturner@csusb.edu>
 Cloud9:           Thakshak Gudimetla: thakshak
                   Iulia Golicova: golicova
 Office hours:     Thakshak Gudimetla: Tuesdays 10:30 - 12:30
-                  Iulia Golicova:
+                  Iulia Golicova: Mondays after lab and Thursdays 1:30 - 3:30
 ~~~
 
 This is the syllabus for sections 02 and 08; [sections 03 (Wednesday) and 07 (Friday) follow this other syllabus](https://csusbdt.github.io/201-2016-fall/).
