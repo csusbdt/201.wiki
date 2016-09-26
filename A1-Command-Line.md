@@ -19,10 +19,6 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  Yo
 * Click _Share_ in the top right corner.
 * Under the _Invite People_ box, invite your TA with _RW_ access.  Their Cloud9 id can be found in the course syllabus.
 
-## Read about Computer Science and Write your First Program
-
-Read [Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf) and do the exercise described in the end of the document. Do the exercise on your local machine; don't use your Cloud9 workspace just yet.
-
 ## Learn the Command Line Interface (20 points)
 
 At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
