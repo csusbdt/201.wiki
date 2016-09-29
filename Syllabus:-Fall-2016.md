@@ -5,7 +5,7 @@ School:           CSUSB
 Quarter:          Fall 2016
 Prerequisites:    Some exposure to programming
 Lecture:          Online
-Lab Sec 02:       Mon 1:30 - 3:20, JB 358, Iulia Golicova
+Lab Sec 02:       Mon 1:30 - 3:20, JB 359, Iulia Golicova
 Lab Sec 08:       Tue 5:30 - 7:20, JB 358, Thakshak Gudimetla
 Textbook:         No textbook; free Web-based content only.
 Website:          https://github.com/csusbdt/201/wiki/
