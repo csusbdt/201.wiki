@@ -1,7 +1,9 @@
 ## CSE 201 Intro to Computer Science I
 
-This is the website for sections 02 and 08; [sections 03 and 07 are here](https://csusbdt.github.io/201-2016-fall/). 
-Section 00 (https://github.com/sheerazwalid/COMP-I/wiki).
+This is the website for sections 02 and 08.
+* __Section 00__: https://github.com/sheerazwalid/COMP-I/wiki.
+* __Sections 03 & 07__: https://csusbdt.github.io/201-2016-fall/. 
+
 
  Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
