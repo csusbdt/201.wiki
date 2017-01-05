@@ -17,7 +17,7 @@ int    | 4 bytes
 double | 8 bytes
 bool   | 4 bytes (because it's an int)
 
-Use __sizeof()__ to determine the size of a variable in bytes.
+Use __sizeof()__ to determine the size of a __variable in bytes__.
 
 ~~~
 cout << sizeof(int) << endl;  // normally prints 4
