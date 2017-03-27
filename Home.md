@@ -5,7 +5,7 @@ This is the website for sections 02 and 08.
 * __Sections 03 & 07__: https://csusbdt.github.io/201-2016-fall/.
 
 
- Meeting |               Reading/Lecture               |            Activity            |
+|Meeting |               Reading/Lecture               |            Activity            |
 :-------:|---------------------------------------------|--------------------------------|
      1   | [[Syllabus: Fall 2016]]<br>[[Overview]]     | [[A1 Command Line]]
      2   | [[Basics]]<br>[[Conditions]]<br>[[Streams]] | [[A2 Conditions]] 
