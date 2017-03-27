@@ -6,7 +6,7 @@ A final exam problems may be ...
 2. a quiz problem that is modified in some way,
 3. a new problem that you should be able to solve if you are able to solve the quiz problems.
 
-So, practice solving the quiz problems.
+Therefore, you should practice solving the quiz problems.
 
 I cover solutions to many of the quiz problems in my lectures from previous years.  Here is a lecture in which I covered the solution to mid-term problems, which are all quiz problems in this course.
 
