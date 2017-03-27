@@ -16,6 +16,6 @@ This is the website for sections 02 and 08.
      7   | [[Classes]]                                 | [[A7 Classes]] 
      8   | [[Vectors]]                                 | [[A8 Vectors]] 
      9   | [[Application Development]]                 | [[A9 Application Development]]
-    10   | Final Exam ||
+    10   | Final Exam |                                | 
 
 
