@@ -1,10 +1,10 @@
 ## Standard streams
 
-identifier | description                                | redirect from/to file
------------|--------------------------------------------|------------------------------------------------
-    cin    | standard input stream; keyboard by default | `./a.out < file.txt`
-   cout    | standard output stream; console by default | `./a.out > file.txt`<br>(use >> to concatenate)
-   cerr    | standard error stream; console by default  | `./a.out 2> file.txt`
+| identifier | description                                | redirect from/to file                           |
+|------------|--------------------------------------------|-------------------------------------------------|
+|     cin    | standard input stream; keyboard by default | `./a.out < file.txt`                            |
+|    cout    | standard output stream; console by default | `./a.out > file.txt`<br>(use >> to concatenate) |
+|    cerr    | standard error stream; console by default  | `./a.out 2> file.txt`                           |
 
 ~~~
 #include <iostream>
